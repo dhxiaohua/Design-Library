@@ -16,6 +16,8 @@
   --color-danger-soft: #fef2f2;
   --color-success: #059669;
   --color-overlay: rgba(15, 23, 42, 0.45);
+  --color-on-primary: #ffffff;
+  --color-on-danger: #ffffff;
 
   /* 字体 */
   --font-sans: -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;

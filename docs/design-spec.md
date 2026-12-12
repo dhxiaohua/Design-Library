@@ -27,6 +27,8 @@
 | `--color-danger-soft` | `#FEF2F2` | 危险操作底 |
 | `--color-success` | `#059669` | 成功提示 |
 | `--color-overlay` | `rgba(15, 23, 42, 0.45)` | 弹窗遮罩 |
+| `--color-on-primary` | `#FFFFFF` | 主色、成功提示底上的文字 |
+| `--color-on-danger` | `#FFFFFF` | 危险按钮、错误提示底上的文字 |
 
 ### 2.2 字体
 

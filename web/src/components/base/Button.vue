@@ -52,7 +52,7 @@ withDefaults(defineProps<Props>(), {
 
 .btn--primary {
   background: var(--color-primary);
-  color: #fff;
+  color: var(--color-on-primary);
 }
 
 .btn--primary:hover:not(:disabled) {
@@ -81,7 +81,7 @@ withDefaults(defineProps<Props>(), {
 
 .btn--danger {
   background: var(--color-danger);
-  color: #fff;
+  color: var(--color-on-danger);
 }
 
 .btn--danger:hover:not(:disabled) {

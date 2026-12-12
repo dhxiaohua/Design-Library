@@ -38,7 +38,7 @@ const store = useToastStore()
   min-width: 200px;
   max-width: 320px;
   padding: 10px 12px;
-  color: #fff;
+  color: var(--color-on-primary);
   background: var(--color-success);
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-pop);
@@ -47,6 +47,7 @@ const store = useToastStore()
 }
 
 .toast--error {
+  color: var(--color-on-danger);
   background: var(--color-danger);
 }
 
