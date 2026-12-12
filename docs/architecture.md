@@ -43,7 +43,7 @@ Design Library/
 │  │  ├─ items.ts            # data/items/<id>/ 的读写与移动
 │  │  ├─ trash.ts            # 回收站列表、恢复、清除与过期清理
 │  │  └─ html.ts             # HTML 注入组装、zip 导出
-│  └─ utils/                 # 路径安全、文件名清洗
+│  └─ utils/                 # 路径安全、文件名清洗、id 生成
 └─ web/
    ├─ index.html
    ├─ vite.config.ts         # /api、/preview 代理到 8787
@@ -66,8 +66,12 @@ Design Library/
       │  └─ base/            # Button、ConfirmDialog、Toast 等基础件
       ├─ stores/            # designs、categories、trash、ui、toast
       ├─ api/client.ts
-      ├─ utils/download.ts  # Blob 保存为本地文件
+      ├─ utils/              # download.ts（Blob 保存）、format.ts（日期时间）
       └─ styles/tokens.css
+└─ scripts/                 # 批量录入与校验脚本，不参与运行时
+   ├─ import-ui.ts          # 批量写入素材条目并同步索引
+   ├─ verify-ui.ts          # 校验索引与磁盘一一对应
+   └─ ui-styles/            # 按风格拆分的条目定义与子分类种子
 ```
 
 ## 3. 数据模型
@@ -147,7 +151,7 @@ server/data/
 
 后端读取用户原文，组装为可直接渲染的 HTML：
 
-1. 若原文没有 `<base>`，在 `<head>` 首位插入 `<base href="/preview/<id>/">`，保证相对路径可解析。
+1. 在 `<head>` 首位插入 `<base href="/preview/<id>/">`，即使原文已有 `<base>` 也插入：浏览器只取第一个 `<base>`，首位注入可保证相对路径始终按预览路由解析。
 2. 已保存条目使用 external 模式：若原文未引用，补 `<link rel="stylesheet" href="./style.css">` 与 `<script src="./script.js"></script>`，由 `GET /preview/:id/:file` 提供文件；原文已引用则不重复插入，避免 JS 重复执行。
 3. 草稿预览使用 inline 模式：CSS 以 `<style>` 内联插入 `</head>` 前，JS 以 `<script>` 内联插入 `</body>` 前。
 4. 该 HTML **不写入磁盘**，每次请求实时生成，保证与存储内容一致。
@@ -156,7 +160,7 @@ iframe 固定使用 `sandbox="allow-scripts allow-forms allow-popups"`，**不�
 
 ### 5.2 活缩略图
 
-`LiveThumb.vue`：外层容器 `aspect-ratio: 16 / 10`、`overflow: hidden`、`pointer-events: none`；内层 iframe 固定 `1440 × 900`，按容器宽度计算 `scale` 并 `transform-origin: top left`。用 `IntersectionObserver` 控制挂载与销毁，离开视口超过一屏即卸载 `src`。
+`LiveThumb.vue`：外层容器 `aspect-ratio: 16 / 10`、`overflow: hidden`、`pointer-events: none`；内层 iframe 固定 `1440 × 900`，按容器宽度计算 `scale` 并 `transform-origin: top left`。用 `IntersectionObserver` 控制挂载与销毁，`rootMargin` 上下各预留 240px：接近视口时提前挂载，离开后延迟卸载 `src`。
 
 ### 5.3 导出组装
 
@@ -197,6 +201,42 @@ npm start        # 生产：server:8787 托管 web/dist，同时提供 API / pre
 - 回收站列表按 `deletedAt` 倒序，剩余天数由前端按 30 天计算；服务启动时清理超过保留期的目录。损坏或缺少 `deletedAt` 的 meta 会被跳过，避免误删无法识别的数据。
 - 删除子分类只删除分类本身，不删除条目。接口找出索引中引用该分类的条目，逐条把磁盘 `meta.json` 与索引中的 `subCategoryId` 置为 `null`，保证列表筛选与编辑页回填一致。
 - 所有危险操作共用 `ConfirmDialog`；多层弹窗同时存在时，确认框在捕获阶段处理 Esc，只关闭最上层。
+
+### 5.9 批量录入素材
+
+`scripts/` 下的脚本用于批量写入成套的 UI 设计素材，不经过 HTTP 层，直接复用 `server/store`：
+
+- `import-ui.ts`：读取 `scripts/ui-styles/` 下各风格定义 → 校验字段合法性 → 按 id 幂等创建子分类 → `writeItem` 落盘 → `updateIndex` 一次性原子替换索引 → 清理不再使用的旧目录。索引替换发生在全部落盘之后，中途失败不会留下「索引有、磁盘无」的条目。
+- 条目 id 固定为 `ui_<风格slug>_<类型>_<序号>`，预览可直接访问 `/preview/<id>`，脚本重跑不会产生重复条目。
+- 套件条目通过 id 前缀 `ui_` 识别，重跑时只替换这部分，用户自建条目不受影响；标签只承载风格与用途，不放内部标记。
+- `verify-ui.ts`：校验索引条目与磁盘目录一一对应、`meta.json` 中的代码正文与磁盘文件逐字一致、`size` 与实际字节数相符、字段长度与枚举合法、子分类归属正确。
+
+素材约定：HTML 为完整文档并引用 `./style.css`、脚本引用 `./script.js`，与手工上传的条目一致，导出后双击即可打开；字体只用系统字体栈，保证离线与沙箱环境下可用。
+
+### 5.10 素材风格清单
+
+`scripts/ui-styles/` 下每个文件导出一个 `xxxDrafts()` 函数，由 `index.ts` 汇总。当前 13 个风格共 132 条：
+
+| 风格 | slug | 条数 | 结构 | 视觉要点 |
+| --- | --- | --- | --- | --- |
+| 复古未来 | `retro-futurism` | 10 | 4 页面 + 3 卡片 + 3 按钮 | 霓虹描边、切角、CRT 读数 |
+| 单色 | `mono` | 10 | 同上 | 单一色相的明度阶，靠字重与留白分层 |
+| 极简拟物 | `minimal-skeuomorphism` | 10 | 同上 | 哑光材质、顶边高光、旋钮与滑块等实体控件 |
+| 软甜梦幻 | `soft-dream` | 10 | 同上 | 粉紫渐变、大圆角、模糊柔光斑 |
+| 蒸汽波 | `vaporwave` | 10 | 同上 | 洋红青蓝对撞、透视网格、扫描线与 glitch |
+| 信号 | `signal` | 10 | 同上 | 石墨底 + 单一荧光色、等宽读数、状态灯 |
+| 像素 | `pixel` | 10 | 同上 | 零圆角、硬阴影、方块拼图图标 |
+| 有机 | `organic` | 10 | 同上 | blob 形状、苔绿陶土配色、颗粒质感 |
+| 杂志 | `magazine` | 12 | 6 页面 + 3 卡片 + 3 按钮 | 纸面米白 + 专色、衬线排版、发丝线分栏 |
+| 工业 | `industrial` | 10 | 同上 | 混凝土灰 + 安全黄、黄黑斜纹、图纸标注 |
+| 安静 | `quiet` | 10 | 同上 | 无边框、留白主导、极低饱和点缀色 |
+| 高对比 | `high-contrast` | 10 | 同上 | 纯黑白 7:1 以上、粗线条、可见焦点环 |
+| 全息渐变 | `holographic` | 10 | 同上 | 彩虹流动渐变、玻璃拟态、彩色光晕 |
+
+- 杂志风是唯一打破「4 页面 + 3 卡片 + 3 按钮」结构的风格，多出的两个页面用于封面与跨页双栏等排版变体。
+- 子分类按**用途**划分而非按风格划分（14 个子分类：页面 7 个、卡片 4 个、按钮 3 个），风格维度由首个标签承载。
+- 标签首项为风格 slug（`high-contrast` 等均 ≤ 20 字，受后端标签长度上限约束）、次项为 `page`/`card`/`button`，其余为用途与氛围标签。
+
 
 ## 6. 已知取舍
 
