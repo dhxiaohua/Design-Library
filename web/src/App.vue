@@ -91,9 +91,13 @@ onBeforeUnmount(() => {
     <div class="app-body">
       <aside v-if="libraryMode" class="app-sidebar" :class="{ 'app-sidebar--collapsed': ui.sidebarCollapsed }">
         <CategoryTree :collapsed="ui.sidebarCollapsed" />
-        <RouterLink to="/trash" class="app-sidebar__trash">
-          <span class="app-sidebar__trash-mark" aria-hidden="true">回</span>
-          <span class="app-sidebar__trash-text">回收站</span>
+        <RouterLink to="/about" class="app-sidebar__link app-sidebar__link--about">
+          <span class="app-sidebar__link-mark" aria-hidden="true">?</span>
+          <span class="app-sidebar__link-text">使用说明</span>
+        </RouterLink>
+        <RouterLink to="/trash" class="app-sidebar__link app-sidebar__trash">
+          <span class="app-sidebar__link-mark" aria-hidden="true">回</span>
+          <span class="app-sidebar__link-text">回收站</span>
         </RouterLink>
       </aside>
 
@@ -192,36 +196,41 @@ onBeforeUnmount(() => {
   width: 64px;
 }
 
-.app-sidebar__trash {
+/* 底部入口：使用说明与回收站共用一组样式，靠 margin-top 推到侧边栏底部 */
+.app-sidebar__link {
   display: flex;
   align-items: center;
   gap: 10px;
   height: 40px;
-  margin-top: auto;
   padding: 0 18px;
   font-size: 13px;
   color: var(--color-text-secondary);
-  border-top: 1px solid var(--color-border);
 }
 
-.app-sidebar__trash:hover {
+.app-sidebar__link:hover {
   color: var(--color-primary);
   background: var(--color-surface-hover);
 }
 
-.app-sidebar__trash-mark {
+.app-sidebar__link-mark {
   flex: none;
   width: 20px;
   font-size: 12px;
   text-align: center;
 }
 
-.app-sidebar--collapsed .app-sidebar__trash {
+/* 说明入口把整组推到底部，回收站紧随其后 */
+.app-sidebar__link--about {
+  margin-top: auto;
+  border-top: 1px solid var(--color-border);
+}
+
+.app-sidebar--collapsed .app-sidebar__link {
   justify-content: center;
   padding: 0;
 }
 
-.app-sidebar--collapsed .app-sidebar__trash-text {
+.app-sidebar--collapsed .app-sidebar__link-text {
   display: none;
 }
 
@@ -275,8 +284,8 @@ onBeforeUnmount(() => {
     min-width: 0;
   }
 
-  .app-sidebar__trash,
-  .app-sidebar--collapsed .app-sidebar__trash {
+  /* 窄屏横排：底部入口变成一排等宽图标按钮 */
+  .app-sidebar__link {
     flex: none;
     justify-content: center;
     width: 44px;
@@ -287,7 +296,11 @@ onBeforeUnmount(() => {
     border-left: 1px solid var(--color-border);
   }
 
-  .app-sidebar__trash-text {
+  .app-sidebar__link--about {
+    border-top: 0;
+  }
+
+  .app-sidebar__link-text {
     display: none;
   }
 
