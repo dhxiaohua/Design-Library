@@ -72,8 +72,11 @@ const activeCode = computed<string>({
 })
 
 let previewTimer: number | undefined
+/** 请求序号：只接受最新一次输入的预览结果，避免旧响应回退覆盖新内容 */
+let previewRequestId = 0
 
 async function refreshPreview(): Promise<void> {
+  const requestId = ++previewRequestId
   // 空白草稿没有预览内容，也避免触发后端「至少填写一项」的 400
   if (!files.html.trim() && !files.css.trim() && !files.js.trim()) {
     previewHtml.value = ''
@@ -81,9 +84,16 @@ async function refreshPreview(): Promise<void> {
     return
   }
   try {
-    previewHtml.value = await api.previewDraft({ ...files })
+    const html = await api.previewDraft({ ...files })
+    if (requestId !== previewRequestId) {
+      return
+    }
+    previewHtml.value = html
     previewError.value = ''
   } catch (error) {
+    if (requestId !== previewRequestId) {
+      return
+    }
     previewError.value = error instanceof Error ? error.message : '预览失败'
   }
 }
