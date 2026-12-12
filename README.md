@@ -48,6 +48,8 @@ Design Library/
 └─ eslint.config.js
 ```
 
+应用内 `/about` 是使用说明页，含功能介绍、用法、素材风格清单、常用命令与目录结构。
+
 ## 快速开始
 
 ```bash

@@ -9,7 +9,7 @@
 | 前端框架 | Vue 3（`<script setup>`）+ TypeScript | 组件化，适合卡片墙与弹窗预览这类交互 |
 | 构建 | Vite | 启动快，自带代理 |
 | 状态管理 | Pinia | 全量元信息集中管理，前端即时搜索 |
-| 前端路由 | Vue Router | 主页、编辑页与回收站三个路由 |
+| 前端路由 | Vue Router | 主页、编辑页、回收站与说明页四个路由 |
 | 后端 | Node 20+ + Fastify + TypeScript | 轻量、原生支持异步与流式响应 |
 | 开发运行 | `tsx watch` | 免编译直接跑 TS |
 | 打包下载 | archiver | 流式 zip，不占内存 |
@@ -54,7 +54,8 @@ Design Library/
       ├─ views/
       │  ├─ LibraryView.vue
       │  ├─ EditorView.vue
-      │  └─ TrashView.vue
+      │  ├─ TrashView.vue
+      │  └─ AboutView.vue
       ├─ components/
       │  ├─ DesignCard.vue
       │  ├─ LiveThumb.vue
@@ -193,7 +194,7 @@ npm run build    # 产出 web/dist
 npm start        # 生产：server:8787 托管 web/dist，同时提供 API / preview / zip
 ```
 
-生产模式下只有 `web/dist/index.html` 不缓存，带内容哈希的 assets 使用静态资源缓存策略；`/trash`、`/editor/:id` 等无扩展名的页面路径回退到 `index.html`，未知 `/api/*`、`/preview/*` 和缺失的带扩展名资源仍返回 404。未发现 `web/dist/index.html` 时仅提供 API。
+生产模式下只有 `web/dist/index.html` 不缓存，带内容哈希的 assets 使用静态资源缓存策略；`/trash`、`/editor/:id`、`/about` 等无扩展名的页面路径回退到 `index.html`，未知 `/api/*`、`/preview/*` 和缺失的带扩展名资源仍返回 404。未发现 `web/dist/index.html` 时仅提供 API。
 
 ### 5.8 回收站与分类删除
 
@@ -236,6 +237,18 @@ npm start        # 生产：server:8787 托管 web/dist，同时提供 API / pre
 - 杂志风是唯一打破「4 页面 + 3 卡片 + 3 按钮」结构的风格，多出的两个页面用于封面与跨页双栏等排版变体。
 - 子分类按**用途**划分而非按风格划分（14 个子分类：页面 7 个、卡片 4 个、按钮 3 个），风格维度由首个标签承载。
 - 标签首项为风格 slug（`high-contrast` 等均 ≤ 20 字，受后端标签长度上限约束）、次项为 `page`/`card`/`button`，其余为用途与氛围标签。
+
+### 5.11 说明页
+
+`/about` 是应用内的静态说明页，内容硬编码在 `web/src/views/AboutView.vue`，不读取 `docs/` 的 Markdown，也不调用接口：
+
+- 入口在侧边栏底部，与回收站并列（`?` 使用说明 / `回` 回收站），窄屏 768px 以下转为 44×48 的横排图标按钮。
+- 页面复用现有设计令牌与卡片样式，正文区限宽 860px；卡片网格统一用 `repeat(auto-fill, minmax(…))`，窄屏降为单列。
+- 涵盖产品简介、六项功能说明、四步用法、13 个风格清单（名称、slug、条数、视觉要点）、键盘操作、常用命令与目录结构。
+- 该路由带 `meta.hideSidebar`，与编辑页、回收站一致，独占全宽。
+
+选择硬编码而非运行时渲染 Markdown，是为了让说明页在构建产物里自包含：不需要额外的解析依赖，也不需要后端暴露文档读取接口。代价是风格清单需与 `scripts/ui-styles/` 手动同步，新增风格时需同步修改本文件与说明页。
+
 
 
 ## 6. 已知取舍

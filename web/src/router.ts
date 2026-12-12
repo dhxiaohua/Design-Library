@@ -1,4 +1,5 @@
 import { createRouter, createWebHistory } from 'vue-router'
+import AboutView from '@/views/AboutView.vue'
 import LibraryView from '@/views/LibraryView.vue'
 import EditorView from '@/views/EditorView.vue'
 import TrashView from '@/views/TrashView.vue'
@@ -27,6 +28,12 @@ const router = createRouter({
       path: '/trash',
       name: 'trash',
       component: TrashView,
+      meta: { hideSidebar: true }
+    },
+    {
+      path: '/about',
+      name: 'about',
+      component: AboutView,
       meta: { hideSidebar: true }
     }
   ]
