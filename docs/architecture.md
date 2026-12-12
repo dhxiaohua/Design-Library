@@ -67,7 +67,6 @@ Design Library/
       ├─ stores/            # designs、categories、trash、ui、toast
       ├─ api/client.ts
       ├─ utils/download.ts  # Blob 保存为本地文件
-      ├─ types.ts
       └─ styles/tokens.css
 ```
 
@@ -137,6 +136,7 @@ server/data/
 | DELETE | `/api/trash/:id` | 无 | `{ ok: true }`，物理删除 |
 | DELETE | `/api/trash` | 无 | `{ ok: true, removed }`，清空回收站 |
 | GET | `/preview/:id` | 无 | 组装后的 HTML 文本，供 iframe 使用 |
+| GET | `/preview/:id/:file` | 无，`file` 仅允许 `style.css` / `script.js` | 对应代码文件原文；CSS 为 `text/css`，JS 为 `text/javascript` |
 | POST | `/api/preview` | `{ files }` | 草稿组装后的 HTML 文本，不落盘，供编辑页 `srcdoc` 使用 |
 
 校验规则：`name` 非空且 ≤ 60；`files` 三项均为字符串且各自 ≤ 512KB；`category` 必须为三个枚举值之一；`tags` 去重、数量与长度受限。子分类名称 trim 后为 1–20 字，同一大类内不可重名（`DUPLICATE_CATEGORY`），不同大类允许同名。
@@ -148,8 +148,8 @@ server/data/
 后端读取用户原文，组装为可直接渲染的 HTML：
 
 1. 若原文没有 `<base>`，在 `<head>` 首位插入 `<base href="/preview/<id>/">`，保证相对路径可解析。
-2. 将 CSS 以 `<style>` 内联插入 `</head>` 前；若原文已有同名 `<link>`，改用内联，避免重复。
-3. 将 JS 以 `<script>` 内联插入 `</body>` 前。
+2. 已保存条目使用 external 模式：若原文未引用，补 `<link rel="stylesheet" href="./style.css">` 与 `<script src="./script.js"></script>`，由 `GET /preview/:id/:file` 提供文件；原文已引用则不重复插入，避免 JS 重复执行。
+3. 草稿预览使用 inline 模式：CSS 以 `<style>` 内联插入 `</head>` 前，JS 以 `<script>` 内联插入 `</body>` 前。
 4. 该 HTML **不写入磁盘**，每次请求实时生成，保证与存储内容一致。
 
 iframe 固定使用 `sandbox="allow-scripts allow-forms allow-popups"`，**不加** `allow-same-origin`：上传的 JS 可执行，但处于不透明源，无法访问主应用存储与 DOM。若以后需要放宽，必须在安全规范评审后修改本文档。
@@ -176,7 +176,7 @@ iframe 固定使用 `sandbox="allow-scripts allow-forms allow-popups"`，**不�
 
 ### 5.6 编辑页草稿预览
 
-编辑页在**保存前**没有 id，无法走 `/preview/:id`。此时由前端防抖调用 `POST /api/preview`，把当前三段代码交给后端组装成完整 HTML 文本，前端写入 iframe 的 `srcdoc`。拼接逻辑因此只有一份（`buildPreviewHtml`），不会出现「预览与保存后不一致」。
+编辑页在**保存前**没有 id，无法走 `/preview/:id`。此时由前端防抖调用 `POST /api/preview`，把当前三段代码交给后端组装成完整 HTML 文本，前端写入 iframe 的 `srcdoc`。拼接逻辑仍只有一份（`buildPreviewHtml`）：草稿用 inline 模式、已保存条目用 external 模式，同一函数按 `mode` 分支，视觉结果一致。
 
 `srcdoc` 渲染的 iframe 同样不加 `allow-same-origin`，`<base>` 此时使用相对根路径 `/`，草稿中的相对资源不可用（已知限制，草稿主要看结构与样式）。
 

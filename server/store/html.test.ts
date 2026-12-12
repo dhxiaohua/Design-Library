@@ -58,6 +58,39 @@ describe('buildPreviewHtml', () => {
   })
 })
 
+describe('buildPreviewHtml 的 external 模式', () => {
+  it('引用同目录文件，不内联 CSS/JS', () => {
+    const html = buildPreviewHtml(
+      files('<html><head></head><body></body></html>', '.a{color:red}', 'console.log(1)'),
+      { baseHref: '/preview/abc/', mode: 'external' }
+    )
+    expect(html).toContain('<base href="/preview/abc/">')
+    expect(html).toContain('<link rel="stylesheet" href="./style.css">')
+    expect(html).toContain('<script src="./script.js"></script>')
+    expect(html).not.toContain('<style>')
+    expect(html).not.toContain('console.log(1)')
+  })
+
+  it('原文已有引用时不重复插入', () => {
+    const html = buildPreviewHtml(
+      files(
+        '<html><head><link rel="stylesheet" href="./style.css"></head><body><script src="./script.js"></script></body></html>',
+        '.a{}',
+        'x()'
+      ),
+      { mode: 'external' }
+    )
+    expect(html.match(/style\.css/g) ?? []).toHaveLength(1)
+    expect(html.match(/script\.js/g) ?? []).toHaveLength(1)
+  })
+
+  it('CSS 或 JS 为空时不插入对应引用', () => {
+    const html = buildPreviewHtml(files('<div></div>', '', ''), { mode: 'external' })
+    expect(html).not.toContain('style.css')
+    expect(html).not.toContain('script.js')
+  })
+})
+
 describe('buildDownloadHtml', () => {
   function countOf(html: string, pattern: RegExp): number {
     return html.match(pattern)?.length ?? 0
