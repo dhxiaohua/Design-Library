@@ -9,6 +9,8 @@
 
 MVP 七个阶段已全部完成（37/37 任务），阶段 7 收尾验收通过。UI 素材库建设完成：13 个视觉风格共 132 条素材已全部录入并通过校验，素材库当前共 136 条（含用户自建 4 条）。
 
+**版本状态**：已发布 `v1.1.0`（标签指向合并提交），`dev` 与 `main` 均已同步至 GitHub `dhxiaohua/Design-Library`。后续改动继续在 `dev` 分支开发，完成后合并回 `main`。
+
 ## 已完成
 
 | 日期 | 事项 | 验证结果 |
@@ -74,6 +76,7 @@ MVP 七个阶段已全部完成（37/37 任务），阶段 7 收尾验收通过�
 | 2026-12-12 | 文档同步与冗余规整：架构文档补齐 `<base>` 无条件注入、240px 预挂载与新增工具文件说明，README/DEVLOG 当前测试数改为 61，design-spec 补 `--color-danger-hover`；`buildDownloadHtml` 复用 `buildPreviewHtml(external)`，`DesignInput` 统一到 `shared/types.ts`，提取 `createId(prefix)`、`requestRaw` 与 `formatDate/formatDateTime`，`ConfirmDialog` 改用 `--color-on-danger` | `npm run lint`、`npm run typecheck`、`npm run test`（4 文件 61 项）、`npm run build` 全部通过；仅消除等价重复逻辑，无功能行为变化 |
 | 2026-12-12 | UI 素材库 P1：新增 `scripts/` 批量录入流水线（`import-ui.ts` 写入 + `verify-ui.ts` 校验 + `ui-styles/` 按风格拆分）；按用途建 14 个子分类（落地页/内容页/应用界面/表单页/目录页/展示页/定价页，展示卡/数据卡/操作卡/会员卡，主按钮组/图标按钮/控制器件）；录入复古未来与单色两个风格共 20 条（每风格 4 页面 + 3 卡片 + 3 按钮），统一命名为「风格 · 类型 · 主题」，标签带风格与用途 | `npm run typecheck`、`npm run lint`、`npm run test`（61 项）通过；`npm run import:ui` 连续两次执行后索引稳定在 24 条，`npm run verify:ui` 校验索引与磁盘完全一致；浏览器实测预览含 `<base>` 与本地引用、`style.css`/`script.js` 均 200，卡片墙活缩略图与标签正常，宽屏三栏布局为 `180px 630px 150px`；过程中修复三处自身缺陷：导入幂等判定误用未写入的标签导致重跑产生重复 id、清理旧目录会误删同名新目录、单色阅读器顶栏链接未重置 UA 蓝色样式 |
 | 2026-12-12 | UI 素材库 P2：补齐其余 11 个风格（极简拟物、软甜梦幻、蒸汽波、信号、像素、有机、杂志、工业、安静、高对比、全息渐变），共 112 条；杂志风按用户确认扩到 6 页面（12 条），其余风格均为 4 页面 + 3 卡片 + 3 按钮；13 个风格合计 132 条，素材库总计 136 条 | `npm run lint`、`npm run typecheck` 通过；`npm run test` 4 文件 61 项通过（需用大写盘符 `D:\Git项目\Design Library` 作为 cwd）；`npm run build` 成功；`npm run import:ui` 重跑后索引稳定在 136 条，`npm run verify:ui` 校验索引与磁盘完全一致；132 条全量自检通过（无内联样式块、无外链资源、引用齐全、JS 为 IIFE 且语法有效、子分类归属正确）；浏览器逐风格抽检 13 张截图确认视觉方向符合定义，蒸汽波按钮点击实测切换为「正在收听」且控制台无报错；zip 下载抽检 3 条，解压含三文件、引用各 1 次、UTF-8 正确；期间处理两处误报：`url(#fill)` 类 SVG 内部渐变引用与 `http://www.w3.org/2000/svg` 命名空间常量均非网络资源 |
+| 2026-12-12 | 归档发布 v1.1.0：切到 `main` 以 `--no-ff` 合并 `dev`（合并提交 `d0b1837`），推送 `dev`、`main` 与 `v1.1.0` 标签至 GitHub `dhxiaohua/Design-Library`；`.workbuddy/` 加入 `.gitignore`；DEVLOG 补版本状态说明 | `git ls-remote` 确认远程 `refs/heads/dev`、`refs/heads/main` 与 `refs/tags/v1.1.0` 三项均已存在且指向预期提交；合并无冲突，工作区干净 |
 
 ### 需求第 3 节逐条验收
 
