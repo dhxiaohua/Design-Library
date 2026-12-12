@@ -7,7 +7,7 @@
 
 ## 当前进度
 
-MVP 七个阶段已全部完成（37/37 任务），阶段 7 收尾验收通过；暂无下一阶段计划。
+MVP 七个阶段已全部完成（37/37 任务），阶段 7 收尾验收通过。UI 素材库建设完成：13 个视觉风格共 132 条素材已全部录入并通过校验，素材库当前共 136 条（含用户自建 4 条）。
 
 ## 已完成
 
@@ -71,6 +71,9 @@ MVP 七个阶段已全部完成（37/37 任务），阶段 7 收尾验收通过�
 | 2026-12-12 | 审查修复 5/5：整轮验收 | `npm run lint`、`npm run typecheck`、`npm run build` 全部成功；`npm run test` 在规范盘符 cwd 下 4 文件 58 项全部通过 |
 | 2026-12-12 | 上传数据整理：`server/data` 中 4 个「页面设计 / 登录页」条目（Flowly、毛玻璃、全息效果、赛博朋克）的内联 `<style>` / `<script>` 拆分到各自 `style.css` / `script.js`，HTML 改为本地引用并保留外部字体链接；同步 `meta.json` 的 `files` 与 `index.json` 的 `size` / `updatedAt` | 4 个条目均校验通过：磁盘文件与 `meta.files` 逐字一致、`size` 与索引一致、无残留内联块、外链保留；`buildPreviewHtml` 仍能注入 CSS/JS，`buildDownloadHtml` 未重复插入引用 |
 | 2026-12-12 | 预览静态资源：`server/routes/preview.ts` 新增 `GET /preview/:id/:file`，白名单仅允许 `style.css` / `script.js`，按条目读取原文并返回对应 MIME；`buildPreviewHtml` 新增 external 模式，已保存条目改为外链引用，草稿仍用 inline 模式，避免 JS 重复执行 | `npm run lint`、`npm run typecheck`、`npm run build` 通过；`npm run test` 61 项全过（新增 3 项 external 模式单测）；实测预览页返回 `<base>` 与两个本地引用，`/style.css` 200 `text/css` 7015B、`/script.js` 200 `text/javascript` 329B，非法资源 404、非法 id 400，草稿 `/api/preview` 仍内联 CSS/JS |
+| 2026-12-12 | 文档同步与冗余规整：架构文档补齐 `<base>` 无条件注入、240px 预挂载与新增工具文件说明，README/DEVLOG 当前测试数改为 61，design-spec 补 `--color-danger-hover`；`buildDownloadHtml` 复用 `buildPreviewHtml(external)`，`DesignInput` 统一到 `shared/types.ts`，提取 `createId(prefix)`、`requestRaw` 与 `formatDate/formatDateTime`，`ConfirmDialog` 改用 `--color-on-danger` | `npm run lint`、`npm run typecheck`、`npm run test`（4 文件 61 项）、`npm run build` 全部通过；仅消除等价重复逻辑，无功能行为变化 |
+| 2026-12-12 | UI 素材库 P1：新增 `scripts/` 批量录入流水线（`import-ui.ts` 写入 + `verify-ui.ts` 校验 + `ui-styles/` 按风格拆分）；按用途建 14 个子分类（落地页/内容页/应用界面/表单页/目录页/展示页/定价页，展示卡/数据卡/操作卡/会员卡，主按钮组/图标按钮/控制器件）；录入复古未来与单色两个风格共 20 条（每风格 4 页面 + 3 卡片 + 3 按钮），统一命名为「风格 · 类型 · 主题」，标签带风格与用途 | `npm run typecheck`、`npm run lint`、`npm run test`（61 项）通过；`npm run import:ui` 连续两次执行后索引稳定在 24 条，`npm run verify:ui` 校验索引与磁盘完全一致；浏览器实测预览含 `<base>` 与本地引用、`style.css`/`script.js` 均 200，卡片墙活缩略图与标签正常，宽屏三栏布局为 `180px 630px 150px`；过程中修复三处自身缺陷：导入幂等判定误用未写入的标签导致重跑产生重复 id、清理旧目录会误删同名新目录、单色阅读器顶栏链接未重置 UA 蓝色样式 |
+| 2026-12-12 | UI 素材库 P2：补齐其余 11 个风格（极简拟物、软甜梦幻、蒸汽波、信号、像素、有机、杂志、工业、安静、高对比、全息渐变），共 112 条；杂志风按用户确认扩到 6 页面（12 条），其余风格均为 4 页面 + 3 卡片 + 3 按钮；13 个风格合计 132 条，素材库总计 136 条 | `npm run lint`、`npm run typecheck` 通过；`npm run test` 4 文件 61 项通过（需用大写盘符 `D:\Git项目\Design Library` 作为 cwd）；`npm run build` 成功；`npm run import:ui` 重跑后索引稳定在 136 条，`npm run verify:ui` 校验索引与磁盘完全一致；132 条全量自检通过（无内联样式块、无外链资源、引用齐全、JS 为 IIFE 且语法有效、子分类归属正确）；浏览器逐风格抽检 13 张截图确认视觉方向符合定义，蒸汽波按钮点击实测切换为「正在收听」且控制台无报错；zip 下载抽检 3 条，解压含三文件、引用各 1 次、UTF-8 正确；期间处理两处误报：`url(#fill)` 类 SVG 内部渐变引用与 `http://www.w3.org/2000/svg` 命名空间常量均非网络资源 |
 
 ### 需求第 3 节逐条验收
 
@@ -123,6 +126,10 @@ MVP 七个阶段已全部完成（37/37 任务），阶段 7 收尾验收通过�
 | 2026-12-12 | 确认框在 document 捕获阶段处理 Esc，并阻止同节点后续监听 | 预览弹窗与确认框同时存在时，只关闭最上层确认框，避免一次按键关闭两层 |
 | 2026-12-12 | 放宽 `.vue` 文件行数约定：建议 300 行、复杂视图/弹窗允许到 550 行，不拆分现有 6 个超长文件 | 与代码现状对齐，避免大规模拆分带来的回归风险 |
 | 2026-12-12 | 新增 `--color-on-primary` / `--color-on-danger` 令牌，统一主色与危险色底上的白色文字 | 消除组件内硬编码 `#fff`，符合开发规范的颜色令牌约定 |
+| 2026-12-12 | UI 素材库按 4 批交付：极简拟物/软甜梦幻/蒸汽波 → 信号/像素/有机 → 杂志/工业/安静 → 高对比/全息渐变；每批导入校验后再进下一批 | 批量生成 132 条素材单次出错时回滚范围过大，分批可定位问题风格 |
+| 2026-12-12 | 杂志风打破统一的「4 页面 + 3 卡片 + 3 按钮」结构，扩到 6 页面（共 12 条） | 杂志的核心价值在排版变体（封面、跨页双栏），4 个页面不足以体现 |
+| 2026-12-12 | 极简拟物的风格标签用 `skeuomorphism` 而非 `minimal-skeuomorphism` | 后端标签长度上限为 20 字，后者 21 字会被校验拒绝；不放宽全局上限以免影响接口契约 |
+| 2026-12-12 | 子分类按「用途」划分而非按风格划分，风格维度由首个标签承载 | 同一套分类树可服务全部风格，筛选行为对用户一致；按风格建分类会让 14 个分类膨胀到上百个 |
 
 ## 已知问题与风险
 
@@ -139,4 +146,4 @@ MVP 七个阶段已全部完成（37/37 任务），阶段 7 收尾验收通过�
 | 回收站中 meta 损坏或缺少 `deletedAt` 的目录会被列表与过期清理跳过，也不会被「清空回收站」计数 | 异常目录在界面不可见，清空后可能仍留在磁盘 | 为避免误删无法识别的数据而保留；需人工检查 `server/data/trash/<id>/meta.json`，正常数据不受影响 |
 | 自动化工具的 console 只采集主框架消息，不转发 iframe 内日志 | 沙箱验证时无法直接从控制台读到跨源报错文本 | 改用等价证据：`iframe.contentDocument` 为 `null`、访问时抛跨源错误、预览帧内显示「BLOCKED SecurityError」、父页 `localStorage` 未被写入 |
 | `npm install` 因 `vue-router@5.7` 的 vite peer 声明（^7.3）与 vite 6 冲突而失败 | 新增依赖必须加 `--legacy-peer-deps`；本次安装还误删了 `vue-eslint-parser`，导致 lint 报错 | 统一用 `npm install <pkg> --legacy-peer-deps`；如 lint 报找不到 `vue-eslint-parser`，执行 `npm install -D vue-eslint-parser --legacy-peer-deps` 恢复 |
-| Vitest 4 在 Windows 下若 cwd 盘符为小写（如 `d:\Git项目\Design Library`）会在收集阶段报 `Cannot read properties of undefined (reading 'config')`，4 个测试文件 0 用例执行 | 影响本地跑测，非代码缺陷 | 在 PowerShell 中先 `Set-Location -LiteralPath 'D:\Git项目\Design Library'` 再 `npm run test`；已实测 58 项全部通过，未改测试脚本 |
+| Vitest 4 在 Windows 下若 cwd 盘符为小写（如 `d:\Git项目\Design Library`）会在收集阶段报 `Cannot read properties of undefined (reading 'config')`，4 个测试文件 0 用例执行 | 影响本地跑测，非代码缺陷 | 在 PowerShell 中先 `Set-Location -LiteralPath 'D:\Git项目\Design Library'` 再 `npm run test`；已实测 61 项全部通过，未改测试脚本 |

@@ -1,4 +1,3 @@
-import { randomUUID } from 'node:crypto'
 import { ZipArchive } from 'archiver'
 import type { FastifyInstance, FastifyReply, FastifyRequest } from 'fastify'
 import { CATEGORY_LABELS, type CategoryKind, type DesignMeta, type DesignRecord } from '../../shared/types'
@@ -6,13 +5,10 @@ import { buildDownloadHtml, buildPreviewHtml } from '../store/html'
 import { readCategories, readIndex, updateIndex } from '../store/index'
 import { readItem, removeItem, writeItem } from '../store/items'
 import { badRequest, notFound } from '../utils/errors'
+import { createId } from '../utils/id'
 import { toMeta } from '../utils/meta'
 import { dedupeName, sanitizeFileName } from '../utils/path'
 import { filesSize, parseDesignInput, parseFiles } from '../utils/validate'
-
-function createId(): string {
-  return `d_${Date.now().toString(36)}_${randomUUID().slice(0, 8)}`
-}
 
 async function assertSubCategory(subCategoryId: string | null, category: CategoryKind): Promise<void> {
   if (!subCategoryId) {
@@ -61,7 +57,7 @@ export async function designRoutes(app: FastifyInstance): Promise<void> {
 
     const now = new Date().toISOString()
     const record: DesignRecord = {
-      id: createId(),
+      id: createId('d'),
       ...input,
       size: filesSize(input.files),
       createdAt: now,

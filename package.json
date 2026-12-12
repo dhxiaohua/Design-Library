@@ -15,7 +15,9 @@
     "build": "vite build web",
     "lint": "eslint .",
     "test": "vitest run",
-    "typecheck": "vue-tsc --noEmit -p web/tsconfig.json && tsc --noEmit -p server/tsconfig.json"
+    "typecheck": "vue-tsc --noEmit -p web/tsconfig.json && tsc --noEmit -p server/tsconfig.json && tsc --noEmit -p scripts/tsconfig.json",
+    "import:ui": "tsx scripts/import-ui.ts",
+    "verify:ui": "tsx scripts/verify-ui.ts"
   },
   "dependencies": {
     "@fastify/static": "^11.0.0",

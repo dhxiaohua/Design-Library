@@ -3,20 +3,11 @@ import type {
   Category,
   CategoryKind,
   DesignFiles,
+  DesignInput,
   DesignMeta,
   DesignRecord,
   TrashedRecord
 } from '@shared/types'
-
-/** 新建 / 更新条目时提交的内容 */
-export interface DesignInput {
-  name: string
-  description: string
-  category: CategoryKind
-  subCategoryId: string | null
-  tags: string[]
-  files: DesignFiles
-}
 
 const JSON_HEADERS = { 'Content-Type': 'application/json' }
 
@@ -32,12 +23,17 @@ async function parseError(response: Response): Promise<Error> {
   return new Error(`请求失败（HTTP ${response.status}）`)
 }
 
-async function requestJson<T>(url: string, init?: RequestInit): Promise<T> {
+/** 统一处理非 2xx 响应，供 JSON 与二进制响应复用 */
+async function requestRaw(url: string, init?: RequestInit): Promise<Response> {
   const response = await fetch(url, init)
   if (!response.ok) {
     throw await parseError(response)
   }
-  return (await response.json()) as T
+  return response
+}
+
+async function requestJson<T>(url: string, init?: RequestInit): Promise<T> {
+  return (await requestRaw(url, init)).json() as Promise<T>
 }
 
 export const api = {
@@ -67,33 +63,22 @@ export const api = {
 
   /** 草稿预览：返回后端组装好的完整 HTML，供 iframe 的 srcdoc 使用 */
   async previewDraft(files: DesignFiles): Promise<string> {
-    const response = await fetch('/api/preview', {
+    const response = await requestRaw('/api/preview', {
       method: 'POST',
       headers: JSON_HEADERS,
       body: JSON.stringify({ files })
     })
-    if (!response.ok) {
-      throw await parseError(response)
-    }
     return response.text()
   },
 
   /** 单条下载：后端流式返回 zip */
   async downloadDesign(id: string): Promise<Blob> {
-    const response = await fetch(`/api/designs/${encodeURIComponent(id)}/download`)
-    if (!response.ok) {
-      throw await parseError(response)
-    }
-    return response.blob()
+    return (await requestRaw(`/api/designs/${encodeURIComponent(id)}/download`)).blob()
   },
 
   /** 全量导出：按分类目录组织的 zip */
   async exportAll(): Promise<Blob> {
-    const response = await fetch('/api/export')
-    if (!response.ok) {
-      throw await parseError(response)
-    }
-    return response.blob()
+    return (await requestRaw('/api/export')).blob()
   },
 
   /** 删除条目：移入回收站 */

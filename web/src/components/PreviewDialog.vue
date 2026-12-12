@@ -4,6 +4,7 @@ import { CATEGORY_LABELS, type DesignRecord } from '@shared/types'
 import { api } from '@/api/client'
 import { useToastStore } from '@/stores/toast'
 import { saveBlob } from '@/utils/download'
+import { formatDateTime } from '@/utils/format'
 import CodeTabs from '@/components/CodeTabs.vue'
 
 type DeviceKey = 'desktop' | 'tablet' | 'mobile'
@@ -90,15 +91,6 @@ function handleKeydown(event: KeyboardEvent): void {
   }
 }
 
-function formatTime(iso: string): string {
-  const date = new Date(iso)
-  if (Number.isNaN(date.getTime())) {
-    return iso
-  }
-  const pad = (value: number): string => String(value).padStart(2, '0')
-  return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())} ${pad(date.getHours())}:${pad(date.getMinutes())}`
-}
-
 function scheduleScaleUpdate(): void {
   if (scaleFrame) {
     return
@@ -161,7 +153,7 @@ onBeforeUnmount(() => {
         <div class="dialog__heading">
           <h2 id="preview-dialog-title" class="dialog__title">{{ record?.name ?? '加载中…' }}</h2>
           <span v-if="record" class="dialog__meta">
-            {{ CATEGORY_LABELS[record.category] }} · 更新于 {{ formatTime(record.updatedAt) }}
+            {{ CATEGORY_LABELS[record.category] }} · 更新于 {{ formatDateTime(record.updatedAt) }}
           </span>
         </div>
 

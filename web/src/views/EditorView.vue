@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, reactive, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { CATEGORY_KINDS, CATEGORY_LABELS, type CategoryKind, type DesignFiles } from '@shared/types'
-import { api, type DesignInput } from '@/api/client'
+import { CATEGORY_KINDS, CATEGORY_LABELS, type CategoryKind, type DesignFiles, type DesignInput } from '@shared/types'
+import { api } from '@/api/client'
 import { useCategoriesStore } from '@/stores/categories'
 import { useDesignsStore } from '@/stores/designs'
 import { useToastStore } from '@/stores/toast'

@@ -26,5 +26,8 @@ server/data/
 coverage/
 .vite/
 
+# 工具工作数据
+.workbuddy/
+
 # Logs
 *.log

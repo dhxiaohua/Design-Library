@@ -1,7 +1,7 @@
 import { defineStore } from 'pinia'
 import { computed, ref, watch } from 'vue'
-import type { CategoryKind, DesignMeta } from '@shared/types'
-import { api, type DesignInput } from '@/api/client'
+import type { CategoryKind, DesignInput, DesignMeta } from '@shared/types'
+import { api } from '@/api/client'
 
 /** 卡片墙每页条数，与需求一致 */
 const PAGE_SIZE = 24

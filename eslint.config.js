@@ -21,7 +21,7 @@ export default tseslint.config(
     }
   },
   {
-    files: ['server/**/*.ts', 'shared/**/*.ts'],
+    files: ['server/**/*.ts', 'shared/**/*.ts', 'scripts/**/*.ts'],
     languageOptions: {
       globals: { ...globals.node }
     }
@@ -44,6 +44,13 @@ export default tseslint.config(
       'no-undef': 'off',
       '@typescript-eslint/no-explicit-any': 'error',
       'no-console': ['warn', { allow: ['warn', 'error'] }]
+    }
+  },
+  {
+    files: ['scripts/**/*.ts'],
+    rules: {
+      // 脚本需要把执行结果打印到终端
+      'no-console': 'off'
     }
   }
 )
