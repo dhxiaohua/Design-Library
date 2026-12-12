@@ -1,6 +1,6 @@
 import { randomUUID } from 'node:crypto'
 import { ZipArchive } from 'archiver'
-import type { FastifyInstance, FastifyRequest } from 'fastify'
+import type { FastifyInstance, FastifyReply, FastifyRequest } from 'fastify'
 import { CATEGORY_LABELS, type CategoryKind, type DesignMeta, type DesignRecord } from '../../shared/types'
 import { buildDownloadHtml, buildPreviewHtml } from '../store/html'
 import { readCategories, readIndex, updateIndex } from '../store/index'
@@ -25,10 +25,14 @@ async function assertSubCategory(subCategoryId: string | null, category: Categor
   }
 }
 
-function createArchive(request: FastifyRequest): ZipArchive {
+function createArchive(request: FastifyRequest, reply: FastifyReply): ZipArchive {
   const archive = new ZipArchive({ zlib: { level: 9 } })
   archive.on('warning', (error: Error) => request.log.warn({ err: error }, '打包告警'))
-  archive.on('error', (error: Error) => request.log.error({ err: error }, '打包失败'))
+  archive.on('error', (error: Error) => {
+    request.log.error({ err: error }, '打包失败')
+    // 流响应已发出时无法再改写错误体，直接终止响应，避免客户端一直等待
+    reply.raw.destroy(error)
+  })
   return archive
 }
 
@@ -106,7 +110,7 @@ export async function designRoutes(app: FastifyInstance): Promise<void> {
       throw notFound('条目不存在')
     }
 
-    const archive = createArchive(request)
+    const archive = createArchive(request, reply)
     const filename = `${sanitizeFileName(record.name)}.zip`
     reply
       .header('Content-Disposition', attachmentHeader(filename, `design-${record.id}.zip`))
@@ -125,7 +129,7 @@ export async function designRoutes(app: FastifyInstance): Promise<void> {
     const categoryNames = new Map(categories.map((category) => [category.id, category.name]))
     const stamp = new Date().toISOString().slice(0, 10).replace(/-/g, '')
 
-    const archive = createArchive(request)
+    const archive = createArchive(request, reply)
     reply
       .header('Content-Disposition', attachmentHeader(`design-library-${stamp}.zip`, `design-library-${stamp}.zip`))
       .type('application/zip')
