@@ -7,6 +7,7 @@ import { useCategoriesStore } from '@/stores/categories'
 import { useDesignsStore } from '@/stores/designs'
 import { useToastStore } from '@/stores/toast'
 import { saveBlob } from '@/utils/download'
+import { formatDate } from '@/utils/format'
 import LiveThumb from '@/components/LiveThumb.vue'
 
 interface Props {
@@ -90,15 +91,6 @@ async function download(): Promise<void> {
 
 /** 卡片上最多展示 3 个标签，其余留到预览弹窗 */
 const tags = computed(() => props.item.tags.slice(0, 3))
-
-function formatDate(iso: string): string {
-  const date = new Date(iso)
-  if (Number.isNaN(date.getTime())) {
-    return iso
-  }
-  const pad = (value: number): string => String(value).padStart(2, '0')
-  return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`
-}
 </script>
 
 <template>

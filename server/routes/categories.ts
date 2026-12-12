@@ -1,6 +1,6 @@
-import { randomUUID } from 'node:crypto'
 import type { FastifyInstance } from 'fastify'
 import type { Category, CategoryKind } from '../../shared/types'
+import { createId } from '../utils/id'
 import { readCategories, readIndex, updateCategories, updateIndex } from '../store/index'
 import { readItem, writeItem } from '../store/items'
 import { badRequest, notFound } from '../utils/errors'
@@ -25,7 +25,7 @@ export async function categoryRoutes(app: FastifyInstance): Promise<void> {
     assertUnique(categories, input.category, input.name)
 
     const item: Category = {
-      id: `c_${Date.now().toString(36)}_${randomUUID().slice(0, 8)}`,
+      id: createId('c'),
       category: input.category,
       name: input.name,
       createdAt: new Date().toISOString()

@@ -24,6 +24,7 @@
 | `--color-primary-hover` | `#4338CA` | 主按钮悬停 |
 | `--color-primary-soft` | `#EEF2FF` | 选中背景、标签底 |
 | `--color-danger` | `#DC2626` | 删除、错误 |
+| `--color-danger-hover` | `#B91C1C` | 危险按钮悬停 |
 | `--color-danger-soft` | `#FEF2F2` | 危险操作底 |
 | `--color-success` | `#059669` | 成功提示 |
 | `--color-overlay` | `rgba(15, 23, 42, 0.45)` | 弹窗遮罩 |

@@ -4,6 +4,7 @@ import { CATEGORY_LABELS, type TrashedRecord } from '@shared/types'
 import { useDesignsStore } from '@/stores/designs'
 import { useToastStore } from '@/stores/toast'
 import { useTrashStore } from '@/stores/trash'
+import { formatDateTime } from '@/utils/format'
 import Button from '@/components/base/Button.vue'
 import ConfirmDialog from '@/components/base/ConfirmDialog.vue'
 
@@ -23,15 +24,6 @@ function remainingDays(deletedAt: string): number {
   }
   const days = 30 - Math.floor((Date.now() - deleted) / (24 * 60 * 60 * 1000))
   return Math.max(0, days)
-}
-
-function formatTime(iso: string): string {
-  const date = new Date(iso)
-  if (Number.isNaN(date.getTime())) {
-    return iso
-  }
-  const pad = (value: number): string => String(value).padStart(2, '0')
-  return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())} ${pad(date.getHours())}:${pad(date.getMinutes())}`
 }
 
 async function restore(item: TrashedRecord): Promise<void> {
@@ -111,7 +103,7 @@ onMounted(() => {
         <div class="trash__main">
           <span class="trash__name">{{ item.name }}</span>
           <span class="trash__meta">
-            {{ CATEGORY_LABELS[item.category] }} · 删除于 {{ formatTime(item.deletedAt) }} · 剩余
+            {{ CATEGORY_LABELS[item.category] }} · 删除于 {{ formatDateTime(item.deletedAt) }} · 剩余
             {{ remainingDays(item.deletedAt) }} 天
           </span>
         </div>

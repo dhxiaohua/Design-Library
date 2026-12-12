@@ -1,17 +1,7 @@
-import { CATEGORY_KINDS, type CategoryKind, type DesignFiles } from '../../shared/types'
+import { CATEGORY_KINDS, type CategoryKind, type DesignFiles, type DesignInput } from '../../shared/types'
 import { MAX_FILE_SIZE } from '../config'
 import { badRequest } from './errors'
 import { assertId } from './path'
-
-/** 前端提交的条目内容 */
-export interface DesignInput {
-  name: string
-  description: string
-  category: CategoryKind
-  subCategoryId: string | null
-  tags: string[]
-  files: DesignFiles
-}
 
 const MAX_NAME_LENGTH = 60
 const MAX_DESCRIPTION_LENGTH = 200

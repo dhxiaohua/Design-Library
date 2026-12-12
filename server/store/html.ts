@@ -79,19 +79,9 @@ const STYLE_REF = /<link[^>]*href\s*=\s*["']?[^"'\s>]*style\.css/i
 const SCRIPT_REF = /<script[^>]*src\s*=\s*["']?[^"'\s>]*script\.js/i
 
 /**
- * 组装可离线打开的 HTML：改为引用同目录的 `./style.css` 与 `./script.js`，
- * 原文已引用则不重复插入，解压后双击 index.html 即可看到效果。
+ * 组装可离线打开的 HTML：与已保存条目的 external 预览完全等价，
+ * 引用同目录的 `./style.css` 与 `./script.js`，解压后双击 index.html 即可打开。
  */
 export function buildDownloadHtml(files: DesignFiles): string {
-  let html = normalizeDocument(files.html)
-
-  if (files.css.trim() && !STYLE_REF.test(html)) {
-    html = insertIntoHead(html, '<link rel="stylesheet" href="./style.css">')
-  }
-
-  if (files.js.trim() && !SCRIPT_REF.test(html)) {
-    html = insertIntoBody(html, '<script src="./script.js"></script>')
-  }
-
-  return html
+  return buildPreviewHtml(files, { mode: 'external' })
 }

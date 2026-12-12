@@ -16,6 +16,16 @@ export interface DesignFiles {
   js: string
 }
 
+/** 新建 / 更新条目时提交的内容，前后端共用 */
+export interface DesignInput {
+  name: string
+  description: string
+  category: CategoryKind
+  subCategoryId: string | null
+  tags: string[]
+  files: DesignFiles
+}
+
 /** 条目的元信息，存于 index.json，列表接口使用 */
 export interface DesignMeta {
   id: string
