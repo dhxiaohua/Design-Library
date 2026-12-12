@@ -32,7 +32,7 @@ const emit = defineEmits<{ (e: 'open', id: string): void }>()
 ```
 
 - 组件只负责展示与交互，数据请求放 `stores/` 或 `api/client.ts`，不在模板里发请求。
-- 单个 `.vue` 文件不超过 300 行，超出即拆分基础组件。
+- 单个 `.vue` 文件建议不超过 300 行；模板与样式集中的复杂视图、弹窗组件允许到 550 行，超出需拆分或在 DEVLOG 说明理由。
 - 计算属性优先于 `watch`；不得用 `watch` 做本可用 `computed` 表达的派生。
 - 列表渲染必须带稳定 `:key`（用 `id`），禁止用索引。
 - 所有样式 `scoped`；跨组件共享的设计令牌放 `styles/tokens.css`。

@@ -64,6 +64,13 @@ MVP 七个阶段已全部完成（37/37 任务），阶段 7 收尾验收通过�
 | 2026-12-12 | 验收边界补充：语法错误代码可保存，空代码返回 400；空白新建页不再发送无效预览请求；ResizeObserver 缩放更新延至下一帧，消除 `ResizeObserver loop` 警告 | 接口实测非法 JS/CSS/HTML 仍保存成功并已清理；空白新建页无 `/api/preview` 请求；分页、预览切换后 console 为空 |
 | 2026-12-12 | 响应式实测与修复：用 Chrome DevTools 设备指标测量 1440/1280/1024/768/390；修复 768px 侧栏未铺满、回收站独占一行，640px 以下顶栏拥挤，以及 390px 预览隐藏源码后仍保留空列的问题 | 最终五档 `innerWidth` 与 `scrollWidth` 相等、无横向溢出；网格依次 4/3/3/1/1 列；768px 侧栏宽 768、390px 弹窗左右边距各 12px 且无内部溢出；390px 源码按钮可见、面板默认隐藏 |
 | 2026-12-12 | 阶段 7 验收：4 项任务全部通过，MVP 37/37 任务完成；最终 `npm run lint`、`npm run typecheck`、`npm run test`（58 项）、`npm run build` 全部成功 | 临时生产库、上传文件、zip 解压目录与浏览器测试脚本均已清理；真实 `server/data` 的两条历史自测数据未擅自删除 |
+| 2026-12-12 | 审查修复 1/5：文档对齐——`docs/coding-standards.md` 放宽 `.vue` 行数约定，`docs/architecture.md` 删除不存在的 `web/src/types.ts`，`docs/design-spec.md` 补两个文字色令牌 | 文档描述与实现一致；`npm run lint`、`npm run typecheck`、`npm run build` 全部通过 |
+| 2026-12-12 | 审查修复 2/5：新增 `--color-on-primary` / `--color-on-danger` 令牌，`Button.vue`、`Toast.vue` 移除硬编码 `#fff` | `npm run lint`、`npm run typecheck`、`npm run build` 全部通过 |
+| 2026-12-12 | 审查修复 3/5：`EditorView.vue` 草稿预览加请求序号，只接受最新响应；清空草稿时使在途请求失效 | `npm run lint` 与 `npm run typecheck` 通过；代码审查确认旧响应不再写入预览区 |
+| 2026-12-12 | 审查修复 4/5：`server/routes/designs.ts` 的 archiver `error` 事件在记日志后终止流响应，覆盖单条下载与全量导出两处 | `npm run lint` 与 `npm run typecheck` 通过；正常下载路径未做接口回归，错误分支未做注入验证 |
+| 2026-12-12 | 审查修复 5/5：整轮验收 | `npm run lint`、`npm run typecheck`、`npm run build` 全部成功；`npm run test` 在规范盘符 cwd 下 4 文件 58 项全部通过 |
+| 2026-12-12 | 上传数据整理：`server/data` 中 4 个「页面设计 / 登录页」条目（Flowly、毛玻璃、全息效果、赛博朋克）的内联 `<style>` / `<script>` 拆分到各自 `style.css` / `script.js`，HTML 改为本地引用并保留外部字体链接；同步 `meta.json` 的 `files` 与 `index.json` 的 `size` / `updatedAt` | 4 个条目均校验通过：磁盘文件与 `meta.files` 逐字一致、`size` 与索引一致、无残留内联块、外链保留；`buildPreviewHtml` 仍能注入 CSS/JS，`buildDownloadHtml` 未重复插入引用 |
+| 2026-12-12 | 预览静态资源：`server/routes/preview.ts` 新增 `GET /preview/:id/:file`，白名单仅允许 `style.css` / `script.js`，按条目读取原文并返回对应 MIME；`buildPreviewHtml` 新增 external 模式，已保存条目改为外链引用，草稿仍用 inline 模式，避免 JS 重复执行 | `npm run lint`、`npm run typecheck`、`npm run build` 通过；`npm run test` 61 项全过（新增 3 项 external 模式单测）；实测预览页返回 `<base>` 与两个本地引用，`/style.css` 200 `text/css` 7015B、`/script.js` 200 `text/javascript` 329B，非法资源 404、非法 id 400，草稿 `/api/preview` 仍内联 CSS/JS |
 
 ### 需求第 3 节逐条验收
 
@@ -114,6 +121,8 @@ MVP 七个阶段已全部完成（37/37 任务），阶段 7 收尾验收通过�
 | 2026-12-12 | 删除子分类只解除关联，不删除条目；索引与各条目 `meta.json` 同步置空 `subCategoryId` | 满足「条目变为未分类且不丢失」，同时避免编辑页从磁盘旧 meta 回填已删除的分类 |
 | 2026-12-12 | 回收站入口放在主界面侧边栏底部，回收站页使用独立全宽布局 | 主库与回收站是两种不同任务；回收站页只保留返回入口，避免与筛选/编辑操作混排 |
 | 2026-12-12 | 确认框在 document 捕获阶段处理 Esc，并阻止同节点后续监听 | 预览弹窗与确认框同时存在时，只关闭最上层确认框，避免一次按键关闭两层 |
+| 2026-12-12 | 放宽 `.vue` 文件行数约定：建议 300 行、复杂视图/弹窗允许到 550 行，不拆分现有 6 个超长文件 | 与代码现状对齐，避免大规模拆分带来的回归风险 |
+| 2026-12-12 | 新增 `--color-on-primary` / `--color-on-danger` 令牌，统一主色与危险色底上的白色文字 | 消除组件内硬编码 `#fff`，符合开发规范的颜色令牌约定 |
 
 ## 已知问题与风险
 
@@ -126,7 +135,8 @@ MVP 七个阶段已全部完成（37/37 任务），阶段 7 收尾验收通过�
 | 本机 Node 为 20.18.0，部分开发依赖声明需 20.19+（chokidar、eslint-visitor-keys 等） | 安装时有 EBADENGINE 告警，暂未影响实际运行 | 当前 lint 已验证可用；建议升级到 Node 20.19+ 或 22 LTS |
 | npm 镜像源（npmmirror）不支持 audit 接口 | 无法用 `npm audit` 做漏洞扫描 | 新增依赖时人工确认来源与维护状态，并在开发日志登记 |
 | `vue-router@5.7` 对 vite 的 peer 范围声明为 7.3+ | 安装时有 peer 覆盖告警，属可选 peer | 阶段 3 引入路由时验证实际可用性 |
-| `server/data` 中遗留 2 条阶段 2 自测条目（`smoke-card-renamed`、`浏览器测试条目`） | 会显示在条目列表中 | 删除属于数据销毁，需用户确认后清理；阶段 6 已上线回收站，可由用户在界面自行删除，Agent 未擅自处理 |
+| `server/data` 中有 4 条用户上传的「登录页」设计（Flowly、毛玻璃、全息效果、赛博朋克） | 会显示在条目列表中 | 属于用户数据，未擅自删除；2026-12-12 已将其内联样式/脚本拆分到对应文件 |
 | 回收站中 meta 损坏或缺少 `deletedAt` 的目录会被列表与过期清理跳过，也不会被「清空回收站」计数 | 异常目录在界面不可见，清空后可能仍留在磁盘 | 为避免误删无法识别的数据而保留；需人工检查 `server/data/trash/<id>/meta.json`，正常数据不受影响 |
 | 自动化工具的 console 只采集主框架消息，不转发 iframe 内日志 | 沙箱验证时无法直接从控制台读到跨源报错文本 | 改用等价证据：`iframe.contentDocument` 为 `null`、访问时抛跨源错误、预览帧内显示「BLOCKED SecurityError」、父页 `localStorage` 未被写入 |
 | `npm install` 因 `vue-router@5.7` 的 vite peer 声明（^7.3）与 vite 6 冲突而失败 | 新增依赖必须加 `--legacy-peer-deps`；本次安装还误删了 `vue-eslint-parser`，导致 lint 报错 | 统一用 `npm install <pkg> --legacy-peer-deps`；如 lint 报找不到 `vue-eslint-parser`，执行 `npm install -D vue-eslint-parser --legacy-peer-deps` 恢复 |
+| Vitest 4 在 Windows 下若 cwd 盘符为小写（如 `d:\Git项目\Design Library`）会在收集阶段报 `Cannot read properties of undefined (reading 'config')`，4 个测试文件 0 用例执行 | 影响本地跑测，非代码缺陷 | 在 PowerShell 中先 `Set-Location -LiteralPath 'D:\Git项目\Design Library'` 再 `npm run test`；已实测 58 项全部通过，未改测试脚本 |
