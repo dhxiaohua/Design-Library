@@ -1,0 +1,21 @@
+{
+  "id": "ui_mono_card_1",
+  "name": "单色 · 文章卡",
+  "description": "目录式文章卡，序号、标题、摘要与元信息四段式",
+  "category": "card",
+  "subCategoryId": "sc_c_display",
+  "tags": [
+    "mono",
+    "card",
+    "article",
+    "list"
+  ],
+  "files": {
+    "html": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n<title>文章卡 · Monochromatic</title>\n<link rel=\"stylesheet\" href=\"./style.css\" />\n</head>\n<body>\n<main class=\"stage\">\n  <article class=\"card\">\n    <span class=\"card__no\">12</span>\n    <h2 class=\"card__title\">为什么单色更好用</h2>\n    <p class=\"card__text\">\n      当界面里只剩下明与暗，注意力就不再被颜色切碎，用户会先看见结构，再看见内容。\n    </p>\n    <div class=\"card__meta\">\n      <span>2026-12-09</span>\n      <span>6 分钟</span>\n    </div>\n    <span class=\"card__arrow\" aria-hidden=\"true\">→</span>\n  </article>\n</main>\n\n<script src=\"./script.js\"></script>\n</body>\n</html>",
+    "css": ":root{\n  --paper:#f7f8fb;\n  --surface:#ffffff;\n  --line:#e4e7ee;\n  --line-strong:#cbd0db;\n  --ink:#16181f;\n  --ink-2:#4b515f;\n  --ink-3:#8a91a0;\n  --accent:#3b47c9;\n  --sans:-apple-system,\"Segoe UI\",\"PingFang SC\",\"Microsoft YaHei\",sans-serif;\n  --mono:ui-monospace,\"Cascadia Code\",Consolas,monospace;\n}\n*{box-sizing:border-box}\nbody{\n  margin:0;\n  min-height:100vh;\n  display:grid;\n  place-items:center;\n  padding:40px 16px;\n  background:var(--paper);\n  color:var(--ink);\n  font-family:var(--sans);\n  -webkit-font-smoothing:antialiased;\n}\n.stage{width:min(420px,100%)}\n.card{\n  position:relative;\n  padding:28px 28px 24px;\n  background:var(--surface);\n  border:1px solid var(--line);\n  border-radius:4px;\n  transition:border-color .15s ease,transform .15s ease;\n}\n.card:hover{border-color:var(--line-strong);transform:translateY(-2px)}\n.card__no{\n  display:block;\n  font-family:var(--mono);\n  font-size:12px;\n  color:var(--ink-3);\n  letter-spacing:.08em;\n}\n.card__title{margin:16px 0 12px;font-size:20px;font-weight:700;line-height:1.4;letter-spacing:-.01em}\n.card__text{margin:0;font-size:14px;line-height:1.75;color:var(--ink-2)}\n.card__meta{\n  display:flex;\n  gap:18px;\n  margin-top:22px;\n  padding-top:16px;\n  border-top:1px solid var(--line);\n  font-size:12px;\n  color:var(--ink-3);\n}\n.card__arrow{\n  position:absolute;\n  top:26px;\n  right:26px;\n  font-size:16px;\n  color:var(--ink-3);\n  transition:transform .15s ease,color .15s ease;\n}\n.card:hover .card__arrow{transform:translateX(4px);color:var(--accent)}",
+    "js": "/* 键盘可达：回车打开 */\n(function () {\n  var card = document.querySelector('.card');\n  card.setAttribute('tabindex', '0');\n  card.setAttribute('role', 'link');\n  card.addEventListener('keydown', function (event) {\n    if (event.key === 'Enter' || event.key === ' ') {\n      event.preventDefault();\n      card.style.borderColor = 'var(--accent)';\n    }\n  });\n})();"
+  },
+  "size": 2659,
+  "createdAt": "2026-12-12T06:13:46.481Z",
+  "updatedAt": "2026-12-12T06:13:46.481Z"
+}

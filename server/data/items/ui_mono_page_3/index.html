@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>作品列表 · Monochromatic</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="bar">
+  <span class="bar__brand">作品集</span>
+  <span class="bar__count">共 24 件</span>
+</header>
+
+<main class="wrap">
+  <div class="filters" id="filters">
+    <button class="filter is-on" type="button" data-filter="all">全部</button>
+    <button class="filter" type="button" data-filter="brand">品牌</button>
+    <button class="filter" type="button" data-filter="print">印刷</button>
+    <button class="filter" type="button" data-filter="web">网页</button>
+  </div>
+
+  <ol class="works" id="works">
+    <li class="work" data-kind="brand">
+      <span class="work__no">01</span>
+      <span class="work__title">青苔标识系统</span>
+      <span class="work__year">2026</span>
+      <span class="work__kind">品牌</span>
+    </li>
+    <li class="work" data-kind="web">
+      <span class="work__no">02</span>
+      <span class="work__title">展览官网改版</span>
+      <span class="work__year">2026</span>
+      <span class="work__kind">网页</span>
+    </li>
+    <li class="work" data-kind="print">
+      <span class="work__no">03</span>
+      <span class="work__title">诗集排版</span>
+      <span class="work__year">2025</span>
+      <span class="work__kind">印刷</span>
+    </li>
+    <li class="work" data-kind="brand">
+      <span class="work__no">04</span>
+      <span class="work__title">窑厂品牌重塑</span>
+      <span class="work__year">2025</span>
+      <span class="work__kind">品牌</span>
+    </li>
+    <li class="work" data-kind="web">
+      <span class="work__no">05</span>
+      <span class="work__title">工具站界面</span>
+      <span class="work__year">2025</span>
+      <span class="work__kind">网页</span>
+    </li>
+    <li class="work" data-kind="print">
+      <span class="work__no">06</span>
+      <span class="work__title">年报设计</span>
+      <span class="work__year">2024</span>
+      <span class="work__kind">印刷</span>
+    </li>
+  </ol>
+
+  <p class="empty" id="empty" hidden>该分类下暂无作品</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>订阅 · 拾页</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="head">
+  <h1 class="head__title">订阅拾页</h1>
+  <span class="head__note">每季一期 · 纸质 + 电子 · 顺丰到付</span>
+</header>
+
+<main class="wrap">
+  <section class="issues">
+    <header class="section__head">
+      <h2 class="section__title">往期封面</h2>
+      <span class="section__hint" id="issueHint">已选：NO.24 2026 冬季号</span>
+    </header>
+    <ul class="issues__grid" id="issues">
+      <li class="issue is-on" data-no="NO.24 · 2026 冬季号">
+        <span class="issue__cover issue__cover--1"><span class="issue__logo">拾页</span><span class="issue__rule"></span><span class="issue__tag">慢下来的城市</span></span>
+        <span class="issue__no">NO.24</span>
+      </li>
+      <li class="issue" data-no="NO.23 · 2026 秋季号">
+        <span class="issue__cover issue__cover--2"><span class="issue__logo">拾页</span><span class="issue__rule"></span><span class="issue__tag">一间房的灯</span></span>
+        <span class="issue__no">NO.23</span>
+      </li>
+      <li class="issue" data-no="NO.22 · 2026 夏季号">
+        <span class="issue__cover issue__cover--3"><span class="issue__logo">拾页</span><span class="issue__rule"></span><span class="issue__tag">纸的重量</span></span>
+        <span class="issue__no">NO.22</span>
+      </li>
+      <li class="issue" data-no="NO.21 · 2026 春季号">
+        <span class="issue__cover issue__cover--4"><span class="issue__logo">拾页</span><span class="issue__rule"></span><span class="issue__tag">南方潮湿</span></span>
+        <span class="issue__no">NO.21</span>
+      </li>
+      <li class="issue" data-no="NO.20 · 2025 冬季号">
+        <span class="issue__cover issue__cover--5"><span class="issue__logo">拾页</span><span class="issue__rule"></span><span class="issue__tag">夜行清单</span></span>
+        <span class="issue__no">NO.20</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="plans">
+    <header class="section__head">
+      <h2 class="section__title">订阅方案</h2>
+      <span class="section__hint">随时可停</span>
+    </header>
+    <div class="plans__list" id="plans">
+      <label class="plan is-on">
+        <input type="radio" name="plan" value="68" checked />
+        <span class="plan__name">单期</span>
+        <span class="plan__price">¥ 68</span>
+        <span class="plan__desc">单本纸质 + 电子版</span>
+      </label>
+      <label class="plan">
+        <input type="radio" name="plan" value="372" />
+        <span class="plan__name">半年</span>
+        <span class="plan__price">¥ 372</span>
+        <span class="plan__desc">两期，附赠往期目录册</span>
+      </label>
+      <label class="plan">
+        <input type="radio" name="plan" value="680" />
+        <span class="plan__name">全年</span>
+        <span class="plan__price">¥ 680</span>
+        <span class="plan__desc">四期，附赠年度手提袋</span>
+      </label>
+    </div>
+  </section>
+
+  <aside class="summary">
+    <span class="summary__label">合计</span>
+    <strong class="summary__price" id="total">¥ 68</strong>
+    <span class="summary__note" id="note">单期订阅 · 顺丰到付 · 含电子版</span>
+    <button class="summary__buy" id="buy" type="button">立即订阅</button>
+    <button class="summary__sample" id="sample" type="button">先读样刊</button>
+  </aside>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

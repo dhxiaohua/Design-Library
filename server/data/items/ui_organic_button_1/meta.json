@@ -1,0 +1,21 @@
+{
+  "id": "ui_organic_button_1",
+  "name": "有机 · 胶囊按钮",
+  "description": "主按钮组演示填充、描边、幽灵与禁用四种胶囊状态，圆角 999px，点击后给出状态提示。",
+  "category": "button",
+  "subCategoryId": "sc_b_primary",
+  "tags": [
+    "organic",
+    "button",
+    "primary",
+    "pill"
+  ],
+  "files": {
+    "html": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n<title>胶囊按钮 · 有机</title>\n<link rel=\"stylesheet\" href=\"./style.css\" />\n</head>\n<body>\n<main class=\"stage\">\n  <header class=\"stage__head\">\n    <h1>胶囊按钮组</h1>\n    <p>四种状态：填充、描边、幽灵、禁用。圆角 999px，按下去微微下沉。</p>\n  </header>\n\n  <div class=\"row\">\n    <button class=\"btn btn--fill\" type=\"button\" data-state=\"填充\">订一箱蔬菜</button>\n    <button class=\"btn btn--line\" type=\"button\" data-state=\"描边\">看看农场</button>\n    <button class=\"btn btn--ghost\" type=\"button\" data-state=\"幽灵\">了解更多</button>\n    <button class=\"btn btn--fill\" type=\"button\" disabled data-state=\"填充\">已售罄</button>\n  </div>\n\n  <div class=\"row\">\n    <button class=\"btn btn--line btn--wide\" id=\"wide\" type=\"button\">订阅每周时令提醒</button>\n  </div>\n\n  <p class=\"tip\" id=\"tip\">等待操作</p>\n</main>\n\n<script src=\"./script.js\"></script>\n</body>\n</html>",
+    "css": ":root{\n  --paper:#f4eee0;\n  --paper-2:#e8e0c9;\n  --surface:#fdfaf1;\n  --ink:#2f3a2c;\n  --ink-2:#58634f;\n  --ink-3:#8b9180;\n  --moss:#5d7a4d;\n  --moss-deep:#3d5734;\n  --clay:#c0764f;\n  --oat:#e5d8ba;\n  --ochre:#c9983f;\n  --line:#dcd3bb;\n  --sans:-apple-system,\"Segoe UI\",\"PingFang SC\",\"Microsoft YaHei\",sans-serif;\n  --mono:ui-monospace,\"Cascadia Code\",Consolas,monospace;\n}\n*{box-sizing:border-box}\nbody{\n  margin:0;\n  min-height:100vh;\n  display:grid;\n  place-items:center;\n  padding:48px 16px;\n  background:\n    radial-gradient(600px 400px at 26% 4%,rgba(93,122,77,.13),transparent 62%),\n    var(--paper);\n  color:var(--ink);\n  font-family:var(--sans);\n  font-size:16px;\n  line-height:1.8;\n  -webkit-font-smoothing:antialiased;\n}\n.stage{width:min(660px,100%)}\n.stage__head{text-align:center;margin-bottom:34px}\n.stage__head h1{margin:0 0 10px;font-size:26px;font-weight:700;letter-spacing:-.01em}\n.stage__head p{margin:0;font-size:14px;color:var(--ink-3)}\n.row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-bottom:18px}\n.btn{\n  padding:13px 28px;\n  font-family:inherit;\n  font-size:15px;\n  font-weight:600;\n  border:1px solid transparent;\n  border-radius:999px;\n  cursor:pointer;\n  transition:transform .12s ease,background .18s ease,color .18s ease,border-color .18s ease;\n}\n.btn:active:not(:disabled){transform:translateY(2px)}\n.btn--fill{color:var(--surface);background:linear-gradient(140deg,var(--moss),var(--moss-deep))}\n.btn--fill:hover:not(:disabled){filter:brightness(1.1)}\n.btn--line{color:var(--moss-deep);background:transparent;border-color:var(--moss)}\n.btn--line:hover:not(:disabled){background:rgba(93,122,77,.12)}\n.btn--ghost{color:var(--ink-2);background:transparent;border-color:transparent}\n.btn--ghost:hover:not(:disabled){color:var(--ink);background:var(--paper-2)}\n.btn--wide{min-width:260px}\n.btn:disabled{\n  color:#a9ae9f;\n  background:var(--paper-2);\n  border-color:transparent;\n  cursor:not-allowed;\n}\n.tip{\n  display:block;\n  width:fit-content;\n  max-width:100%;\n  margin:28px auto 0;\n  padding:12px 20px;\n  text-align:center;\n  font-size:13px;\n  color:var(--ink-2);\n  background:var(--surface);\n  border:1px dashed var(--line);\n  border-radius:999px;\n}",
+    "js": "/* 胶囊按钮组：点击反馈与宽按钮切换 */\n(function () {\n  var tip = document.getElementById('tip');\n  var wide = document.getElementById('wide');\n\n  document.querySelectorAll('.btn').forEach(function (btn) {\n    if (btn.disabled) { return; }\n    btn.addEventListener('click', function () {\n      tip.textContent = '已触发：' + (btn.dataset.state || '') + ' — ' + btn.textContent.trim();\n    });\n  });\n\n  wide.addEventListener('click', function () {\n    var on = wide.classList.toggle('is-on');\n    wide.textContent = on ? '已订阅每周时令提醒' : '订阅每周时令提醒';\n    tip.textContent = on ? '提醒已开启' : '提醒已关闭';\n  });\n})();"
+  },
+  "size": 3952,
+  "createdAt": "2026-12-12T07:27:45.820Z",
+  "updatedAt": "2026-12-12T07:27:45.820Z"
+}

@@ -9,7 +9,7 @@
 
 MVP 七个阶段已全部完成（37/37 任务），阶段 7 收尾验收通过。UI 素材库建设完成：13 个视觉风格共 132 条素材已全部录入并通过校验，素材库当前共 136 条（含用户自建 4 条）。
 
-**版本状态**：已发布 `v1.1.0`（标签指向合并提交），`dev` 与 `main` 均已同步至 GitHub `dhxiaohua/Design-Library`。后续改动继续在 `dev` 分支开发，完成后合并回 `main`。
+**版本状态**：已发布 `v1.1.0`（标签指向合并提交），`dev` 与 `main` 均已同步至 GitHub `dhxiaohua/Design-Library`。后续改动继续在 `dev` 分支开发，完成后合并回 `main`。2026-12-14 起 `server/data/` 中的 136 条组件数据也纳入版本库。
 
 ## 已完成
 
@@ -79,6 +79,9 @@ MVP 七个阶段已全部完成（37/37 任务），阶段 7 收尾验收通过�
 | 2026-12-12 | 归档发布 v1.1.0：切到 `main` 以 `--no-ff` 合并 `dev`（合并提交 `d0b1837`），推送 `dev`、`main` 与 `v1.1.0` 标签至 GitHub `dhxiaohua/Design-Library`；`.workbuddy/` 加入 `.gitignore`；DEVLOG 补版本状态说明 | `git ls-remote` 确认远程 `refs/heads/dev`、`refs/heads/main` 与 `refs/tags/v1.1.0` 三项均已存在且指向预期提交；合并无冲突，工作区干净 |
 | 2026-12-12 | 新增应用内说明页 `/about`：新增 `web/src/views/AboutView.vue`（硬编码静态内容，含产品简介、六项功能、四步用法、13 个风格清单、键盘操作、常用命令、目录结构），`router.ts` 注册路由并带 `meta.hideSidebar`，`App.vue` 侧边栏底部新增「使用说明」入口与回收站并列 | `npm run lint`、`npm run typecheck` 通过，`npm run build` 成功（CSS 29.21kB→33.94kB，路由产物 141.28kB→148.93kB）；浏览器实测说明页六个区块全部正常渲染、13 张风格卡片齐全、侧边栏两个入口展开态（240px 侧栏内 224px 宽）与折叠态均正常；以 390px iframe 验证窄屏横排（侧边栏 `flex-direction: row`、两入口各 44×48px、`scrollWidth` 与 `clientWidth` 均为 375 无溢出）；生产环境 `GET /about` 返回 200 并回退到 index.html；`/tmp` 探针文件用后即删，工作区仅余三个预期改动文件 |
 
+| 2026-12-14 | 将运行期数据纳入版本库：`.gitignore` 移除 `server/data/` 忽略，提交 136 条组件条目（含 `index.json`、`categories.json`、`items/`、空的 `trash/`）；新增 `.gitattributes` 对 `server/data/**` 关闭换行转换，避免 CRLF 破坏逐字校验；同步修正 README 与开发规范中「数据不进版本库」的约定 | `npm run lint`、`npm run typecheck`、`npm run test`（61 项）、`npm run verify:ui`（索引与磁盘均 136 条，逐字一致）全部通过；暂存 551 文件无临时文件；随后在 `main` 以 `--no-ff` 合并并推送 GitHub |
+
+
 ### 需求第 3 节逐条验收
 
 | 模块 | 结论 | 证据 |
@@ -135,6 +138,8 @@ MVP 七个阶段已全部完成（37/37 任务），阶段 7 收尾验收通过�
 | 2026-12-12 | 极简拟物的风格标签用 `skeuomorphism` 而非 `minimal-skeuomorphism` | 后端标签长度上限为 20 字，后者 21 字会被校验拒绝；不放宽全局上限以免影响接口契约 |
 | 2026-12-12 | 子分类按「用途」划分而非按风格划分，风格维度由首个标签承载 | 同一套分类树可服务全部风格，筛选行为对用户一致；按风格建分类会让 14 个分类膨胀到上百个 |
 | 2026-12-12 | 说明页做成应用内 `/about` 路由页，内容硬编码而非运行时渲染 `docs/` 的 Markdown | 硬编码让构建产物自包含，不需引入 Markdown 解析依赖与后端文档读取接口；代价是风格清单需手动同步 |
+
+| 2026-12-14 | `server/data/` 由 git 忽略改为纳入版本库，推翻 2026-12-12 的「数据与代码分离」决策 | 按用户要求把已上传的 136 条组件一并提交到 GitHub；代价是本地运行应用会写入该目录，提交前需确认工作区变更 |
 
 ## 已知问题与风险
 

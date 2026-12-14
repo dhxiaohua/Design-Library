@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>数据报表 · Monochromatic</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="bar">
+  <span class="bar__brand">报表</span>
+  <div class="bar__right">
+    <span class="bar__period">2026 年 12 月</span>
+    <button class="bar__btn" type="button" id="export">导出</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="stats" aria-label="核心指标">
+    <article class="stat">
+      <span class="stat__label">活跃用户</span>
+      <strong class="stat__value">18,240</strong>
+      <span class="stat__delta">+6.4%</span>
+    </article>
+    <article class="stat">
+      <span class="stat__label">转化率</span>
+      <strong class="stat__value">3.82%</strong>
+      <span class="stat__delta">+0.21</span>
+    </article>
+    <article class="stat">
+      <span class="stat__label">平均停留</span>
+      <strong class="stat__value">6 m 12 s</strong>
+      <span class="stat__delta">-0.4%</span>
+    </article>
+    <article class="stat">
+      <span class="stat__label">退款率</span>
+      <strong class="stat__value">1.07%</strong>
+      <span class="stat__delta">-0.05</span>
+    </article>
+  </section>
+
+  <section class="block">
+    <header class="block__head">
+      <h2>渠道明细</h2>
+      <span class="block__hint">共 6 行</span>
+    </header>
+    <table class="table">
+      <thead>
+        <tr>
+          <th scope="col">渠道</th>
+          <th scope="col">访问</th>
+          <th scope="col">订单</th>
+          <th scope="col">转化</th>
+          <th scope="col">占比</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">自然搜索</th><td>42,810</td><td>1,642</td><td>3.83%</td><td><span class="bar-cell"><i style="width:78%"></i></span></td></tr>
+        <tr><th scope="row">直接访问</th><td>28,305</td><td>1,016</td><td>3.59%</td><td><span class="bar-cell"><i style="width:56%"></i></span></td></tr>
+        <tr><th scope="row">社群分享</th><td>17,442</td><td>702</td><td>4.02%</td><td><span class="bar-cell"><i style="width:34%"></i></span></td></tr>
+        <tr><th scope="row">邮件召回</th><td>9,180</td><td>511</td><td>5.57%</td><td><span class="bar-cell"><i style="width:18%"></i></span></td></tr>
+        <tr><th scope="row">合作投放</th><td>7,905</td><td>248</td><td>3.14%</td><td><span class="bar-cell"><i style="width:12%"></i></span></td></tr>
+        <tr><th scope="row">其他</th><td>3,214</td><td>96</td><td>2.99%</td><td><span class="bar-cell"><i style="width:6%"></i></span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="block">
+    <header class="block__head">
+      <h2>周对比</h2>
+      <span class="block__hint">单位：千次</span>
+    </header>
+    <div class="columns" id="columns">
+      <div class="column"><span class="column__bar" style="--h:52%"></span><span class="column__label">W1</span></div>
+      <div class="column"><span class="column__bar" style="--h:61%"></span><span class="column__label">W2</span></div>
+      <div class="column"><span class="column__bar" style="--h:48%"></span><span class="column__label">W3</span></div>
+      <div class="column"><span class="column__bar" style="--h:73%"></span><span class="column__label">W4</span></div>
+      <div class="column"><span class="column__bar" style="--h:66%"></span><span class="column__label">W5</span></div>
+      <div class="column"><span class="column__bar" style="--h:81%"></span><span class="column__label">W6</span></div>
+      <div class="column"><span class="column__bar" style="--h:58%"></span><span class="column__label">W7</span></div>
+      <div class="column"><span class="column__bar" style="--h:90%"></span><span class="column__label">W8</span></div>
+    </div>
+  </section>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

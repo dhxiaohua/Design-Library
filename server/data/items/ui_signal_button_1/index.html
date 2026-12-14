@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>主按钮组 · Signal</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <header class="stage__head">
+    <h1>主按钮组</h1>
+    <p>填充 / 描边 / 方形 / 禁用 —— 全部为直角硬边。</p>
+  </header>
+
+  <div class="row">
+    <button class="btn btn--fill" type="button" data-state="填充">建立链路<span class="btn__lamp"></span></button>
+    <button class="btn btn--line" type="button" data-state="描边">频道扫描<span class="btn__lamp"></span></button>
+    <button class="btn btn--square" type="button" data-state="方形">PTT<span class="btn__lamp"></span></button>
+    <button class="btn btn--fill" type="button" disabled data-state="填充">权限不足</button>
+  </div>
+
+  <div class="row">
+    <button class="btn btn--fill btn--wide" id="transmit" type="button">开始发射<span class="btn__lamp"></span></button>
+  </div>
+
+  <p class="tip" id="tip">等待操作</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

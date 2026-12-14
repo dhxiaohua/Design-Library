@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>主按钮组 · Vaporwave</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="scanline" aria-hidden="true"></div>
+
+<main class="stage">
+  <header class="stage__head">
+    <h1>主按钮组</h1>
+    <p>四种状态：渐变实心、描边、立体按下、禁用。</p>
+  </header>
+
+  <div class="row">
+    <button class="btn btn--fill" type="button" data-state="渐变实心">收听直播</button>
+    <button class="btn btn--outline" type="button" data-state="描边">查看节目单</button>
+    <button class="btn btn--solid" type="button" data-state="立体按下">加入清单</button>
+    <button class="btn btn--fill" type="button" disabled data-state="渐变实心">会员专享</button>
+  </div>
+
+  <div class="row">
+    <button class="btn btn--fill btn--wide" type="button" id="play" data-state="渐变实心">▶ 开始播放</button>
+  </div>
+
+  <p class="tip" id="tip">等待操作</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

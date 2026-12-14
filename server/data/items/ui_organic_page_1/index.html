@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>苔野农场 · 有机</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav">
+  <span class="nav__brand">苔野农场</span>
+  <nav class="nav__links">
+    <a class="nav__link is-on" href="#">农场</a>
+    <a class="nav__link" href="#">时令箱</a>
+    <a class="nav__link" href="#">关于我们</a>
+  </nav>
+  <button class="nav__cta" id="visit" type="button">预约参观</button>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero__copy">
+      <span class="hero__eyebrow">第 7 季 · 土壤休耕轮作</span>
+      <h1 class="hero__title">把土地<br />还给土地</h1>
+      <p class="hero__text">
+        苔野是一座建在溪谷边的小农场。我们不用除草剂，不催熟果子，
+        只做一件事：让土壤慢慢恢复它该有的样子，再把收成分给你。
+      </p>
+      <div class="hero__actions">
+        <button class="btn btn--solid" id="box" type="button">订一箱本季蔬菜</button>
+        <button class="btn btn--ghost" id="tour" type="button">看看农场</button>
+      </div>
+      <p class="hero__note">本周已有 <strong id="count">128</strong> 户人家订走蔬菜箱</p>
+    </div>
+
+    <div class="hero__shape" aria-hidden="true">
+      <span class="hero__blob"></span>
+      <span class="hero__leaf"></span>
+      <svg class="hero__vein" viewBox="0 0 200 200">
+        <path d="M34 178 C68 136 88 92 96 26" />
+        <path d="M60 142 C86 138 106 128 120 110" />
+        <path d="M78 104 C100 102 118 92 130 76" />
+      </svg>
+    </div>
+  </section>
+
+  <section class="crops">
+    <header class="crops__head">
+      <h2 class="crops__title">这一垄种了什么</h2>
+      <span class="crops__hint">晨间记录 · 12 月 12 日</span>
+    </header>
+    <ul class="crops__list">
+      <li class="crop">
+        <span class="crop__mark crop__mark--a" aria-hidden="true"></span>
+        <span class="crop__name">羽衣甘蓝</span>
+        <span class="crop__desc">霜打过才甜，采下来两小时内装箱</span>
+      </li>
+      <li class="crop">
+        <span class="crop__mark crop__mark--b" aria-hidden="true"></span>
+        <span class="crop__name">粉番茄</span>
+        <span class="crop__desc">藤上自然红，不用乙烯催熟</span>
+      </li>
+      <li class="crop">
+        <span class="crop__mark crop__mark--c" aria-hidden="true"></span>
+        <span class="crop__name">贝贝南瓜</span>
+        <span class="crop__desc">单株只留两颗，糖分攒得足</span>
+      </li>
+      <li class="crop">
+        <span class="crop__mark crop__mark--d" aria-hidden="true"></span>
+        <span class="crop__name">紫甘蓝</span>
+        <span class="crop__desc">与芥蓝轮作，根部留给了下一茬</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="values">
+    <article class="value value--moss">
+      <h3 class="value__title">不催熟</h3>
+      <p class="value__text">果子什么时候红，就什么时候摘。装箱那天会告诉你它是在第几天熟的。</p>
+    </article>
+    <article class="value value--clay">
+      <h3 class="value__title">不精算</h3>
+      <p class="value__text">一周的收成装满多少算多少，多出来的部分留给下一户，不做凑数。</p>
+    </article>
+    <article class="value value--mist">
+      <h3 class="value__title">不快递</h3>
+      <p class="value__text">周三清晨我们自己送到镇上驿站，来不及的下一周再送，不扔、不补。</p>
+    </article>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>苔野农场 · 溪谷路 12 号</span>
+  <span>每周三发货 · 雨雪顺延</span>
+</footer>
+
+<script src="./script.js"></script>
+</body>
+</html>

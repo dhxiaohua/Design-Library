@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>关键指标卡 · High Contrast</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <article class="card">
+    <header class="card__head">
+      <span class="card__label">本月活跃用户</span>
+      <span class="card__delta" id="delta">+12.4%</span>
+    </header>
+
+    <strong class="card__value" id="value">128,460</strong>
+
+    <div class="bars" id="bars" aria-label="近 12 期活跃用户柱状图"></div>
+
+    <div class="tabs" id="tabs">
+      <button class="tab is-on" type="button" data-range="month">月</button>
+      <button class="tab" type="button" data-range="quarter">季</button>
+      <button class="tab" type="button" data-range="year">年</button>
+    </div>
+
+    <ul class="card__stats">
+      <li><span>新增</span><strong id="s0">9,180</strong></li>
+      <li><span>流失</span><strong id="s1">2,640</strong></li>
+      <li><span>留存</span><strong id="s2">78.2%</strong></li>
+    </ul>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

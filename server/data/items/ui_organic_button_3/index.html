@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>自然控件 · 有机</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <header class="stage__head">
+    <h1>自然控件</h1>
+    <p>开关会换掉整页的色温，分段切换视角，滑块可拖动。</p>
+  </header>
+
+  <section class="panel">
+    <span class="panel__label">时段</span>
+    <div class="switch" id="switch" role="switch" aria-checked="true" tabindex="0">
+      <span class="switch__track"><span class="switch__knob"></span></span>
+      <span class="switch__text" id="switchText">日间 · 苔绿</span>
+    </div>
+
+    <span class="panel__label">视角</span>
+    <div class="seg" id="seg">
+      <span class="seg__thumb" id="thumb" aria-hidden="true"></span>
+      <button class="seg__item is-on" type="button" data-view="全景">全景</button>
+      <button class="seg__item" type="button" data-view="田垄">田垄</button>
+      <button class="seg__item" type="button" data-view="溪谷">溪谷</button>
+    </div>
+
+    <span class="panel__label">音量</span>
+    <div class="seek" id="seek">
+      <span class="seek__fill" id="fill"></span>
+      <span class="seek__knob" id="knob"></span>
+    </div>
+    <div class="seek__meta">
+      <span id="cur">30</span>
+      <span>100</span>
+    </div>
+
+    <p class="tip" id="tip">视角：全景</p>
+  </section>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

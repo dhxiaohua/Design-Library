@@ -1,0 +1,21 @@
+{
+  "id": "ui_mono_button_3",
+  "name": "单色 · 分段控件",
+  "description": "可横向滑动的分段选择器，用于视图切换",
+  "category": "button",
+  "subCategoryId": "sc_b_control",
+  "tags": [
+    "mono",
+    "button",
+    "segmented",
+    "control"
+  ],
+  "files": {
+    "html": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n<title>分段控件 · Monochromatic</title>\n<link rel=\"stylesheet\" href=\"./style.css\" />\n</head>\n<body>\n<main class=\"stage\">\n  <header class=\"stage__head\">\n    <h1>分段控件</h1>\n    <p>滑块跟随选中项移动，键盘左右方向键亦可切换。</p>\n  </header>\n\n  <div class=\"seg\" id=\"seg\">\n    <span class=\"seg__thumb\" id=\"thumb\" aria-hidden=\"true\"></span>\n    <button class=\"seg__item is-on\" type=\"button\" data-index=\"0\">列表</button>\n    <button class=\"seg__item\" type=\"button\" data-index=\"1\">网格</button>\n    <button class=\"seg__item\" type=\"button\" data-index=\"2\">看板</button>\n    <button class=\"seg__item\" type=\"button\" data-index=\"3\">日历</button>\n  </div>\n\n  <p class=\"tip\" id=\"tip\">当前视图：列表</p>\n</main>\n\n<script src=\"./script.js\"></script>\n</body>\n</html>",
+    "css": ":root{\n  --paper:#f7f8fb;\n  --surface:#ffffff;\n  --line:#e4e7ee;\n  --line-strong:#cbd0db;\n  --ink:#16181f;\n  --ink-2:#4b515f;\n  --ink-3:#8a91a0;\n  --accent:#3b47c9;\n  --sans:-apple-system,\"Segoe UI\",\"PingFang SC\",\"Microsoft YaHei\",sans-serif;\n  --mono:ui-monospace,\"Cascadia Code\",Consolas,monospace;\n}\n*{box-sizing:border-box}\nbody{\n  margin:0;\n  min-height:100vh;\n  display:grid;\n  place-items:center;\n  padding:48px 16px;\n  background:var(--paper);\n  color:var(--ink);\n  font-family:var(--sans);\n  -webkit-font-smoothing:antialiased;\n}\n.stage{width:min(560px,100%)}\n.stage__head{text-align:center;margin-bottom:30px}\n.stage__head h1{margin:0 0 10px;font-size:24px;font-weight:700}\n.stage__head p{margin:0;font-size:14px;color:var(--ink-3)}\n.seg{\n  position:relative;\n  display:grid;\n  grid-template-columns:repeat(4,1fr);\n  gap:0;\n  padding:4px;\n  background:#eef0f5;\n  border:1px solid var(--line);\n  border-radius:6px;\n}\n.seg__thumb{\n  position:absolute;\n  top:4px;\n  bottom:4px;\n  left:4px;\n  width:calc((100% - 8px) / 4);\n  background:var(--surface);\n  border:1px solid var(--line-strong);\n  border-radius:4px;\n  box-shadow:0 1px 2px rgba(22,24,31,.06);\n  transition:transform .18s ease;\n}\n.seg__item{\n  position:relative;\n  z-index:1;\n  height:36px;\n  font-family:inherit;\n  font-size:14px;\n  color:var(--ink-3);\n  background:transparent;\n  border:0;\n  cursor:pointer;\n  transition:color .15s ease;\n}\n.seg__item:hover{color:var(--ink-2)}\n.seg__item.is-on{color:var(--ink);font-weight:600}\n.tip{\n  margin:26px 0 0;\n  text-align:center;\n  font-size:13px;\n  color:var(--ink-3);\n}",
+    "js": "/* 分段切换：滑块位移 + 文字提示 */\n(function () {\n  var seg = document.getElementById('seg');\n  var thumb = document.getElementById('thumb');\n  var tip = document.getElementById('tip');\n  var items = Array.prototype.slice.call(seg.querySelectorAll('.seg__item'));\n\n  function select(index) {\n    items.forEach(function (item, i) {\n      item.classList.toggle('is-on', i === index);\n    });\n    thumb.style.transform = 'translateX(' + index * 100 + '%)';\n    tip.textContent = '当前视图：' + items[index].textContent.trim();\n  }\n\n  items.forEach(function (item, index) {\n    item.addEventListener('click', function () { select(index); });\n  });\n\n  seg.addEventListener('keydown', function (event) {\n    if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') { return; }\n    var current = items.findIndex(function (item) { return item.classList.contains('is-on'); });\n    var next = event.key === 'ArrowRight'\n      ? (current + 1) % items.length\n      : (current - 1 + items.length) % items.length;\n    event.preventDefault();\n    select(next);\n  });\n})();"
+  },
+  "size": 3603,
+  "createdAt": "2026-12-12T06:13:46.481Z",
+  "updatedAt": "2026-12-12T06:13:46.481Z"
+}

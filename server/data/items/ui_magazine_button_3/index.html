@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>翻页控件 · 拾页</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <header class="stage__head">
+    <h1 class="stage__title">翻页控件</h1>
+    <span class="stage__note">ISSUE NAVIGATION</span>
+  </header>
+
+  <section class="issue">
+    <button class="nav" id="prev" type="button">上一期</button>
+    <div class="issue__info">
+      <span class="issue__no" id="no">NO.24</span>
+      <span class="issue__name" id="name">慢下来的城市</span>
+    </div>
+    <button class="nav" id="next" type="button">下一期</button>
+  </section>
+
+  <section class="stepper">
+    <span class="stepper__label">期号步进</span>
+    <div class="stepper__ctrl">
+      <button class="step" id="minus" type="button" aria-label="上一期">−</button>
+      <span class="stepper__value" id="value">24</span>
+      <button class="step" id="plus" type="button" aria-label="下一期">+</button>
+    </div>
+  </section>
+
+  <section class="progress">
+    <div class="progress__head">
+      <span>阅读进度</span>
+      <span id="pageText">第 3 页 / 共 48 页</span>
+    </div>
+    <div class="progress__track" id="track">
+      <span class="progress__fill" id="fill"></span>
+    </div>
+    <div class="progress__marks" aria-hidden="true">
+      <span>01</span><span>12</span><span>24</span><span>36</span><span>48</span>
+    </div>
+  </section>
+
+  <p class="tip" id="tip">当前：第 24 期 · 慢下来的城市</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

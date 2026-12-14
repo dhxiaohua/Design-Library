@@ -1,0 +1,86 @@
+:root{
+  --bg:#101828;
+  --panel:#1c2740;
+  --panel-2:#25365a;
+  --line:#3d5183;
+  --ink:#e9eefc;
+  --ink-2:#9db0d6;
+  --gold:#ffc63f;
+  --teal:#45d0c9;
+  --shadow:#060913;
+  --mono:ui-monospace,"Cascadia Code",Consolas,"PingFang SC","Microsoft YaHei",monospace;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  min-height:100vh;
+  display:grid;
+  place-items:center;
+  padding:48px 16px;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--mono);
+  font-size:14px;
+  line-height:1.7;
+  letter-spacing:.04em;
+  -webkit-font-smoothing:none;
+}
+.stage{width:min(680px,100%)}
+.stage__head{text-align:center;margin-bottom:32px}
+.stage__head h1{
+  margin:0 0 12px;
+  font-size:26px;
+  font-weight:700;
+  letter-spacing:.2em;
+  color:var(--gold);
+  text-shadow:2px 2px 0 var(--shadow),-2px -2px 0 var(--shadow),2px -2px 0 var(--shadow),-2px 2px 0 var(--shadow);
+}
+.stage__head p{margin:0;font-size:13px;color:var(--ink-2)}
+.row{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-bottom:24px}
+.row--stack{align-items:center}
+.btn{
+  padding:12px 26px;
+  font-family:var(--mono);
+  font-size:14px;
+  font-weight:700;
+  letter-spacing:.16em;
+  color:var(--ink);
+  background:var(--panel-2);
+  border:2px solid var(--line);
+  box-shadow:4px 4px 0 var(--shadow);
+  cursor:pointer;
+  transition:transform .05s steps(1,end),box-shadow .05s steps(1,end),color .12s steps(2,end),background .12s steps(2,end);
+}
+.btn:hover:not(:disabled){color:var(--gold);border-color:var(--gold)}
+.btn:active:not(:disabled){transform:translate(2px,2px);box-shadow:2px 2px 0 var(--shadow)}
+.btn--solid{color:#101828;background:var(--gold);border-color:var(--gold)}
+.btn--solid:hover:not(:disabled){color:#101828;background:#ffdd7d}
+.btn--gold{color:#101828;background:var(--teal);border-color:var(--teal)}
+.btn--gold:hover:not(:disabled){color:#101828;background:#6fe3dc}
+.btn--ghost{background:transparent;color:var(--ink-2)}
+.btn--ghost:hover:not(:disabled){color:var(--ink);border-color:var(--ink);background:var(--panel)}
+.btn:disabled{
+  color:#5d6a8a;
+  background:#161f35;
+  border-color:#2b3757;
+  box-shadow:none;
+  cursor:not-allowed;
+}
+.state{
+  padding:6px 14px;
+  font-size:12px;
+  letter-spacing:.14em;
+  color:var(--teal);
+  background:var(--panel);
+  border:2px solid var(--line);
+}
+.tip{
+  margin:32px 0 0;
+  padding:12px 16px;
+  text-align:center;
+  font-size:12px;
+  letter-spacing:.08em;
+  color:var(--ink-2);
+  border-left:4px solid var(--gold);
+  background:var(--panel);
+}

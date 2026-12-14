@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>控制器件 · 极简拟物</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <header class="stage__head">
+    <h1>控制器件</h1>
+    <p>开关有行程，旋钮有刻度，滑块有凹槽。拖动它们，读数会跟着走。</p>
+  </header>
+
+  <div class="panel">
+    <div class="panel__row">
+      <div class="cell">
+        <span class="cell__label">监听开关</span>
+        <button class="switch" type="button" id="switch" role="switch" aria-checked="false">
+          <span class="switch__track"><span class="switch__cap"></span></span>
+          <span class="switch__text" id="switchText">关闭</span>
+        </button>
+      </div>
+
+      <div class="cell">
+        <span class="cell__label">增益旋钮</span>
+        <div class="knob" id="knob" role="slider" tabindex="0" aria-label="增益" aria-valuemin="0" aria-valuemax="100" aria-valuenow="55">
+          <span class="knob__dial">
+            <span class="knob__ticks" aria-hidden="true"></span>
+            <span class="knob__mark"></span>
+          </span>
+          <span class="knob__value" id="knobValue">+5.5 dB</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel__row panel__row--stack">
+      <div class="cell cell--wide">
+        <span class="cell__label">低频量 <b id="bassValue">40%</b></span>
+        <input class="slider" type="range" id="bass" min="0" max="100" step="1" value="40" />
+        <span class="cell__hint">滑块轨道有凹陷，滑块停在槽里。</span>
+      </div>
+    </div>
+
+    <p class="readout" id="readout">监听关闭 · 增益 +5.5 dB · 低频 40%</p>
+  </div>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

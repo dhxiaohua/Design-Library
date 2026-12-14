@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>像素地牢 · Pixel</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="top">
+  <span class="top__logo"><i class="top__mark" aria-hidden="true"></i>PIXEL DUNGEON</span>
+  <nav class="top__nav" id="nav">
+    <a class="is-on" href="#">首页</a>
+    <a href="#">游戏</a>
+    <a href="#">下载</a>
+    <a href="#">社区</a>
+  </nav>
+  <span class="top__ver">VER 1.2.4</span>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="hero__kicker">8-BIT ADVENTURE · 2026</p>
+    <h1 class="hero__title">像素地牢</h1>
+    <p class="hero__lead">四百个房间，一把铁剑，一支火把。踏入那座会呼吸的迷宫，带回最后一枚心之碎片。</p>
+    <div class="hero__acts">
+      <button class="btn btn--solid" type="button" id="download">立即下载</button>
+      <button class="btn" type="button" id="demo">试玩 DEMO</button>
+    </div>
+    <ul class="hero__meta">
+      <li>平台 WIN / MAC</li>
+      <li>体积 42 MB</li>
+      <li>语言 简中</li>
+      <li>评价 好评如潮</li>
+    </ul>
+  </section>
+
+  <section class="shot">
+    <div class="shot__bar"><span>SCREEN_01</span><span>16 色 · 320×240</span></div>
+    <div class="scene" aria-label="像素游戏截图">
+      <span class="scene__sky"></span>
+      <span class="scene__moon"></span>
+      <span class="scene__hill scene__hill--far"></span>
+      <span class="scene__hill scene__hill--near"></span>
+      <span class="scene__ground"></span>
+      <span class="scene__tree scene__tree--a"></span>
+      <span class="scene__tree scene__tree--b"></span>
+      <span class="scene__torch"></span>
+      <span class="scene__hero"></span>
+    </div>
+  </section>
+
+  <section class="feat">
+    <h2 class="feat__title">特性</h2>
+    <ul class="feat__list">
+      <li class="feat__item">
+        <span class="feat__no">01</span>
+        <strong>400 个手工房间</strong>
+        <p>每一张地图都由 8×8 格子手工摆放，没有随机生成，因此每次通关都有固定解法。</p>
+      </li>
+      <li class="feat__item">
+        <span class="feat__no">02</span>
+        <strong>16 色调色板</strong>
+        <p>从 Game Boy 到 16-bit 主机一共还原了七套调色板，切换时整个画面同步变色。</p>
+      </li>
+      <li class="feat__item">
+        <span class="feat__no">03</span>
+        <strong>原声 8-bit 配乐</strong>
+        <p>方波与三角波由自研芯片模拟器实时生成，战斗鼓点完全跟随帧率。</p>
+      </li>
+    </ul>
+  </section>
+</main>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal__box">
+    <p class="modal__title">DEMO 试玩</p>
+    <p class="modal__text">已载入 3 个关卡的精简版本，键盘方向键移动，Z 键攻击。</p>
+    <button class="btn btn--solid" type="button" id="close">开始游戏</button>
+  </div>
+</div>
+
+<footer class="foot">
+  <span>© 2026 PIXEL DUNGEON STUDIO</span>
+  <span>ALL RIGHTS RESERVED</span>
+</footer>
+
+<script src="./script.js"></script>
+</body>
+</html>

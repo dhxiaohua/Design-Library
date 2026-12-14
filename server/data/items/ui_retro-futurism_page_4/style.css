@@ -1,0 +1,83 @@
+:root{
+  --void:#03060a;
+  --green:#5ef2a0;
+  --green-dim:rgba(94,242,160,.55);
+  --amber:#fbbf24;
+  --mono:ui-monospace,"Cascadia Code",Consolas,"Noto Sans SC",monospace;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  min-height:100vh;
+  display:grid;
+  place-items:center;
+  padding:32px 16px;
+  background:radial-gradient(800px 500px at 50% 30%,rgba(94,242,160,.10),transparent 65%),var(--void);
+  color:var(--green);
+  font-family:var(--mono);
+  -webkit-font-smoothing:antialiased;
+}
+.crt{
+  position:fixed;
+  inset:0;
+  z-index:3;
+  pointer-events:none;
+  background:repeating-linear-gradient(180deg,rgba(0,0,0,.28) 0 1px,transparent 1px 3px);
+}
+.terminal{
+  position:relative;
+  z-index:2;
+  width:min(760px,100%);
+  border:1px solid rgba(94,242,160,.34);
+  background:rgba(3,8,6,.92);
+  box-shadow:0 0 44px rgba(94,242,160,.14),inset 0 0 60px rgba(94,242,160,.05);
+}
+.terminal__bar{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  padding:10px 14px;
+  border-bottom:1px solid rgba(94,242,160,.24);
+  background:rgba(94,242,160,.05);
+}
+.terminal__dot{width:9px;height:9px;border-radius:50%;background:rgba(94,242,160,.35)}
+.terminal__dot:first-child{background:rgba(251,113,133,.7)}
+.terminal__dot:nth-child(2){background:rgba(251,191,36,.7)}
+.terminal__dot:nth-child(3){background:rgba(94,242,160,.7)}
+.terminal__title{margin-left:10px;font-size:11px;letter-spacing:.12em;color:var(--green-dim)}
+.terminal__body{
+  min-height:340px;
+  max-height:460px;
+  overflow:auto;
+  padding:20px 18px;
+  font-size:13px;
+  line-height:1.85;
+}
+.line{margin:0 0 8px;white-space:pre-wrap;word-break:break-all}
+.line--sys{color:var(--green-dim)}
+.cmd{color:var(--amber)}
+.terminal__input{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:13px 18px;
+  border-top:1px solid rgba(94,242,160,.24);
+}
+.prompt{font-size:13px;color:var(--green-dim);white-space:nowrap}
+.terminal__input input{
+  flex:1;
+  min-width:0;
+  font-family:var(--mono);
+  font-size:13px;
+  color:var(--green);
+  background:transparent;
+  border:0;
+  outline:none;
+  caret-color:var(--green);
+}
+.terminal__input input::placeholder{color:rgba(94,242,160,.35)}
+@media (max-width:560px){
+  body{padding:16px 10px}
+  .terminal__body{min-height:260px}
+  .prompt{font-size:11px}
+}

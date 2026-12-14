@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>细线控件 · 安静</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <div class="ctrl">
+    <span class="ctrl__label">亮度</span>
+    <input class="ctrl__range" id="range" type="range" min="0" max="100" value="42" aria-label="亮度" />
+    <span class="ctrl__value" id="value">42</span>
+  </div>
+
+  <div class="ctrl">
+    <span class="ctrl__label">静音</span>
+    <button class="switch" type="button" role="switch" aria-checked="false" id="switch">
+      <span class="switch__knob"></span>
+    </button>
+  </div>
+
+  <div class="ctrl">
+    <span class="ctrl__label">间隔</span>
+    <span class="stepper">
+      <button class="stepper__btn" type="button" id="minus" aria-label="减少">−</button>
+      <span class="stepper__value" id="step">5</span>
+      <button class="stepper__btn" type="button" id="plus" aria-label="增加">+</button>
+    </span>
+  </div>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

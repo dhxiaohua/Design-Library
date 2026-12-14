@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>悬停才现 · 安静</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <div class="tools" id="tools">
+    <button class="tool" type="button" data-name="放大" aria-label="放大">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="10.5" cy="10.5" r="6.5" />
+        <path d="m15.5 15.5 4.5 4.5M8 10.5h5M10.5 8v5" />
+      </svg>
+    </button>
+    <button class="tool" type="button" data-name="对齐" aria-label="对齐">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 6h16M4 12h10M4 18h16" />
+      </svg>
+    </button>
+    <button class="tool" type="button" data-name="裁切" aria-label="裁切">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M6 2v16h16M2 6h16v16" />
+      </svg>
+    </button>
+    <button class="tool" type="button" data-name="撤销" aria-label="撤销">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M9 7 4 12l5 5" />
+        <path d="M4 12h9a6 6 0 0 1 0 12h-1" />
+      </svg>
+    </button>
+    <button class="tool" type="button" data-name="删除" aria-label="删除">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 7h16M9 7V5h6v2M6 7l1 13h10l1-13" />
+      </svg>
+    </button>
+  </div>
+  <p class="hint" id="hint">悬停查看图标</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

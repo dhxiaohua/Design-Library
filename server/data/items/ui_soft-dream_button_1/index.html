@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>主按钮组 · 软甜梦幻</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="wash" aria-hidden="true">
+  <span class="wash__blob wash__blob--a"></span>
+  <span class="wash__blob wash__blob--b"></span>
+</div>
+
+<main class="stage">
+  <header class="stage__head">
+    <h1>主按钮</h1>
+    <p>大圆角药丸形，没有硬描边，悬停时轻轻浮起一点。</p>
+  </header>
+
+  <div class="group">
+    <button class="btn btn--fill" type="button">保存这份心情</button>
+    <button class="btn btn--soft" type="button">稍后再记</button>
+    <button class="btn btn--line" type="button">看看别人的日记</button>
+  </div>
+
+  <div class="group">
+    <button class="btn btn--fill" type="button" disabled>解锁回忆相册</button>
+    <button class="btn btn--soft" type="button" disabled>导出语音日记</button>
+    <button class="btn btn--line" type="button" disabled>同步到设备</button>
+  </div>
+
+  <p class="tip" id="tip">点击任意可用按钮看看反馈</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

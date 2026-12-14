@@ -1,0 +1,21 @@
+{
+  "id": "ui_quiet_card_2",
+  "name": "安静 · 一个数字",
+  "description": "极简数据卡：一个数字、一个单位与一条极小的趋势线，点击可在几组数据之间安静轮换。",
+  "category": "card",
+  "subCategoryId": "sc_c_data",
+  "tags": [
+    "quiet",
+    "card",
+    "metric",
+    "data"
+  ],
+  "files": {
+    "html": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n<title>一个数字 · 安静</title>\n<link rel=\"stylesheet\" href=\"./style.css\" />\n</head>\n<body>\n<main class=\"stage\">\n  <article class=\"metric\" id=\"metric\">\n    <span class=\"metric__label\">本周活跃</span>\n    <p class=\"metric__value\">\n      <span class=\"metric__num\" id=\"num\">1,284</span>\n      <span class=\"metric__unit\">人</span>\n    </p>\n    <svg class=\"metric__spark\" viewBox=\"0 0 132 34\" preserveAspectRatio=\"none\" aria-hidden=\"true\">\n      <path class=\"metric__line\" id=\"line\" d=\"M0 26 L24 22 L48 24 L72 15 L96 18 L132 11\" />\n    </svg>\n  </article>\n</main>\n\n<script src=\"./script.js\"></script>\n</body>\n</html>",
+    "css": ":root{\n  --paper:#faf9f6;\n  --line:#eceae4;\n  --ink:#33312e;\n  --ink-2:#6d6a63;\n  --ink-3:#9b978e;\n  --accent:#8ba6ae;\n  --sans:-apple-system,\"Segoe UI\",\"PingFang SC\",\"Microsoft YaHei\",sans-serif;\n  --mono:ui-monospace,\"Cascadia Code\",Consolas,monospace;\n}\n*{box-sizing:border-box}\nbody{\n  margin:0;\n  min-height:100vh;\n  display:grid;\n  place-items:center;\n  padding:48px 24px;\n  background:var(--paper);\n  color:var(--ink);\n  font-family:var(--sans);\n  -webkit-font-smoothing:antialiased;\n}\n.stage{width:min(300px,100%)}\n.metric{\n  padding:32px 8px 30px;\n  cursor:pointer;\n  outline:none;\n  transition:opacity .4s ease;\n}\n.metric__label{display:block;font-size:12px;letter-spacing:.18em;color:var(--ink-3)}\n.metric__value{margin:18px 0 26px;display:flex;align-items:baseline;gap:8px}\n.metric__num{\n  font-family:var(--mono);\n  font-size:40px;\n  font-weight:500;\n  letter-spacing:-.02em;\n  color:var(--ink);\n  transition:opacity .4s ease;\n}\n.metric__unit{font-size:13px;color:var(--ink-3)}\n.metric__spark{display:block;width:100%;height:34px}\n.metric__line{fill:none;stroke:var(--accent);stroke-width:1;stroke-linecap:round;stroke-linejoin:round}\n.metric.is-swap .metric__num{opacity:0}\n@media (max-width:480px){\n  .metric__num{font-size:34px}\n}",
+    "js": "/* 点击轮换数据并更新趋势线 */\n(function () {\n  var SETS = [\n    { num: '1,284', d: 'M0 26 L24 22 L48 24 L72 15 L96 18 L132 11' },\n    { num: '1,512', d: 'M0 27 L24 25 L48 18 L72 20 L96 12 L132 14' },\n    { num: '1,397', d: 'M0 21 L24 23 L48 26 L72 19 L96 21 L132 13' }\n  ];\n  var metric = document.getElementById('metric');\n  var num = document.getElementById('num');\n  var line = document.getElementById('line');\n  var at = 0;\n\n  metric.addEventListener('click', function () {\n    metric.classList.add('is-swap');\n    setTimeout(function () {\n      at = (at + 1) % SETS.length;\n      num.textContent = SETS[at].num;\n      line.setAttribute('d', SETS[at].d);\n      metric.classList.remove('is-swap');\n    }, 400);\n  });\n})();"
+  },
+  "size": 2747,
+  "createdAt": "2026-12-12T07:43:22.539Z",
+  "updatedAt": "2026-12-12T07:43:22.539Z"
+}

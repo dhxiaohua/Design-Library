@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>彩虹进度环 · Holographic</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <article class="card">
+    <header class="card__head">
+      <div>
+        <span class="card__label">模型吞吐占用</span>
+        <strong class="card__value" id="value">72<em>%</em></strong>
+      </div>
+      <span class="card__delta" id="delta">▲ 12.4%</span>
+    </header>
+
+    <div class="ring">
+      <svg class="ring__svg" viewBox="0 0 140 140" aria-label="吞吐占用进度环">
+        <defs>
+          <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#4be3ff" />
+            <stop offset="35%" stop-color="#a86bff" />
+            <stop offset="70%" stop-color="#ff5ec4" />
+            <stop offset="100%" stop-color="#ff9f43" />
+          </linearGradient>
+        </defs>
+        <circle class="ring__track" cx="70" cy="70" r="58" />
+        <circle class="ring__bar" id="bar" cx="70" cy="70" r="58" transform="rotate(-90 70 70)" />
+      </svg>
+      <div class="ring__core">
+        <strong id="ringValue">72</strong>
+        <span>占用率</span>
+      </div>
+    </div>
+
+    <ul class="card__stats">
+      <li><span>排队请求</span><strong id="q">1,284</strong></li>
+      <li><span>平均等待</span><strong id="w">38 ms</strong></li>
+      <li><span>峰值节点</span><strong id="p">cn-07</strong></li>
+    </ul>
+
+    <button class="card__btn" type="button" id="sample">模拟采样</button>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

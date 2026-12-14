@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>专辑卡 · Vaporwave</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="scanline" aria-hidden="true"></div>
+
+<main class="stage">
+  <article class="album" id="album">
+    <div class="album__cover">
+      <span class="album__disc" aria-hidden="true"></span>
+      <span class="album__sheen" aria-hidden="true"></span>
+      <button class="album__play" id="play" type="button" aria-label="播放">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5 19 12 8 19z" /></svg>
+      </button>
+    </div>
+
+    <div class="album__body">
+      <span class="album__kicker">精选歌单 · 04</span>
+      <h2 class="album__title">Neon Sunset Drive</h2>
+      <p class="album__artist">Mariko Vhs</p>
+
+      <ul class="album__tracks">
+        <li><span class="album__no">01</span><span class="album__track">Strawberry Soda</span><span class="album__len">3:43</span></li>
+        <li><span class="album__no">02</span><span class="album__track">Palm Mall After Rain</span><span class="album__len">4:17</span></li>
+        <li><span class="album__no">03</span><span class="album__track">VHS Rainbow Memory</span><span class="album__len">3:11</span></li>
+      </ul>
+
+      <footer class="album__foot">
+        <span class="album__meta">1988 · 合成器流行 · 12 首</span>
+        <span class="album__state" id="state">未播放</span>
+      </footer>
+    </div>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

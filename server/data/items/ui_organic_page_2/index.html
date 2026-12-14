@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>植物图鉴 · 有机</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span class="progress__bar" id="progress"></span></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav">
+  <span class="nav__brand">苔野图鉴</span>
+  <nav class="nav__links">
+    <a class="nav__link is-on" href="#">物种</a>
+    <a class="nav__link" href="#">栽培</a>
+    <a class="nav__link" href="#">笔记</a>
+  </nav>
+  <button class="nav__size" id="size" type="button">字号 17px</button>
+</header>
+
+<main class="wrap">
+  <article class="doc" id="doc">
+    <header class="doc__head">
+      <span class="doc__eyebrow">卷三 · 十字花科</span>
+      <h1 class="doc__title">羽衣甘蓝：被霜磨过的甜</h1>
+      <p class="doc__lead">
+        它不甜，是因为我们把它种得太暖了。甘蓝要在零下的夜里待够七个晚上，
+        叶片里的糖才肯从淀粉里走出来。
+      </p>
+      <div class="doc__meta">
+        <span>2026-12-10</span>
+        <span>阅读约 9 分钟</span>
+        <span>林岸</span>
+      </div>
+    </header>
+
+    <figure class="plate">
+      <svg class="plate__art" viewBox="0 0 320 200" aria-label="羽衣甘蓝叶脉结构示意">
+        <path class="plate__leaf" d="M160 18 C242 44 270 104 244 152 C222 190 176 186 146 158 C104 118 96 60 160 18 Z" />
+        <path class="plate__vein" d="M160 22 C158 70 160 122 168 170" />
+        <path class="plate__vein" d="M160 60 C188 60 210 56 230 44" />
+        <path class="plate__vein" d="M160 94 C190 94 214 88 236 76" />
+        <path class="plate__vein" d="M160 126 C186 128 204 122 218 112" />
+      </svg>
+      <figcaption class="plate__caption">图 1 · 主脉先分两侧，再各自分叉，叶缘始终留一圈空白</figcaption>
+    </figure>
+
+    <section class="doc__section" id="s1">
+      <h2>为什么霜是甜的</h2>
+      <p>
+        低温会让细胞里的淀粉分解成可溶糖，这是植物自带的防冻手段。
+        甜味不是为了取悦我们，而是为了让叶肉在结冰时不容易被冻穿。
+        换句话说，你在菜市场尝到的那一点甜，是它替自己扛过严寒的证据。
+      </p>
+      <blockquote class="leafquote">
+        霜降之后的第十天，甘蓝才真正开始变甜；提前一周采收，它只是棵菜。
+      </blockquote>
+    </section>
+
+    <section class="doc__section" id="s2">
+      <h2>一垄地的轮作</h2>
+      <p>
+        十字花科的根系会留在土里，把下一茬同科的菜养得很瘦。
+        所以苔野把甘蓝与豆科轮作四年一轮，让豆根把氮留在原地，
+        等甘蓝回来时刚好有现成的力气可用。
+      </p>
+      <p>
+        这套节奏不追求产量。它只保证同一块地在十年里仍然是同一块地，
+        而不是换了一批又一批的土壤。
+      </p>
+    </section>
+
+    <section class="doc__section" id="s3">
+      <h2>怎么挑</h2>
+      <p>
+        看叶片边缘有没有霜打过留下的褐斑，看梗是否脆断而不是弯折，
+        再看根那一圈是不是还带土。带土的甘蓝在冰箱里能放七天，
+        洗得太干净的那种，两天就开始发黑。
+      </p>
+    </section>
+  </article>
+
+  <aside class="side" aria-label="文章目录">
+    <span class="side__label">本页</span>
+    <ol class="side__list">
+      <li><a class="is-on" href="#s1">为什么霜是甜的</a></li>
+      <li><a href="#s2">一垄地的轮作</a></li>
+      <li><a href="#s3">怎么挑</a></li>
+    </ol>
+    <span class="side__note">本页共 2,140 字</span>
+  </aside>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

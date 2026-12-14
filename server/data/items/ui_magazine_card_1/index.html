@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>封面故事卡 · 拾页</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <article class="card" id="card">
+    <div class="card__cover">
+      <span class="card__cover-logo">拾页</span>
+      <span class="card__cover-rule"></span>
+      <span class="card__cover-title">慢下来的城市</span>
+      <span class="card__cover-no">NO.24</span>
+    </div>
+
+    <div class="card__body">
+      <span class="card__kicker">封面故事 · COVER STORY</span>
+      <h2 class="card__title" id="title">慢下来的城市</h2>
+      <p class="card__text" id="text">我们把周末交还给街道，用脚步丈量那些被导航跳过的角落。</p>
+      <p class="card__more" id="more" hidden>编辑部走访了六个街区，记录凌晨五点的批发市场、一条街的十七个门牌，以及被高楼切碎的那片天空。</p>
+
+      <footer class="card__foot">
+        <span class="card__time">阅读约 12 分钟</span>
+        <span class="card__state" id="state">未收藏</span>
+        <button class="card__book" id="book" type="button" aria-label="收藏">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-5-6 5z" /></svg>
+        </button>
+      </footer>
+      <button class="card__more-btn" id="toggle" type="button">展开摘要</button>
+    </div>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

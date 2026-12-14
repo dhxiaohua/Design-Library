@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>复古终端 · Retro Futurism</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="crt" aria-hidden="true"></div>
+
+<section class="terminal">
+  <header class="terminal__bar">
+    <span class="terminal__dot"></span>
+    <span class="terminal__dot"></span>
+    <span class="terminal__dot"></span>
+    <span class="terminal__title">orbit-shell — 80×24</span>
+  </header>
+
+  <div class="terminal__body" id="out">
+    <p class="line line--sys">ORBITAL-7 本地终端 v2.4.1 &nbsp;· &nbsp;上次登录 2026-12-11 23:07</p>
+    <p class="line">输入 <span class="cmd">help</span> 查看可用指令，输入 <span class="cmd">status</span> 获取舱段状态。</p>
+    <p class="line line--sys">加载遥测缓存… 完成（1,284 条）</p>
+  </div>
+
+  <form class="terminal__input" id="form">
+    <span class="prompt">root@orbit-7:~$</span>
+    <input id="cmd" type="text" autocomplete="off" spellcheck="false" aria-label="命令输入" />
+  </form>
+</section>
+
+<script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>维护手册 · Industrial</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="head">
+  <span class="head__code">MT-2024-017</span>
+  <span class="head__title">液压启闭机 · 维护保养手册</span>
+  <span class="head__rev">REV. B / 2026-11</span>
+</header>
+
+<main class="sheet">
+  <aside class="toc">
+    <span class="toc__label">章节</span>
+    <ol class="toc__list">
+      <li><a class="is-on" href="#c1">1 安全须知</a></li>
+      <li><a href="#c2">2 周期保养</a></li>
+      <li><a href="#c3">3 故障诊断</a></li>
+      <li><a href="#c4">4 技术参数</a></li>
+    </ol>
+    <div class="toc__meta">
+      <span>机型 HYC-320</span>
+      <span>适用吨位 32 t</span>
+    </div>
+  </aside>
+
+  <article class="doc">
+    <section class="clause" id="c1">
+      <div class="clause__no">01</div>
+      <div class="clause__body">
+        <h2 class="clause__title">安全须知</h2>
+        <p class="clause__text">
+          本机为高压液压驱动设备。检修前必须切断主电源并泄压，确认蓄能器已完全释放后
+          方可拆解管路。任何带压拆装都可能造成液压油喷射伤人或部件飞出。
+        </p>
+        <div class="alert">
+          <svg class="alert__icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3 22.5 20.5H1.5z" />
+            <path d="M12 9v5" />
+            <path d="M12 17.2h.01" />
+          </svg>
+          <div class="alert__text">
+            <strong class="alert__title">警告</strong>
+            <p>严禁在吊载状态下检修液压缸。必须先放置安全垫并卸载全部载荷。</p>
+          </div>
+        </div>
+        <ul class="notes">
+          <li><span class="notes__no">1.1</span>作业人员须佩戴安全帽、护目镜与耐油手套。</li>
+          <li><span class="notes__no">1.2</span>每周检查液压油位，油面应位于油标上下限之间。</li>
+          <li><span class="notes__no">1.3</span>液压油每 2000 工作小时或 12 个月更换一次。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="clause" id="c2">
+      <div class="clause__no">02</div>
+      <div class="clause__body">
+        <h2 class="clause__title">周期保养</h2>
+        <p class="clause__text">
+          下表列出各保养周期对应的作业项目与判定标准，超过周期未保养时系统将输出提示。
+        </p>
+        <table class="spec">
+          <thead>
+            <tr>
+              <th scope="col">周期</th>
+              <th scope="col">作业项目</th>
+              <th scope="col">判定标准</th>
+              <th scope="col">用量</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="mono">日</td><td>检查油位、油管接头</td><td>无渗漏，油位在标线内</td><td class="mono">—</td></tr>
+            <tr><td class="mono">周</td><td>润滑铰点、清洁滤芯</td><td>回油畅通，滤芯洁净</td><td class="mono">0.2 kg</td></tr>
+            <tr><td class="mono">月</td><td>紧固螺栓、检查磨损</td><td>扭矩 180 N·m 无松动</td><td class="mono">—</td></tr>
+            <tr><td class="mono">年</td><td>更换液压油、拆检密封</td><td>油品清洁度 ≤ 18/14</td><td class="mono">120 L</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="clause" id="c3">
+      <div class="clause__no">03</div>
+      <div class="clause__body">
+        <h2 class="clause__title">故障诊断</h2>
+        <p class="clause__text">
+          依据现象对照下表定位故障点。液压缸结构与关键尺寸见下方插图，拆检前请核对磨损余量。
+        </p>
+        <figure class="fig">
+          <svg class="fig__draw" viewBox="0 0 460 220" aria-label="液压缸结构剖视图与尺寸标注">
+            <defs>
+              <pattern id="hatch" width="8" height="8" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+                <line x1="0" y1="0" x2="0" y2="8" stroke="#9a968c" stroke-width="1" />
+              </pattern>
+            </defs>
+            <rect class="fig__part" x="60" y="70" width="300" height="80" />
+            <rect class="fig__part fig__part--hatch" x="60" y="70" width="40" height="80" />
+            <rect class="fig__part fig__part--hatch" x="320" y="70" width="40" height="80" />
+            <rect class="fig__rod" x="380" y="102" width="60" height="16" />
+            <rect class="fig__piston" x="250" y="88" width="22" height="44" />
+            <line class="fig__center" x1="20" y1="110" x2="440" y2="110" />
+            <g class="fig__dim">
+              <line x1="60" y1="186" x2="360" y2="186" />
+              <line x1="60" y1="178" x2="60" y2="194" />
+              <line x1="360" y1="178" x2="360" y2="194" />
+              <text x="210" y="180" text-anchor="middle">300</text>
+            </g>
+            <g class="fig__dim">
+              <line x1="418" y1="70" x2="418" y2="150" />
+              <line x1="410" y1="70" x2="426" y2="70" />
+              <line x1="410" y1="150" x2="426" y2="150" />
+              <text x="428" y="116" text-anchor="middle">Ø80</text>
+            </g>
+            <text class="fig__lead" x="24" y="60">缸体</text>
+            <text class="fig__lead" x="392" y="196">活塞杆</text>
+            <text class="fig__lead" x="236" y="212">密封组件</text>
+          </svg>
+          <figcaption class="fig__cap">图 2-1 液压缸剖视结构与关键尺寸（单位 mm）</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="clause" id="c4">
+      <div class="clause__no">04</div>
+      <div class="clause__body">
+        <h2 class="clause__title">技术参数</h2>
+        <table class="spec spec--wide">
+          <thead>
+            <tr>
+              <th scope="col">参数</th>
+              <th scope="col">型号 HYC-320</th>
+              <th scope="col">型号 HYC-500</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>额定起重量</td><td class="mono">32 t</td><td class="mono">50 t</td></tr>
+            <tr><td>最大工作压力</td><td class="mono">25 MPa</td><td class="mono">25 MPa</td></tr>
+            <tr><td>行程</td><td class="mono">800 mm</td><td class="mono">1000 mm</td></tr>
+            <tr><td>油缸内径</td><td class="mono">Ø140 mm</td><td class="mono">Ø180 mm</td></tr>
+            <tr><td>系统流量</td><td class="mono">120 L/min</td><td class="mono">160 L/min</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>专注计时 · 安静</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <div class="timer" id="timer">
+    <svg class="ring" viewBox="0 0 200 200" aria-hidden="true">
+      <circle class="ring__track" cx="100" cy="100" r="90" />
+      <circle class="ring__value" id="ring" cx="100" cy="100" r="90" />
+    </svg>
+    <span class="timer__time" id="time">25:00</span>
+  </div>
+  <button class="toggle" id="toggle" type="button">开始</button>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

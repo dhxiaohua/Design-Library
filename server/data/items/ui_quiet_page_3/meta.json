@@ -1,0 +1,21 @@
+{
+  "id": "ui_quiet_page_3",
+  "name": "安静 · 专注计时",
+  "description": "专注计时器：中央细线圆环显示进度，一行时间数字与开始/暂停按钮，此外不出现任何其他信息。",
+  "category": "page",
+  "subCategoryId": "sc_p_app",
+  "tags": [
+    "quiet",
+    "page",
+    "timer",
+    "focus"
+  ],
+  "files": {
+    "html": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n<title>专注计时 · 安静</title>\n<link rel=\"stylesheet\" href=\"./style.css\" />\n</head>\n<body>\n<main class=\"stage\">\n  <div class=\"timer\" id=\"timer\">\n    <svg class=\"ring\" viewBox=\"0 0 200 200\" aria-hidden=\"true\">\n      <circle class=\"ring__track\" cx=\"100\" cy=\"100\" r=\"90\" />\n      <circle class=\"ring__value\" id=\"ring\" cx=\"100\" cy=\"100\" r=\"90\" />\n    </svg>\n    <span class=\"timer__time\" id=\"time\">25:00</span>\n  </div>\n  <button class=\"toggle\" id=\"toggle\" type=\"button\">开始</button>\n</main>\n\n<script src=\"./script.js\"></script>\n</body>\n</html>",
+    "css": ":root{\n  --paper:#faf9f6;\n  --line:#eceae4;\n  --ink:#33312e;\n  --ink-2:#6d6a63;\n  --ink-3:#9b978e;\n  --accent:#8ba6ae;\n  --sans:-apple-system,\"Segoe UI\",\"PingFang SC\",\"Microsoft YaHei\",sans-serif;\n  --mono:ui-monospace,\"Cascadia Code\",Consolas,monospace;\n}\n*{box-sizing:border-box}\nbody{\n  margin:0;\n  min-height:100vh;\n  background:var(--paper);\n  color:var(--ink);\n  font-family:var(--sans);\n  -webkit-font-smoothing:antialiased;\n}\n.stage{\n  min-height:100vh;\n  display:flex;\n  flex-direction:column;\n  align-items:center;\n  justify-content:center;\n  gap:56px;\n  padding:48px 24px;\n}\n.timer{\n  position:relative;\n  display:grid;\n  place-items:center;\n  width:min(272px,68vw);\n  height:min(272px,68vw);\n}\n.ring{\n  position:absolute;\n  top:50%;\n  left:50%;\n  width:100%;\n  height:100%;\n  transform:translate(-50%,-50%) rotate(-90deg);\n}\n.ring__track{fill:none;stroke:var(--line);stroke-width:1.5}\n.ring__value{\n  fill:none;\n  stroke:var(--accent);\n  stroke-width:1.5;\n  stroke-linecap:round;\n  stroke-dasharray:565.5;\n  stroke-dashoffset:0;\n  transition:stroke-dashoffset .4s linear;\n}\n.timer__time{\n  position:relative;\n  font-family:var(--mono);\n  font-size:34px;\n  letter-spacing:.02em;\n  color:var(--ink);\n  transition:color .4s ease;\n}\n.timer.is-paused .timer__time{color:var(--ink-3)}\n.toggle{\n  min-width:132px;\n  padding:11px 28px;\n  font-family:inherit;\n  font-size:14px;\n  letter-spacing:.16em;\n  color:var(--ink);\n  background:transparent;\n  border:1px solid var(--line);\n  border-radius:2px;\n  cursor:pointer;\n  transition:color .35s ease,border-color .35s ease,background .35s ease;\n}\n.toggle:hover{color:var(--paper);background:var(--accent);border-color:var(--accent)}\n.toggle.is-idle{color:var(--ink-3);border-color:var(--line)}\n@media (max-width:640px){\n  .timer__time{font-size:28px}\n  .stage{gap:44px}\n}",
+    "js": "/* 倒计时与圆环进度同步 */\n(function () {\n  var CIRCLE = 565.5;\n  var TOTAL = 25 * 60;\n  var ring = document.getElementById('ring');\n  var time = document.getElementById('time');\n  var toggle = document.getElementById('toggle');\n  var timer = document.getElementById('timer');\n  var left = TOTAL;\n  var handle = null;\n\n  function render() {\n    var m = Math.floor(left / 60);\n    var s = left % 60;\n    time.textContent = (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;\n    ring.style.strokeDashoffset = String(CIRCLE * (1 - left / TOTAL));\n  }\n\n  function pause() {\n    if (handle) { clearInterval(handle); handle = null; }\n    timer.classList.add('is-paused');\n    toggle.textContent = '继续';\n  }\n\n  function play() {\n    timer.classList.remove('is-paused');\n    toggle.textContent = '暂停';\n    handle = setInterval(function () {\n      left -= 1;\n      if (left <= 0) {\n        left = 0;\n        render();\n        pause();\n        toggle.textContent = '再来一次';\n        return;\n      }\n      render();\n    }, 1000);\n  }\n\n  toggle.addEventListener('click', function () {\n    if (handle) { pause(); return; }\n    if (left <= 0) { left = TOTAL; }\n    play();\n    render();\n  });\n\n  render();\n})();"
+  },
+  "size": 3740,
+  "createdAt": "2026-12-12T07:43:22.539Z",
+  "updatedAt": "2026-12-12T07:43:22.539Z"
+}

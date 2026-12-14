@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>战斗任务卡 · Pixel</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <article class="card">
+    <header class="card__head">
+      <span class="card__quest">QUEST 07</span>
+      <span class="card__turn" id="turn">回合 1</span>
+    </header>
+
+    <div class="foe">
+      <span class="foe__icon" aria-hidden="true">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="4" y="3" width="8" height="7" /><rect x="2" y="5" width="2" height="3" /><rect x="12" y="5" width="2" height="3" /><rect x="5" y="12" width="6" height="2" /></svg>
+      </span>
+      <div class="foe__body">
+        <strong class="foe__name">泥沼史莱姆王</strong>
+        <span class="foe__track"><i class="foe__fill" id="foeFill" style="width:100%"></i></span>
+        <span class="foe__num" id="foeNum">HP 60 / 60</span>
+      </div>
+      <span class="foe__hit" id="hit" hidden>-12</span>
+    </div>
+
+    <div class="acts">
+      <button class="act act--atk" type="button" data-act="attack">攻击</button>
+      <button class="act" type="button" data-act="guard">防御</button>
+      <button class="act" type="button" data-act="potion">药水</button>
+      <button class="act" type="button" data-act="flee">逃跑</button>
+    </div>
+
+    <div class="log" id="log">
+      <p class="log__line">史莱姆王挡在通往前室的路上。</p>
+    </div>
+
+    <div class="loot" id="loot" hidden>
+      <span class="loot__label">掉落</span>
+      <span class="loot__item" id="lootItem">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="7" y="0" width="2" height="2" /><rect x="6" y="2" width="4" height="2" /><rect x="4" y="4" width="8" height="2" /><rect x="3" y="6" width="10" height="8" /><rect x="5" y="14" width="6" height="2" /></svg>
+      </span>
+      <span class="loot__name" id="lootName">治疗药水</span>
+    </div>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

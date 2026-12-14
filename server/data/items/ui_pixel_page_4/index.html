@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>角色创建 · Pixel</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="bar">
+  <span class="bar__brand">NEW GAME</span>
+  <span class="bar__step">STEP 1 / 3</span>
+</header>
+
+<main class="wrap">
+  <form class="form" id="form" novalidate>
+    <section class="block">
+      <h2 class="block__title">昵称</h2>
+      <label class="field">
+        <span class="field__label">角色名称</span>
+        <input class="field__input" type="text" name="nick" maxlength="12" placeholder="最多 12 个字符" autocomplete="off" />
+      </label>
+      <p class="error" id="error" hidden>昵称不能为空，且不能超过 12 个字符</p>
+    </section>
+
+    <section class="block">
+      <h2 class="block__title">职业</h2>
+      <div class="jobs" id="jobs">
+        <button class="job is-on" type="button" data-job="warrior" data-hp="120" data-mp="30" data-atk="18">
+          <span class="job__icon">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="7" y="0" width="2" height="2" /><rect x="6" y="2" width="4" height="8" /><rect x="4" y="10" width="8" height="2" /><rect x="7" y="12" width="2" height="4" /></svg>
+          </span>
+          <span class="job__name">战士</span>
+        </button>
+        <button class="job" type="button" data-job="mage" data-hp="70" data-mp="120" data-atk="8">
+          <span class="job__icon">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="7" y="0" width="2" height="2" /><rect x="6" y="2" width="4" height="2" /><rect x="4" y="4" width="8" height="2" /><rect x="3" y="6" width="10" height="8" /><rect x="5" y="14" width="6" height="2" /></svg>
+          </span>
+          <span class="job__name">法师</span>
+        </button>
+        <button class="job" type="button" data-job="ranger" data-hp="90" data-mp="60" data-atk="14">
+          <span class="job__icon">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="4" y="1" width="2" height="2" /><rect x="2" y="3" width="2" height="10" /><rect x="4" y="13" width="2" height="2" /><rect x="6" y="7" width="7" height="2" /><rect x="13" y="5" width="2" height="6" /><rect x="15" y="7" width="1" height="2" /></svg>
+          </span>
+          <span class="job__name">游侠</span>
+        </button>
+        <button class="job" type="button" data-job="rogue" data-hp="80" data-mp="80" data-atk="12">
+          <span class="job__icon">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="6" y="1" width="4" height="2" /><rect x="4" y="3" width="8" height="2" /><rect x="4" y="5" width="8" height="2" /><rect x="5" y="7" width="6" height="4" /><rect x="6" y="11" width="4" height="4" /></svg>
+          </span>
+          <span class="job__name">盗贼</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2 class="block__title">难度</h2>
+      <div class="seg" id="seg">
+        <button class="seg__item is-on" type="button" data-diff="1">简单</button>
+        <button class="seg__item" type="button" data-diff="2">普通</button>
+        <button class="seg__item" type="button" data-diff="3">困难</button>
+        <button class="seg__item" type="button" data-diff="4">噩梦</button>
+      </div>
+      <p class="seg__hint" id="diffHint">敌人生命 ×1.0，掉落率 100%</p>
+    </section>
+
+    <section class="block">
+      <h2 class="block__title">存档位</h2>
+      <div class="saves" id="saves">
+        <button class="save is-on" type="button" data-slot="SLOT 1">
+          <span class="save__no">SLOT 1</span>
+          <span class="save__info">Lv.12 雷恩 · 地下墓穴</span>
+          <span class="save__date">2026-11-28</span>
+        </button>
+        <button class="save" type="button" data-slot="SLOT 2">
+          <span class="save__no">SLOT 2</span>
+          <span class="save__info">空存档位</span>
+          <span class="save__date">—</span>
+        </button>
+        <button class="save" type="button" data-slot="SLOT 3">
+          <span class="save__no">SLOT 3</span>
+          <span class="save__info">空存档位</span>
+          <span class="save__date">—</span>
+        </button>
+      </div>
+    </section>
+
+    <button class="submit" type="submit">开始新游戏</button>
+  </form>
+
+  <aside class="preview">
+    <h2 class="preview__title">预览</h2>
+    <div class="preview__box">
+      <span class="preview__face" id="face"></span>
+      <span class="preview__lv" id="previewLv">LV.1</span>
+    </div>
+    <dl class="preview__stats">
+      <div><dt>生命</dt><dd id="statHp">120</dd></div>
+      <div><dt>魔力</dt><dd id="statMp">30</dd></div>
+      <div><dt>攻击</dt><dd id="statAtk">18</dd></div>
+    </dl>
+    <p class="preview__name" id="previewName">未命名旅人</p>
+    <p class="preview__meta" id="previewMeta">战士 · 简单 · SLOT 1</p>
+  </aside>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

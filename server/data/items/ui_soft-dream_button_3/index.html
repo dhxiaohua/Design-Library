@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>控制器件 · 软甜梦幻</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="wash" aria-hidden="true">
+  <span class="wash__blob wash__blob--a"></span>
+  <span class="wash__blob wash__blob--b"></span>
+</div>
+
+<main class="stage">
+  <header class="stage__head">
+    <h1>控制器件</h1>
+    <p>分段滑块、圆形开关与日期胶囊，都是软软的圆。</p>
+  </header>
+
+  <section class="block">
+    <span class="block__label">视图切换</span>
+    <div class="seg" id="seg">
+      <span class="seg__thumb" id="thumb" aria-hidden="true"></span>
+      <button class="seg__item is-on" type="button">日</button>
+      <button class="seg__item" type="button">周</button>
+      <button class="seg__item" type="button">月</button>
+    </div>
+    <p class="block__note" id="note">当前视图：日</p>
+  </section>
+
+  <section class="block">
+    <span class="block__label">每日提醒</span>
+    <div class="switch-row">
+      <span class="switch-row__text">22:30 推送一条温柔提醒</span>
+      <button class="switch is-on" id="sw" type="button" role="switch" aria-checked="true" aria-label="每日提醒开关">
+        <span class="switch__knob"></span>
+      </button>
+    </div>
+  </section>
+
+  <section class="block">
+    <span class="block__label">选择日期</span>
+    <div class="dates" id="dates">
+      <button class="date is-on" type="button" data-day="12 日">
+        <b>12</b><em>今天</em>
+      </button>
+      <button class="date" type="button" data-day="13 日">
+        <b>13</b><em>周六</em>
+      </button>
+      <button class="date" type="button" data-day="14 日">
+        <b>14</b><em>周日</em>
+      </button>
+      <button class="date" type="button" data-day="15 日">
+        <b>15</b><em>周一</em>
+      </button>
+    </div>
+    <p class="block__note" id="dateNote">已选择：12 日（今天）</p>
+  </section>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

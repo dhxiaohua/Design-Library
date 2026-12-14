@@ -1,0 +1,21 @@
+{
+  "id": "ui_quiet_card_1",
+  "name": "安静 · 引文",
+  "description": "引用卡：一段话加一行出处，除此之外什么也没有；读入时缓缓浮现，点击可摘录原文。",
+  "category": "card",
+  "subCategoryId": "sc_c_display",
+  "tags": [
+    "quiet",
+    "card",
+    "quote",
+    "display"
+  ],
+  "files": {
+    "html": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n<title>引文 · 安静</title>\n<link rel=\"stylesheet\" href=\"./style.css\" />\n</head>\n<body>\n<main class=\"stage\">\n  <figure class=\"quote\" id=\"quote\" tabindex=\"0\">\n    <blockquote class=\"quote__text\">设计是把东西变少，而不是把东西变多。</blockquote>\n    <figcaption class=\"quote__source\">迪特·拉姆斯</figcaption>\n    <span class=\"quote__note\" id=\"note\" role=\"status\">已摘录</span>\n  </figure>\n</main>\n\n<script src=\"./script.js\"></script>\n</body>\n</html>",
+    "css": ":root{\n  --paper:#faf9f6;\n  --line:#eceae4;\n  --ink:#33312e;\n  --ink-2:#6d6a63;\n  --ink-3:#9b978e;\n  --accent:#8ba6ae;\n  --sans:-apple-system,\"Segoe UI\",\"PingFang SC\",\"Microsoft YaHei\",sans-serif;\n  --mono:ui-monospace,\"Cascadia Code\",Consolas,monospace;\n}\n*{box-sizing:border-box}\nbody{\n  margin:0;\n  min-height:100vh;\n  display:grid;\n  place-items:center;\n  padding:48px 24px;\n  background:var(--paper);\n  color:var(--ink);\n  font-family:var(--sans);\n  -webkit-font-smoothing:antialiased;\n}\n.stage{width:min(440px,100%)}\n.quote{\n  position:relative;\n  margin:0;\n  padding:44px 8px 40px;\n  outline:none;\n  cursor:pointer;\n}\n.quote__text{\n  margin:0;\n  font-size:20px;\n  line-height:1.7;\n  letter-spacing:.01em;\n  color:var(--ink);\n  opacity:0;\n  transform:translateY(6px);\n  transition:opacity .8s ease,transform .8s ease;\n}\n.quote__source{\n  display:block;\n  margin-top:26px;\n  font-size:12px;\n  letter-spacing:.16em;\n  color:var(--ink-3);\n  opacity:0;\n  transform:translateY(6px);\n  transition:opacity .8s ease .18s,transform .8s ease .18s;\n}\n.quote__note{\n  position:absolute;\n  right:8px;\n  bottom:16px;\n  font-size:11px;\n  letter-spacing:.14em;\n  color:var(--accent);\n  opacity:0;\n  transition:opacity .4s ease;\n}\n.quote.is-in .quote__text{opacity:1;transform:translateY(0)}\n.quote.is-in .quote__source{opacity:1;transform:translateY(0)}\n.quote.is-copied .quote__note{opacity:1}\n@media (max-width:520px){\n  .quote__text{font-size:18px}\n  .quote{padding:32px 4px 30px}\n}",
+    "js": "/* 入场淡入与点击摘录 */\n(function () {\n  var quote = document.getElementById('quote');\n  var note = document.getElementById('note');\n  var copied = false;\n\n  function copy() {\n    var text = quote.querySelector('.quote__text').textContent.trim();\n    if (navigator.clipboard && navigator.clipboard.writeText) {\n      navigator.clipboard.writeText(text).catch(function () {});\n    }\n    copied = true;\n    quote.classList.add('is-copied');\n    setTimeout(function () {\n      copied = false;\n      quote.classList.remove('is-copied');\n    }, 1600);\n  }\n\n  quote.addEventListener('click', function () {\n    if (!copied) { copy(); }\n  });\n  quote.addEventListener('keydown', function (event) {\n    if (event.key === 'Enter' || event.key === ' ') {\n      event.preventDefault();\n      copy();\n    }\n  });\n\n  requestAnimationFrame(function () {\n    quote.classList.add('is-in');\n  });\n})();"
+  },
+  "size": 2988,
+  "createdAt": "2026-12-12T07:43:22.539Z",
+  "updatedAt": "2026-12-12T07:43:22.539Z"
+}

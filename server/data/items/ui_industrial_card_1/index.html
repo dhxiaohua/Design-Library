@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>设备卡 · Industrial</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <article class="equip">
+    <div class="equip__strip" aria-hidden="true"></div>
+
+    <header class="equip__head">
+      <div>
+        <span class="equip__no">EQ-204</span>
+        <span class="equip__model">CNC-850 / 五轴加工中心</span>
+      </div>
+      <span class="badge badge--run" id="badge">运行中</span>
+    </header>
+
+    <div class="equip__plate">
+      <svg class="equip__drawing" viewBox="0 0 220 120" aria-label="加工中心主轴示意图">
+        <rect class="d__base" x="20" y="96" width="180" height="14" />
+        <rect class="d__col" x="34" y="30" width="26" height="66" />
+        <rect class="d__arm" x="34" y="26" width="150" height="22" />
+        <rect class="d__head" x="160" y="44" width="34" height="30" />
+        <rect class="d__tool" x="172" y="74" width="10" height="22" />
+        <line class="d__axis" x1="177" y1="10" x2="177" y2="96" />
+        <text class="d__label" x="26" y="20">主轴 Z</text>
+      </svg>
+    </div>
+
+    <dl class="equip__metrics">
+      <div><dt>主轴转速</dt><dd id="rpm">3 240</dd><span>r/min</span></div>
+      <div><dt>进给倍率</dt><dd id="feed">85</dd><span>%</span></div>
+      <div><dt>振动幅值</dt><dd id="vib">1.8</dd><span>mm/s</span></div>
+      <div><dt>运行小时</dt><dd id="hours">12 480</dd><span>h</span></div>
+    </dl>
+
+    <div class="equip__bar">
+      <span class="equip__fill" id="loadFill"></span>
+      <span class="equip__target" style="left:88%"></span>
+    </div>
+    <div class="equip__scale">
+      <span>负载</span><span id="loadText">主轴负载 72%</span><span>额定 100%</span>
+    </div>
+
+    <footer class="equip__foot">
+      <button class="btn btn--danger" type="button" id="stop">停机</button>
+      <button class="btn btn--solid" type="button" id="start">启动</button>
+      <span class="equip__hint" id="hint">联锁已解除，可远程启动</span>
+    </footer>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

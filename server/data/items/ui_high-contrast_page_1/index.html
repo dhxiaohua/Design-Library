@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>无障碍长文 · High Contrast</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="bar">
+  <span class="bar__brand">ACCESSIBLE</span>
+  <nav class="bar__nav" aria-label="站点导航">
+    <a href="#">文章</a>
+    <a href="#">规范</a>
+    <a href="#">索引</a>
+  </nav>
+  <div class="bar__tools">
+    <span class="bar__size">
+      <button class="bar__sizebtn" type="button" id="fontDown" aria-label="减小字号">A−</button>
+      <button class="bar__sizebtn" type="button" id="fontUp" aria-label="增大字号">A+</button>
+    </span>
+    <button class="bar__toggle" type="button" id="mode" aria-pressed="false">高亮模式</button>
+  </div>
+</header>
+
+<main class="layout" id="main">
+  <aside class="toc" aria-label="目录">
+    <span class="toc__label">目录</span>
+    <ol class="toc__list" id="tocList">
+      <li><a class="is-on" href="#s1">对比度是第一位的</a></li>
+      <li><a href="#s2">字号决定可读性</a></li>
+      <li><a href="#s3">结构靠线条表达</a></li>
+      <li><a href="#s4">焦点必须看得见</a></li>
+    </ol>
+  </aside>
+
+  <article class="doc">
+    <header class="doc__head">
+      <span class="doc__eyebrow">无障碍笔记 · 第 04 期</span>
+      <h1 class="doc__title">看得清，才谈得上好用</h1>
+      <p class="doc__lead">
+        把界面压到最简的黑与白，剩下的一切交给字号、字重与线条。这是可达性优先的设计顺序，
+        也是所有视觉决策之前的底线。
+      </p>
+      <div class="doc__meta">
+        <span>2026-12-10</span>
+        <span>阅读约 5 分钟</span>
+        <span>周砚</span>
+      </div>
+    </header>
+
+    <section class="doc__section" id="s1">
+      <h2>对比度是第一位的</h2>
+      <p>
+        正文与背景的比值必须达到 7:1 以上，低于这个数字，视力正常的读者已经开始眯眼。
+        纯黑配纯白是 21:1，是这条规则的最优解，也是最省心的解法。
+      </p>
+      <div class="ratio" aria-label="常见配色对比度对比">
+        <div class="ratio__row">
+          <span class="ratio__k">黑字白底</span>
+          <span class="ratio__v">21:1</span>
+          <span class="ratio__bar"><i style="width:100%"></i></span>
+        </div>
+        <div class="ratio__row">
+          <span class="ratio__k">白字黑底</span>
+          <span class="ratio__v">21:1</span>
+          <span class="ratio__bar"><i style="width:100%"></i></span>
+        </div>
+        <div class="ratio__row">
+          <span class="ratio__k">深灰字白底</span>
+          <span class="ratio__v">5.3:1</span>
+          <span class="ratio__bar ratio__bar--bad"><i style="width:25%"></i></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="doc__section" id="s2">
+      <h2>字号决定可读性</h2>
+      <p>
+        正文至少 18px，行高不低于 1.8，行宽控制在 30 到 40 个字符之间。
+        字号一旦确定，标题与正文之间的层级就不再需要额外的颜色来区分。
+      </p>
+      <p>
+        顶部的 A− 与 A+ 按钮可以实时缩放全文，你可以用它检验自己的设计在不同视力条件下是否依然成立。
+      </p>
+    </section>
+
+    <section class="doc__section" id="s3">
+      <h2>结构靠线条表达</h2>
+      <p>
+        不使用浅灰辅助文字，也不需要卡片阴影。次要信息同样是黑字，只是字重更轻、字号更小；
+        区块之间用 2px 以上的实线切开，边界清楚，层级自然成立。
+      </p>
+      <blockquote class="quote">如果一段文字读起来费劲，那不是读者的问题。</blockquote>
+    </section>
+
+    <section class="doc__section" id="s4">
+      <h2>焦点必须看得见</h2>
+      <p>
+        用 Tab 键在页面里走一圈，每个获得焦点的元素都应该出现 3px 的亮黄实色外框并带偏移。
+        焦点环不是装饰，它是键盘用户唯一的定位线索。
+      </p>
+      <p>
+        右上角的高亮模式开关会把整页切换为纯黑底纯白字，用来模拟强光下的环境与电子墨水屏的阅读体验。
+      </p>
+    </section>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

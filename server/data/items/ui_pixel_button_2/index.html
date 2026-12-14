@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>图标按钮组 · Pixel</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <header class="stage__head">
+    <h1>快捷栏</h1>
+    <p>全部图标由 2px 方块拼成，无曲线、无圆角。</p>
+  </header>
+
+  <div class="bar" id="bar">
+    <button class="icon" type="button" data-count="heart" aria-label="生命">
+      <svg viewBox="0 0 16 16" aria-hidden="true">
+        <rect x="4" y="1" width="2" height="2" /><rect x="10" y="1" width="2" height="2" />
+        <rect x="2" y="3" width="4" height="2" /><rect x="10" y="3" width="4" height="2" />
+        <rect x="1" y="5" width="14" height="2" /><rect x="2" y="7" width="12" height="2" />
+        <rect x="3" y="9" width="10" height="2" /><rect x="5" y="11" width="6" height="2" />
+        <rect x="7" y="13" width="2" height="2" />
+      </svg>
+      <span class="icon__badge">3</span>
+    </button>
+
+    <button class="icon" type="button" data-count="sword" aria-label="攻击">
+      <svg viewBox="0 0 16 16" aria-hidden="true">
+        <rect x="7" y="0" width="2" height="2" /><rect x="6" y="2" width="4" height="8" />
+        <rect x="4" y="10" width="8" height="2" /><rect x="7" y="12" width="2" height="2" />
+        <rect x="6" y="14" width="4" height="2" />
+      </svg>
+    </button>
+
+    <button class="icon" type="button" data-count="shield" aria-label="防御">
+      <svg viewBox="0 0 16 16" aria-hidden="true">
+        <rect x="3" y="1" width="10" height="2" /><rect x="1" y="3" width="14" height="2" />
+        <rect x="1" y="5" width="14" height="2" /><rect x="2" y="7" width="12" height="2" />
+        <rect x="3" y="9" width="10" height="2" /><rect x="5" y="11" width="6" height="2" />
+        <rect x="7" y="13" width="2" height="2" />
+      </svg>
+    </button>
+
+    <button class="icon" type="button" data-count="star" aria-label="收藏">
+      <svg viewBox="0 0 16 16" aria-hidden="true">
+        <rect x="7" y="0" width="2" height="4" /><rect x="5" y="4" width="6" height="2" />
+        <rect x="1" y="6" width="14" height="2" /><rect x="3" y="8" width="10" height="2" />
+        <rect x="3" y="10" width="2" height="4" /><rect x="11" y="10" width="2" height="4" />
+      </svg>
+    </button>
+
+    <button class="icon" type="button" data-count="quiver" aria-label="箭袋">
+      <svg viewBox="0 0 16 16" aria-hidden="true">
+        <rect x="4" y="0" width="2" height="5" /><rect x="7" y="0" width="2" height="5" />
+        <rect x="10" y="0" width="2" height="5" /><rect x="3" y="5" width="10" height="3" />
+        <rect x="4" y="8" width="8" height="6" /><rect x="5" y="14" width="6" height="2" />
+      </svg>
+    </button>
+
+    <button class="icon" type="button" data-count="potion" aria-label="药水">
+      <svg viewBox="0 0 16 16" aria-hidden="true">
+        <rect x="7" y="0" width="2" height="2" /><rect x="6" y="2" width="4" height="2" />
+        <rect x="4" y="4" width="8" height="2" /><rect x="3" y="6" width="10" height="8" />
+        <rect x="5" y="14" width="6" height="2" />
+      </svg>
+    </button>
+
+    <span class="bar__sep" aria-hidden="true"></span>
+
+    <button class="icon" type="button" disabled aria-label="锁定">
+      <svg viewBox="0 0 16 16" aria-hidden="true">
+        <rect x="5" y="2" width="2" height="4" /><rect x="9" y="2" width="2" height="4" />
+        <rect x="4" y="6" width="8" height="8" /><rect x="7" y="9" width="2" height="3" />
+      </svg>
+    </button>
+  </div>
+
+  <p class="tip" id="tip">已选：0 项</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

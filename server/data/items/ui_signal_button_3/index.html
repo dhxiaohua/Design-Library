@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>控制器件 · Signal</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <header class="stage__head">
+    <h1>CONTROL PANEL</h1>
+    <p>旋钮可拖动旋转，推子可拖动定位，键盘方向键亦可微调。</p>
+  </header>
+
+  <section class="panel">
+    <div class="panel__label">调谐频率 TUNING</div>
+    <div class="tuner">
+      <div class="knob" id="knob" role="slider" tabindex="0" aria-valuemin="88" aria-valuemax="160" aria-valuenow="101.9" aria-label="调谐频率">
+        <svg class="knob__ring" viewBox="0 0 120 120" aria-hidden="true">
+          <circle class="knob__ticks" cx="60" cy="60" r="52" />
+          <circle class="knob__arc" id="arc" cx="60" cy="60" r="45" />
+        </svg>
+        <span class="knob__dial"></span>
+        <span class="knob__pointer" aria-hidden="true"></span>
+      </div>
+      <div class="tuner__readout">
+        <strong id="freq">101.9</strong>
+        <span>MHz</span>
+        <em id="band">FM</em>
+      </div>
+    </div>
+
+    <div class="panel__label">增益 GAIN</div>
+    <div class="fader" id="fader">
+      <span class="fader__track" id="faderTrack"><span class="fader__fill" id="faderFill"></span><span class="fader__knob" id="faderKnob"></span></span>
+      <span class="fader__value" id="faderVal">+12 dB</span>
+    </div>
+
+    <div class="panel__label">发射允许 TX</div>
+    <div class="switch" id="switch" role="switch" aria-checked="true" tabindex="0">
+      <span class="switch__track"><span class="switch__knob"></span></span>
+      <span class="switch__text" id="switchText">发射允许：开</span>
+    </div>
+
+    <div class="panel__label">频道 CHANNEL</div>
+    <div class="stepper">
+      <button class="stepper__btn" id="chDown" type="button" aria-label="上一频道">−</button>
+      <span class="stepper__value" id="chValue">CH-03</span>
+      <button class="stepper__btn" id="chUp" type="button" aria-label="下一频道">+</button>
+    </div>
+
+    <p class="tip" id="tip">频率 101.9 MHz · 频道 CH-03</p>
+  </section>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

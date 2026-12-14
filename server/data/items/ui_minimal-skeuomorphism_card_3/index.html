@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>操作清单卡 · 极简拟物</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <article class="card">
+    <header class="card__head">
+      <h2 class="card__title">开机前检查</h2>
+      <span class="card__step" id="stepText">1 / 4 已完成</span>
+    </header>
+
+    <ul class="steps" id="steps">
+      <li class="step">
+        <label class="step__label">
+          <input type="checkbox" />
+          <span class="step__box" aria-hidden="true"></span>
+          <span class="step__text">确认电源线插紧且接地良好</span>
+        </label>
+      </li>
+      <li class="step">
+        <label class="step__label">
+          <input type="checkbox" />
+          <span class="step__box" aria-hidden="true"></span>
+          <span class="step__text">机柜四角锁紧，无晃动</span>
+        </label>
+      </li>
+      <li class="step">
+        <label class="step__label">
+          <input type="checkbox" />
+          <span class="step__box" aria-hidden="true"></span>
+          <span class="step__text">冷却风道无遮挡，风扇可自由转动</span>
+        </label>
+      </li>
+      <li class="step">
+        <label class="step__label">
+          <input type="checkbox" />
+          <span class="step__box" aria-hidden="true"></span>
+          <span class="step__text">信号线缆已按端口标识接好</span>
+        </label>
+      </li>
+    </ul>
+
+    <div class="progress">
+      <div class="progress__track"><span class="progress__fill" id="fill"></span></div>
+      <span class="progress__text" id="progressText">25%</span>
+    </div>
+
+    <button class="action" type="button" id="go">开始自检</button>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>车间调度台 · Industrial</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="topbar">
+  <span class="topbar__brand">华东二厂 · 总装车间</span>
+  <span class="topbar__line">LINE-A / 冲压段</span>
+  <span class="topbar__right">
+    <span class="lamp lamp--green" aria-hidden="true"></span>
+    <span class="topbar__shift">白班 B</span>
+    <span class="topbar__clock" id="clock">08:00:00</span>
+  </span>
+</header>
+
+<main class="deck">
+  <aside class="panel">
+    <div class="panel__head">工位列表 <span id="stCount">08</span></div>
+    <ul class="stlist" id="stList">
+      <li class="st is-on" data-code="ST-01" data-name="上料辊道" data-rate="92" data-oee="88.4" data-vib="2.1" data-temp="56" data-state="运行">
+        <span class="st__code">ST-01</span>
+        <span class="st__name">上料辊道</span>
+        <span class="lamp lamp--green" aria-hidden="true"></span>
+      </li>
+      <li class="st" data-code="ST-02" data-name="冲压机 A" data-rate="86" data-oee="91.2" data-vib="1.8" data-temp="61" data-state="运行">
+        <span class="st__code">ST-02</span>
+        <span class="st__name">冲压机 A</span>
+        <span class="lamp lamp--green" aria-hidden="true"></span>
+      </li>
+      <li class="st" data-code="ST-03" data-name="模具更换台" data-rate="0" data-oee="42.5" data-vib="0.2" data-temp="32" data-state="待机">
+        <span class="st__code">ST-03</span>
+        <span class="st__name">模具更换台</span>
+        <span class="lamp lamp--amber" aria-hidden="true"></span>
+      </li>
+      <li class="st" data-code="ST-04" data-name="压力机 B" data-rate="84" data-oee="86.7" data-vib="3.4" data-temp="74" data-state="运行">
+        <span class="st__code">ST-04</span>
+        <span class="st__name">压力机 B</span>
+        <span class="lamp lamp--green" aria-hidden="true"></span>
+      </li>
+      <li class="st" data-code="ST-05" data-name="液压站" data-rate="0" data-oee="18.3" data-vib="0.6" data-temp="88" data-state="故障">
+        <span class="st__code">ST-05</span>
+        <span class="st__name">液压站</span>
+        <span class="lamp lamp--red" aria-hidden="true"></span>
+      </li>
+      <li class="st" data-code="ST-06" data-name="废料输送" data-rate="90" data-oee="93.8" data-vib="1.2" data-temp="41" data-state="运行">
+        <span class="st__code">ST-06</span>
+        <span class="st__name">废料输送</span>
+        <span class="lamp lamp--green" aria-hidden="true"></span>
+      </li>
+      <li class="st" data-code="ST-07" data-name="检漏工位" data-rate="0" data-oee="55.1" data-vib="0.4" data-temp="35" data-state="待机">
+        <span class="st__code">ST-07</span>
+        <span class="st__name">检漏工位</span>
+        <span class="lamp lamp--amber" aria-hidden="true"></span>
+      </li>
+      <li class="st" data-code="ST-08" data-name="码垛区" data-rate="87" data-oee="89.9" data-vib="1.6" data-temp="39" data-state="运行">
+        <span class="st__code">ST-08</span>
+        <span class="st__name">码垛区</span>
+        <span class="lamp lamp--green" aria-hidden="true"></span>
+      </li>
+    </ul>
+    <div class="panel__foot">运行 05 · 待机 02 · 故障 01</div>
+  </aside>
+
+  <section class="panel">
+    <div class="panel__head">产线状态 <span id="lineState">LINE-A 在线</span></div>
+    <div class="line__head">
+      <h1 class="line__title" id="stTitle">ST-01 上料辊道</h1>
+      <span class="line__badge line__badge--green" id="stState">运行</span>
+    </div>
+
+    <div class="readouts">
+      <div class="ro"><span class="ro__label">节拍</span><strong class="ro__value" id="rate">92</strong><span class="ro__unit">pcs/min</span></div>
+      <div class="ro"><span class="ro__label">稼动率</span><strong class="ro__value" id="oee">88.4</strong><span class="ro__unit">%</span></div>
+      <div class="ro"><span class="ro__label">振动</span><strong class="ro__value" id="vib">2.1</strong><span class="ro__unit">mm/s</span></div>
+      <div class="ro"><span class="ro__label">油温</span><strong class="ro__value" id="temp">56</strong><span class="ro__unit">℃</span></div>
+    </div>
+
+    <div class="gauge">
+      <span class="gauge__label">负载</span>
+      <span class="gauge__track"><span class="gauge__fill" id="loadFill"></span><span class="gauge__mark" style="left:85%"></span></span>
+      <span class="gauge__value" id="loadVal">88%</span>
+    </div>
+
+    <svg class="schem" viewBox="0 0 560 132" aria-label="冲压段工位流程示意图">
+      <defs>
+        <marker id="ind" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M0 0 10 5 0 10z" fill="#4c535e" />
+        </marker>
+      </defs>
+      <g class="schem__flow">
+        <line x1="64" y1="45" x2="76" y2="45" marker-end="url(#ind)" />
+        <line x1="130" y1="45" x2="142" y2="45" marker-end="url(#ind)" />
+        <line x1="196" y1="45" x2="208" y2="45" marker-end="url(#ind)" />
+        <line x1="262" y1="45" x2="274" y2="45" marker-end="url(#ind)" />
+        <line x1="328" y1="45" x2="340" y2="45" marker-end="url(#ind)" />
+        <line x1="394" y1="45" x2="406" y2="45" marker-end="url(#ind)" />
+        <line x1="460" y1="45" x2="472" y2="45" marker-end="url(#ind)" />
+      </g>
+      <g class="node is-on" data-code="ST-01" data-state="运行" transform="translate(12,18)">
+        <rect class="node__box" x="0" y="0" width="52" height="54" />
+        <circle class="node__lamp" cx="26" cy="13" r="4" />
+        <text class="node__code" x="26" y="35" text-anchor="middle">ST-01</text>
+        <text class="node__tag" x="26" y="48" text-anchor="middle">上料</text>
+      </g>
+      <g class="node" data-code="ST-02" data-state="运行" transform="translate(78,18)">
+        <rect class="node__box" x="0" y="0" width="52" height="54" />
+        <circle class="node__lamp" cx="26" cy="13" r="4" />
+        <text class="node__code" x="26" y="35" text-anchor="middle">ST-02</text>
+        <text class="node__tag" x="26" y="48" text-anchor="middle">冲压</text>
+      </g>
+      <g class="node" data-code="ST-03" data-state="待机" transform="translate(144,18)">
+        <rect class="node__box" x="0" y="0" width="52" height="54" />
+        <circle class="node__lamp" cx="26" cy="13" r="4" />
+        <text class="node__code" x="26" y="35" text-anchor="middle">ST-03</text>
+        <text class="node__tag" x="26" y="48" text-anchor="middle">换模</text>
+      </g>
+      <g class="node" data-code="ST-04" data-state="运行" transform="translate(210,18)">
+        <rect class="node__box" x="0" y="0" width="52" height="54" />
+        <circle class="node__lamp" cx="26" cy="13" r="4" />
+        <text class="node__code" x="26" y="35" text-anchor="middle">ST-04</text>
+        <text class="node__tag" x="26" y="48" text-anchor="middle">压型</text>
+      </g>
+      <g class="node" data-code="ST-05" data-state="故障" transform="translate(276,18)">
+        <rect class="node__box" x="0" y="0" width="52" height="54" />
+        <circle class="node__lamp" cx="26" cy="13" r="4" />
+        <text class="node__code" x="26" y="35" text-anchor="middle">ST-05</text>
+        <text class="node__tag" x="26" y="48" text-anchor="middle">液压</text>
+      </g>
+      <g class="node" data-code="ST-06" data-state="运行" transform="translate(342,18)">
+        <rect class="node__box" x="0" y="0" width="52" height="54" />
+        <circle class="node__lamp" cx="26" cy="13" r="4" />
+        <text class="node__code" x="26" y="35" text-anchor="middle">ST-06</text>
+        <text class="node__tag" x="26" y="48" text-anchor="middle">废料</text>
+      </g>
+      <g class="node" data-code="ST-07" data-state="待机" transform="translate(408,18)">
+        <rect class="node__box" x="0" y="0" width="52" height="54" />
+        <circle class="node__lamp" cx="26" cy="13" r="4" />
+        <text class="node__code" x="26" y="35" text-anchor="middle">ST-07</text>
+        <text class="node__tag" x="26" y="48" text-anchor="middle">检漏</text>
+      </g>
+      <g class="node" data-code="ST-08" data-state="运行" transform="translate(474,18)">
+        <rect class="node__box" x="0" y="0" width="52" height="54" />
+        <circle class="node__lamp" cx="26" cy="13" r="4" />
+        <text class="node__code" x="26" y="35" text-anchor="middle">ST-08</text>
+        <text class="node__tag" x="26" y="48" text-anchor="middle">码垛</text>
+      </g>
+      <line class="schem__rail" x1="12" y1="110" x2="526" y2="110" />
+      <text class="schem__note" x="12" y="126">LINE-A 冲压段 · 上料至码垛 · 单位 mm</text>
+    </svg>
+  </section>
+
+  <aside class="panel">
+    <div class="panel__head">告警面板 <span id="alCount">04</span></div>
+    <div class="hazard" aria-hidden="true"></div>
+    <ul class="alarms" id="alList">
+      <li class="al al--red" data-id="A-1182">
+        <span class="al__tag">故障</span>
+        <span class="al__msg">液压站油温超上限 88℃</span>
+        <span class="al__time">08:42</span>
+        <button class="al__ack" type="button">确认</button>
+      </li>
+      <li class="al al--red" data-id="A-1176">
+        <span class="al__tag">故障</span>
+        <span class="al__msg">压力机 B 主轴振动超限</span>
+        <span class="al__time">08:17</span>
+        <button class="al__ack" type="button">确认</button>
+      </li>
+      <li class="al al--amber" data-id="A-1170">
+        <span class="al__tag">警告</span>
+        <span class="al__msg">模具更换台待机超时 25min</span>
+        <span class="al__time">07:51</span>
+        <button class="al__ack" type="button">确认</button>
+      </li>
+      <li class="al al--amber" data-id="A-1163">
+        <span class="al__tag">警告</span>
+        <span class="al__msg">检漏工位耗材余量偏低</span>
+        <span class="al__time">07:20</span>
+        <button class="al__ack" type="button">确认</button>
+      </li>
+    </ul>
+    <div class="panel__foot" id="alFoot">未处理告警 04 条</div>
+  </aside>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

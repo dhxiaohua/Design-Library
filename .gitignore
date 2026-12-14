@@ -19,9 +19,6 @@ npm-debug.log*
 dist/
 web/dist/
 
-# 运行期数据（条目、索引、回收站）
-server/data/
-
 # 测试与缓存
 coverage/
 .vite/

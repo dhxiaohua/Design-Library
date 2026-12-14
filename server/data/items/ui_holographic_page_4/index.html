@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>极光套餐 · Holographic</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+
+<main class="stage">
+  <header class="stage__head">
+    <h1 class="stage__title">选择你的<b>光谱</b></h1>
+    <p class="stage__lead">按调用量计费，随时升级或降档，年付立省两个月。</p>
+  </header>
+
+  <div class="seg" id="seg">
+    <span class="seg__thumb" id="thumb" aria-hidden="true"></span>
+    <button class="seg__item is-on" type="button" data-cycle="month">月付</button>
+    <button class="seg__item" type="button" data-cycle="year">年付</button>
+  </div>
+
+  <section class="plans">
+    <article class="plan">
+      <header class="plan__head">
+        <span class="plan__name">微光</span>
+        <span class="plan__price"><i>¥</i><b id="price-1">0</b><em>/月</em></span>
+        <p class="plan__desc">适合刚起步的个人项目与原型验证。</p>
+      </header>
+      <ul class="plan__list">
+        <li>每月 10 万次调用</li>
+        <li>3 个并发工作流</li>
+        <li>社区支持</li>
+      </ul>
+      <button class="btn btn--glass" type="button" data-plan="微光">免费开始</button>
+    </article>
+
+    <article class="plan plan--hero">
+      <span class="plan__flag">推荐</span>
+      <header class="plan__head">
+        <span class="plan__name">虹彩</span>
+        <span class="plan__price"><i>¥</i><b id="price-2">128</b><em>/月</em></span>
+        <p class="plan__desc">面向独立开发者的完整能力与优先级队列。</p>
+      </header>
+      <ul class="plan__list">
+        <li>每月 100 万次调用</li>
+        <li>32 个并发工作流</li>
+        <li>自定义结构输出</li>
+        <li>优先技术支持</li>
+      </ul>
+      <button class="btn btn--fill" type="button" data-plan="虹彩">选择虹彩</button>
+    </article>
+
+    <article class="plan">
+      <header class="plan__head">
+        <span class="plan__name">极光</span>
+        <span class="plan__price"><i>¥</i><b id="price-3">468</b><em>/月</em></span>
+        <p class="plan__desc">多人协作、私有部署与专属客户成功。</p>
+      </header>
+      <ul class="plan__list">
+        <li>不限调用量</li>
+        <li>专属算力配额</li>
+        <li>审计与合规报表</li>
+      </ul>
+      <button class="btn btn--glass" type="button" data-plan="极光">联系销售</button>
+    </article>
+  </section>
+
+  <p class="tip" id="tip">当前计费周期：月付</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

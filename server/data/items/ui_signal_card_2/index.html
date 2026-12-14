@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>强度卡 · Signal</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <article class="card">
+    <header class="card__head">
+      <div>
+        <span class="card__label">信号强度</span>
+        <strong class="card__value" id="value">-67<em>dBm</em></strong>
+      </div>
+      <span class="grade" id="grade">B</span>
+    </header>
+
+    <div class="chart" id="chart"></div>
+    <div class="chart__axis">
+      <span>00</span><span>06</span><span>12</span><span>18</span><span>24</span>
+    </div>
+
+    <ul class="stats">
+      <li><span>峰值</span><strong id="peak">-41 dBm</strong></li>
+      <li><span>谷值</span><strong id="trough">-92 dBm</strong></li>
+      <li><span>丢包率</span><strong id="loss">0.8%</strong></li>
+    </ul>
+
+    <button class="btn" id="resample" type="button">重新采样</button>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

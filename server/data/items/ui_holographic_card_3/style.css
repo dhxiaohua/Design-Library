@@ -1,0 +1,126 @@
+:root{
+  --void:#080421;
+  --void-2:#140b34;
+  --ink:#f4efff;
+  --ink-dim:#b0a0de;
+  --c1:#4be3ff;
+  --c2:#a86bff;
+  --c3:#ff5ec4;
+  --c4:#ff9f43;
+  --sans:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  --mono:ui-monospace,"Cascadia Code",Consolas,monospace;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  min-height:100vh;
+  display:grid;
+  place-items:center;
+  gap:18px;
+  padding:44px 16px;
+  background:
+    radial-gradient(720px 440px at 18% -8%,rgba(255,94,196,.22),transparent 62%),
+    radial-gradient(640px 400px at 86% 104%,rgba(75,227,255,.2),transparent 60%),
+    linear-gradient(170deg,var(--void),var(--void-2));
+  color:var(--ink);
+  font-family:var(--sans);
+  -webkit-font-smoothing:antialiased;
+}
+.stage{display:grid;gap:16px;justify-items:center;width:min(400px,100%)}
+.vip{
+  position:relative;
+  width:100%;
+  aspect-ratio:1.586;
+  padding:24px 26px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  overflow:hidden;
+  background:
+    radial-gradient(120% 90% at 80% 0%,rgba(255,255,255,.24),transparent 58%),
+    linear-gradient(140deg,#2a1152 0%,#150a33 46%,#241041 100%);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:18px;
+  box-shadow:0 0 46px rgba(168,107,255,.34),0 26px 60px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.24);
+}
+.vip__holo{
+  position:absolute;
+  inset:-40%;
+  background:conic-gradient(from 0deg,var(--c1),var(--c2) 25%,var(--c3) 50%,var(--c4) 75%,var(--c1));
+  opacity:.38;
+  filter:blur(26px);
+  animation:spin 14s linear infinite;
+  pointer-events:none;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+.vip__sheen{
+  position:absolute;
+  inset:0;
+  background:linear-gradient(115deg,transparent 36%,rgba(255,255,255,.26) 48%,rgba(255,214,240,.12) 54%,transparent 62%);
+  transform:translateX(-65%);
+  transition:transform .75s ease;
+  pointer-events:none;
+}
+.vip:hover .vip__sheen{transform:translateX(65%)}
+.vip__head{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.vip__brand{
+  font-size:14px;
+  font-weight:700;
+  letter-spacing:.24em;
+  color:#fff;
+  text-shadow:0 2px 12px rgba(0,0,0,.6);
+}
+.vip__tier{
+  padding:4px 13px;
+  font-size:11px;
+  letter-spacing:.2em;
+  color:#120a2e;
+  background:linear-gradient(100deg,var(--c1),var(--c3));
+  border-radius:12px;
+  box-shadow:0 0 16px rgba(255,94,196,.55);
+}
+.vip__chip{
+  position:relative;
+  width:46px;height:34px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:2px;
+  padding:4px;
+  border-radius:6px;
+  background:linear-gradient(135deg,#f7e2b0,#c9a25a);
+}
+.vip__chip span{background:rgba(18,10,46,.55);border-radius:1px}
+.vip__number{
+  position:relative;
+  font-family:var(--mono);
+  font-size:19px;
+  font-weight:600;
+  letter-spacing:.12em;
+  color:#fff;
+  text-shadow:0 2px 10px rgba(0,0,0,.6);
+  cursor:pointer;
+}
+.vip__number.is-masked{letter-spacing:.28em;color:#d9c7ff}
+.vip__foot{position:relative;display:flex;flex-direction:column;gap:6px;padding-right:56px}
+.vip__holder{font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:rgba(255,255,255,.9)}
+.vip__exp{font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:rgba(255,255,255,.58)}
+.vip__seal{position:absolute;right:22px;bottom:24px;width:42px;opacity:.92}
+.vip__seal svg{width:100%;display:block}
+.vip__seal circle{fill:none;stroke:#fff;stroke-width:2;opacity:.7}
+.vip__seal-inner{stroke:var(--c1)!important;stroke-width:1.4!important;opacity:.9!important}
+.vip__seal-mark{fill:none;stroke:var(--c3);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.ops{display:flex;gap:10px}
+.ops__btn{
+  padding:9px 18px;
+  font-family:inherit;
+  font-size:13px;
+  color:var(--ink);
+  background:rgba(255,255,255,.07);
+  border:1px solid rgba(255,255,255,.18);
+  border-radius:18px;
+  cursor:pointer;
+  backdrop-filter:blur(10px);
+  transition:background .16s ease,box-shadow .16s ease;
+}
+.ops__btn:hover{background:rgba(255,255,255,.14);box-shadow:0 0 18px rgba(168,107,255,.4)}
+.tip{margin:0;font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--ink-dim)}

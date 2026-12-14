@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>公告展示卡 · High Contrast</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <article class="card" id="card">
+    <span class="card__band">重要通知</span>
+    <h2 class="card__title">12 月 20 日凌晨系统维护</h2>
+    <p class="card__text">
+      维护窗口为 02:00 至 04:00，期间控制台与数据导出将暂停使用，已保存的内容不受影响。
+    </p>
+
+    <ul class="card__list" id="detail" hidden>
+      <li>02:00 — 关闭写入通道</li>
+      <li>03:10 — 迁移归档数据</li>
+      <li>04:00 — 恢复服务并复核</li>
+    </ul>
+
+    <footer class="card__foot">
+      <span class="card__date">2026-12-18 · 运维组</span>
+      <button class="card__btn" type="button" id="more">展开详情</button>
+      <button class="card__btn card__btn--flip" type="button" id="flip">翻转为白底</button>
+    </footer>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

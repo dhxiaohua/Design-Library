@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>图标按钮组 · Industrial</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <header class="stage__head">
+    <h1>设备工具栏</h1>
+    <p>52 × 52 方形硬边图标按钮，1.5px 描边，单选激活。</p>
+  </header>
+
+  <div class="toolbar" id="toolbar">
+    <button class="icon is-on" type="button" aria-label="参数设置" data-name="参数设置">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="3.2" />
+        <path d="M12 2.8v2.6M12 18.6v2.6M2.8 12h2.6M18.6 12h2.6M5.5 5.5l1.9 1.9M16.6 16.6l1.9 1.9M18.5 5.5l-1.9 1.9M7.4 16.6l-1.9 1.9" />
+      </svg>
+    </button>
+    <button class="icon" type="button" aria-label="维护工具" data-name="维护工具">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M14.6 3.4a5.2 5.2 0 0 0-4.6 7.8l-6.4 6.4a2 2 0 0 0 2.8 2.8l6.4-6.4a5.2 5.2 0 0 0 6.6-6.6l-3 3-2.6-.7-.7-2.6z" />
+      </svg>
+    </button>
+    <button class="icon" type="button" aria-label="电源" data-name="电源">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 3v9" />
+        <path d="M7.4 6.6a7 7 0 1 0 9.2 0" />
+      </svg>
+    </button>
+    <button class="icon" type="button" aria-label="安全警示" data-name="安全警示">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 3.4 22 20.6H2z" />
+        <path d="M12 9.4v5" />
+        <path d="M12 17.2h.01" />
+      </svg>
+    </button>
+    <span class="toolbar__sep" aria-hidden="true"></span>
+    <button class="icon" type="button" aria-label="点检" data-name="点检">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="4" y="3.5" width="16" height="17" rx="1.6" />
+        <path d="M8.4 8.4h7.2M8.4 12h7.2M8.4 15.6h4" />
+      </svg>
+    </button>
+    <button class="icon" type="button" aria-label="锁定" data-name="锁定" disabled>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="5" y="10.5" width="14" height="9.5" rx="1.4" />
+        <path d="M8.4 10.5V7.6a3.6 3.6 0 0 1 7.2 0v2.9" />
+      </svg>
+    </button>
+  </div>
+
+  <p class="status">
+    <span class="status__lamp" id="lamp" aria-hidden="true"></span>
+    <span id="tip">当前工具：参数设置</span>
+  </p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

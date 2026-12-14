@@ -1,0 +1,2161 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "d_mxjx6l8s_139d2d07",
+      "name": "登录页",
+      "description": "",
+      "category": "page",
+      "subCategoryId": null,
+      "tags": [],
+      "size": 45064,
+      "createdAt": "2026-12-12T04:33:39.340Z",
+      "updatedAt": "2026-12-12T05:33:31.013Z"
+    },
+    {
+      "id": "d_mxjx7x1w_92bce073",
+      "name": "登录页",
+      "description": "毛玻璃",
+      "category": "page",
+      "subCategoryId": null,
+      "tags": [],
+      "size": 14330,
+      "createdAt": "2026-12-12T04:34:41.300Z",
+      "updatedAt": "2026-12-12T05:33:31.035Z"
+    },
+    {
+      "id": "d_mxjx8ufm_05742a50",
+      "name": "登录页",
+      "description": "全息效果",
+      "category": "page",
+      "subCategoryId": null,
+      "tags": [],
+      "size": 15800,
+      "createdAt": "2026-12-12T04:35:24.562Z",
+      "updatedAt": "2026-12-12T05:33:31.046Z"
+    },
+    {
+      "id": "d_mxjx9l95_f80fe3d3",
+      "name": "登录页",
+      "description": "赛博朋克",
+      "category": "page",
+      "subCategoryId": null,
+      "tags": [],
+      "size": 48930,
+      "createdAt": "2026-12-12T04:35:59.321Z",
+      "updatedAt": "2026-12-12T05:33:31.057Z"
+    },
+    {
+      "id": "ui_retro-futurism_page_1",
+      "name": "复古未来 · 轨道控制台",
+      "description": "顶部标签切换的深空控制台，含遥测读数、任务队列与轨道图面板",
+      "category": "page",
+      "subCategoryId": "sc_p_app",
+      "tags": [
+        "retro-futurism",
+        "page",
+        "dashboard",
+        "space"
+      ],
+      "size": 10929,
+      "createdAt": "2026-12-12T06:13:46.481Z",
+      "updatedAt": "2026-12-12T06:13:46.481Z"
+    },
+    {
+      "id": "ui_retro-futurism_page_2",
+      "name": "复古未来 · 空间站公告",
+      "description": "单栏长文公告，章节分隔线与等宽元信息栏，支持折叠细节",
+      "category": "page",
+      "subCategoryId": "sc_p_content",
+      "tags": [
+        "retro-futurism",
+        "page",
+        "notice",
+        "editorial"
+      ],
+      "size": 6650,
+      "createdAt": "2026-12-12T06:13:46.481Z",
+      "updatedAt": "2026-12-12T06:13:46.481Z"
+    },
+    {
+      "id": "ui_retro-futurism_page_3",
+      "name": "复古未来 · 雷达监控",
+      "description": "圆形扫描雷达与目标列表并列，实时更新接触点与告警等级",
+      "category": "page",
+      "subCategoryId": "sc_p_app",
+      "tags": [
+        "retro-futurism",
+        "page",
+        "radar",
+        "monitoring"
+      ],
+      "size": 8843,
+      "createdAt": "2026-12-12T06:13:46.481Z",
+      "updatedAt": "2026-12-12T06:13:46.481Z"
+    },
+    {
+      "id": "ui_retro-futurism_page_4",
+      "name": "复古未来 · 复古终端",
+      "description": "等宽绿字终端窗口，含命令行输入与打字机输出效果",
+      "category": "page",
+      "subCategoryId": "sc_p_content",
+      "tags": [
+        "retro-futurism",
+        "page",
+        "terminal",
+        "console"
+      ],
+      "size": 4608,
+      "createdAt": "2026-12-12T06:13:46.481Z",
+      "updatedAt": "2026-12-12T06:13:46.481Z"
+    },
+    {
+      "id": "ui_retro-futurism_card_1",
+      "name": "复古未来 · 任务舱卡",
+      "description": "带进度、状态标签与操作按钮的任务卡片，可标记完成",
+      "category": "card",
+      "subCategoryId": "sc_c_action",
+      "tags": [
+        "retro-futurism",
+        "card",
+        "task",
+        "action"
+      ],
+      "size": 5482,
+      "createdAt": "2026-12-12T06:13:46.481Z",
+      "updatedAt": "2026-12-12T06:13:46.481Z"
+    },
+    {
+      "id": "ui_retro-futurism_card_2",
+      "name": "复古未来 · 霓虹数据卡",
+      "description": "指标数值配迷你趋势图与涨跌标记，可切换统计周期",
+      "category": "card",
+      "subCategoryId": "sc_c_data",
+      "tags": [
+        "retro-futurism",
+        "card",
+        "metric",
+        "chart"
+      ],
+      "size": 5641,
+      "createdAt": "2026-12-12T06:13:46.481Z",
+      "updatedAt": "2026-12-12T06:13:46.481Z"
+    },
+    {
+      "id": "ui_retro-futurism_card_3",
+      "name": "复古未来 · 切角徽章卡",
+      "description": "成就徽章展示卡，切角边框与金属质感的等级标记",
+      "category": "card",
+      "subCategoryId": "sc_c_display",
+      "tags": [
+        "retro-futurism",
+        "card",
+        "badge",
+        "achievement"
+      ],
+      "size": 4486,
+      "createdAt": "2026-12-12T06:13:46.481Z",
+      "updatedAt": "2026-12-12T06:13:46.481Z"
+    },
+    {
+      "id": "ui_retro-futurism_button_1",
+      "name": "复古未来 · 霓虹按钮组",
+      "description": "发光描边、实心、切角、幽灵与禁用五种按钮状态",
+      "category": "button",
+      "subCategoryId": "sc_b_primary",
+      "tags": [
+        "retro-futurism",
+        "button",
+        "primary",
+        "neon"
+      ],
+      "size": 5117,
+      "createdAt": "2026-12-12T06:13:46.481Z",
+      "updatedAt": "2026-12-12T06:13:46.481Z"
+    },
+    {
+      "id": "ui_retro-futurism_button_2",
+      "name": "复古未来 · 电源键",
+      "description": "圆形电源图标按钮组，带按压反馈与状态指示灯",
+      "category": "button",
+      "subCategoryId": "sc_b_icon",
+      "tags": [
+        "retro-futurism",
+        "button",
+        "icon",
+        "power"
+      ],
+      "size": 4938,
+      "createdAt": "2026-12-12T06:13:46.481Z",
+      "updatedAt": "2026-12-12T06:13:46.481Z"
+    },
+    {
+      "id": "ui_retro-futurism_button_3",
+      "name": "复古未来 · 方向控制盘",
+      "description": "十字方向键与中心确认键组成的控制器件，支持键盘方向键",
+      "category": "button",
+      "subCategoryId": "sc_b_control",
+      "tags": [
+        "retro-futurism",
+        "button",
+        "dpad",
+        "control"
+      ],
+      "size": 5773,
+      "createdAt": "2026-12-12T06:13:46.481Z",
+      "updatedAt": "2026-12-12T06:13:46.481Z"
+    },
+    {
+      "id": "ui_mono_page_1",
+      "name": "单色 · 阅读器",
+      "description": "单栏长文阅读页，左侧目录、右侧元信息，字号与字重承担全部层级",
+      "category": "page",
+      "subCategoryId": "sc_p_content",
+      "tags": [
+        "mono",
+        "page",
+        "reading",
+        "article"
+      ],
+      "size": 8816,
+      "createdAt": "2026-12-12T06:13:46.481Z",
+      "updatedAt": "2026-12-12T06:13:46.481Z"
+    },
+    {
+      "id": "ui_mono_page_2",
+      "name": "单色 · 数据报表",
+      "description": "统计指标行 + 明度阶表格 + 纯 CSS 柱状对比表",
+      "category": "page",
+      "subCategoryId": "sc_p_app",
+      "tags": [
+        "mono",
+        "page",
+        "report",
+        "table"
+      ],
+      "size": 7618,
+      "createdAt": "2026-12-12T06:13:46.481Z",
+      "updatedAt": "2026-12-12T06:13:46.481Z"
+    },
+    {
+      "id": "ui_mono_page_3",
+      "name": "单色 · 作品列表",
+      "description": "目录式作品网格，序号与元信息靠字重和细线分层",
+      "category": "page",
+      "subCategoryId": "sc_p_catalog",
+      "tags": [
+        "mono",
+        "page",
+        "catalog",
+        "gallery"
+      ],
+      "size": 5315,
+      "createdAt": "2026-12-12T06:13:46.481Z",
+      "updatedAt": "2026-12-12T06:13:46.481Z"
+    },
+    {
+      "id": "ui_mono_page_4",
+      "name": "单色 · 登录页",
+      "description": "极简登录表单，仅靠字号层级与留白组织信息",
+      "category": "page",
+      "subCategoryId": "sc_p_form",
+      "tags": [
+        "mono",
+        "page",
+        "login",
+        "form"
+      ],
+      "size": 4581,
+      "createdAt": "2026-12-12T06:13:46.481Z",
+      "updatedAt": "2026-12-12T06:13:46.481Z"
+    },
+    {
+      "id": "ui_mono_card_1",
+      "name": "单色 · 文章卡",
+      "description": "目录式文章卡，序号、标题、摘要与元信息四段式",
+      "category": "card",
+      "subCategoryId": "sc_c_display",
+      "tags": [
+        "mono",
+        "card",
+        "article",
+        "list"
+      ],
+      "size": 2659,
+      "createdAt": "2026-12-12T06:13:46.481Z",
+      "updatedAt": "2026-12-12T06:13:46.481Z"
+    },
+    {
+      "id": "ui_mono_card_2",
+      "name": "单色 · 定价卡",
+      "description": "三档定价卡并列，推荐档以强调色描边区分",
+      "category": "card",
+      "subCategoryId": "sc_c_display",
+      "tags": [
+        "mono",
+        "card",
+        "pricing",
+        "plan"
+      ],
+      "size": 4742,
+      "createdAt": "2026-12-12T06:13:46.481Z",
+      "updatedAt": "2026-12-12T06:13:46.481Z"
+    },
+    {
+      "id": "ui_mono_card_3",
+      "name": "单色 · 用户卡",
+      "description": "用户资料卡，方形头像位与状态标签，可展开更多操作",
+      "category": "card",
+      "subCategoryId": "sc_c_action",
+      "tags": [
+        "mono",
+        "card",
+        "profile",
+        "user"
+      ],
+      "size": 4067,
+      "createdAt": "2026-12-12T06:13:46.481Z",
+      "updatedAt": "2026-12-12T06:13:46.481Z"
+    },
+    {
+      "id": "ui_mono_button_1",
+      "name": "单色 · 明度阶按钮组",
+      "description": "按明度阶排列的按钮组，展示单色界面的层级表达",
+      "category": "button",
+      "subCategoryId": "sc_b_primary",
+      "tags": [
+        "mono",
+        "button",
+        "primary",
+        "scale"
+      ],
+      "size": 3764,
+      "createdAt": "2026-12-12T06:13:46.481Z",
+      "updatedAt": "2026-12-12T06:13:46.481Z"
+    },
+    {
+      "id": "ui_mono_button_2",
+      "name": "单色 · 方形图标按钮",
+      "description": "统一尺寸的方形线性图标按钮，含选中与禁用状态",
+      "category": "button",
+      "subCategoryId": "sc_b_icon",
+      "tags": [
+        "mono",
+        "button",
+        "icon",
+        "toolbar"
+      ],
+      "size": 3725,
+      "createdAt": "2026-12-12T06:13:46.481Z",
+      "updatedAt": "2026-12-12T06:13:46.481Z"
+    },
+    {
+      "id": "ui_mono_button_3",
+      "name": "单色 · 分段控件",
+      "description": "可横向滑动的分段选择器，用于视图切换",
+      "category": "button",
+      "subCategoryId": "sc_b_control",
+      "tags": [
+        "mono",
+        "button",
+        "segmented",
+        "control"
+      ],
+      "size": 3603,
+      "createdAt": "2026-12-12T06:13:46.481Z",
+      "updatedAt": "2026-12-12T06:13:46.481Z"
+    },
+    {
+      "id": "ui_minimal-skeuomorphism_page_1",
+      "name": "极简拟物 · 音响新品页",
+      "description": "桌面音响落地页：哑光材质大图位、卖点三栏与参数表，切换配色实时更换材质与文案",
+      "category": "page",
+      "subCategoryId": "sc_p_landing",
+      "tags": [
+        "skeuomorphism",
+        "page",
+        "hardware",
+        "matte"
+      ],
+      "size": 12194,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_minimal-skeuomorphism_page_2",
+      "name": "极简拟物 · 设备控制台",
+      "description": "桌面声学控制台：左侧实体图标导航、中间设备状态面板、右侧旋钮与推子，可拖动调节",
+      "category": "page",
+      "subCategoryId": "sc_p_app",
+      "tags": [
+        "skeuomorphism",
+        "page",
+        "console",
+        "hardware"
+      ],
+      "size": 15866,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_minimal-skeuomorphism_page_3",
+      "name": "极简拟物 · 纸质注册表单",
+      "description": "纸质感的注册页：浮雕面板、内凹输入框与带高光边的主按钮，提交后显示回执",
+      "category": "page",
+      "subCategoryId": "sc_p_form",
+      "tags": [
+        "skeuomorphism",
+        "page",
+        "form",
+        "paper"
+      ],
+      "size": 8808,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_minimal-skeuomorphism_page_4",
+      "name": "极简拟物 · 器材目录页",
+      "description": "器材目录：左侧筛选抽屉含拟物滑块与拨动开关，右侧产品网格卡片带厚度与实体按钮",
+      "category": "page",
+      "subCategoryId": "sc_p_catalog",
+      "tags": [
+        "skeuomorphism",
+        "page",
+        "catalog",
+        "gear"
+      ],
+      "size": 12559,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_minimal-skeuomorphism_card_1",
+      "name": "极简拟物 · 器材展示卡",
+      "description": "单张产品展示卡：顶部材质色块、中部标题与说明、底部实体「加入清单」按钮",
+      "category": "card",
+      "subCategoryId": "sc_c_display",
+      "tags": [
+        "skeuomorphism",
+        "card",
+        "product",
+        "display"
+      ],
+      "size": 6091,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_minimal-skeuomorphism_card_2",
+      "name": "极简拟物 · 仪表读数卡",
+      "description": "数据卡：SVG 环形刻度仪表 + 数值单位 + 同比变化，切换指标时指针与读数一起走",
+      "category": "card",
+      "subCategoryId": "sc_c_data",
+      "tags": [
+        "skeuomorphism",
+        "card",
+        "metric",
+        "gauge"
+      ],
+      "size": 7035,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_minimal-skeuomorphism_card_3",
+      "name": "极简拟物 · 操作清单卡",
+      "description": "操作卡：拟物勾选框的步骤清单、带凹槽的进度条与底部行动按钮，勾选后进度实时变化",
+      "category": "card",
+      "subCategoryId": "sc_c_action",
+      "tags": [
+        "skeuomorphism",
+        "card",
+        "checklist",
+        "action"
+      ],
+      "size": 7148,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_minimal-skeuomorphism_button_1",
+      "name": "极简拟物 · 主按钮四态",
+      "description": "主按钮组：填充、描边、文字、禁用四态，顶边 1px 高光配底部暗边，按下时轻微下沉",
+      "category": "button",
+      "subCategoryId": "sc_b_primary",
+      "tags": [
+        "skeuomorphism",
+        "button",
+        "primary",
+        "states"
+      ],
+      "size": 4699,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_minimal-skeuomorphism_button_2",
+      "name": "极简拟物 · 图标按钮组",
+      "description": "图标按钮组：圆形、方形与带标签三档，内联 SVG 描边 1.5px，按下时下沉并回弹",
+      "category": "button",
+      "subCategoryId": "sc_b_icon",
+      "tags": [
+        "skeuomorphism",
+        "button",
+        "icon",
+        "toolbar"
+      ],
+      "size": 6508,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_minimal-skeuomorphism_button_3",
+      "name": "极简拟物 · 控制器件",
+      "description": "控制器件：拨动开关、可拖动旋转的旋钮与带凹槽滑块，纯 CSS 造型加 JS 实时读数",
+      "category": "button",
+      "subCategoryId": "sc_b_control",
+      "tags": [
+        "skeuomorphism",
+        "button",
+        "control",
+        "knob"
+      ],
+      "size": 9799,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_soft-dream_page_1",
+      "name": "软甜梦幻 · 睡前放松",
+      "description": "睡眠冥想 App 展示页：渐变夜空、漂浮光斑与呼吸圆环，点「开始放松」进入倒计时引导",
+      "category": "page",
+      "subCategoryId": "sc_p_showcase",
+      "tags": [
+        "soft-dream",
+        "page",
+        "meditation",
+        "sleep"
+      ],
+      "size": 13006,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_soft-dream_page_2",
+      "name": "软甜梦幻 · 情绪日记",
+      "description": "情绪日记内容页：文章卡、每日心情色块与温柔时间线，可切换心情并展开旧记录",
+      "category": "page",
+      "subCategoryId": "sc_p_content",
+      "tags": [
+        "soft-dream",
+        "page",
+        "journal",
+        "diary"
+      ],
+      "size": 11187,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_soft-dream_page_3",
+      "name": "软甜梦幻 · 会员订阅",
+      "description": "会员订阅定价页：三档柔和定价卡，中档渐变高亮，档位之间挂优惠标签并可切换月付年付",
+      "category": "page",
+      "subCategoryId": "sc_p_pricing",
+      "tags": [
+        "soft-dream",
+        "page",
+        "pricing",
+        "membership"
+      ],
+      "size": 10877,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_soft-dream_page_4",
+      "name": "软甜梦幻 · 甜品工坊",
+      "description": "手作甜品品牌落地页：马卡龙色块拼贴、SVG 甜品插画、可筛选菜单与门店信息",
+      "category": "page",
+      "subCategoryId": "sc_p_landing",
+      "tags": [
+        "soft-dream",
+        "page",
+        "dessert",
+        "brand"
+      ],
+      "size": 13726,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_soft-dream_card_1",
+      "name": "软甜梦幻 · 冥想引导卡",
+      "description": "课程引导展示卡：柔和渐变封面、时长与难度标签、播放按钮与进度条",
+      "category": "card",
+      "subCategoryId": "sc_c_display",
+      "tags": [
+        "soft-dream",
+        "card",
+        "course",
+        "play"
+      ],
+      "size": 7877,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_soft-dream_card_2",
+      "name": "软甜梦幻 · 会员卡",
+      "description": "会员卡：圆角渐变面、头像圆、积分与等级进度条，附续费操作与积分反馈",
+      "category": "card",
+      "subCategoryId": "sc_c_member",
+      "tags": [
+        "soft-dream",
+        "card",
+        "member",
+        "loyalty"
+      ],
+      "size": 6600,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_soft-dream_card_3",
+      "name": "软甜梦幻 · 习惯打卡卡",
+      "description": "习惯打卡操作卡：勾选圈、连续天数圆点与随打卡变化的鼓励文案",
+      "category": "card",
+      "subCategoryId": "sc_c_action",
+      "tags": [
+        "soft-dream",
+        "card",
+        "habit",
+        "checkin"
+      ],
+      "size": 6095,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_soft-dream_button_1",
+      "name": "软甜梦幻 · 主按钮组",
+      "description": "主按钮组：渐变填充、柔和描边与药丸形四态，大圆角且悬停轻微上浮",
+      "category": "button",
+      "subCategoryId": "sc_b_primary",
+      "tags": [
+        "soft-dream",
+        "button",
+        "primary",
+        "pill"
+      ],
+      "size": 4682,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_soft-dream_button_2",
+      "name": "软甜梦幻 · 图标按钮",
+      "description": "圆形图标按钮组：心形、铃铛、星标与分享内联 SVG，悬停带呼吸光晕",
+      "category": "button",
+      "subCategoryId": "sc_b_icon",
+      "tags": [
+        "soft-dream",
+        "button",
+        "icon",
+        "toolbar"
+      ],
+      "size": 5934,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_soft-dream_button_3",
+      "name": "软甜梦幻 · 控制器件",
+      "description": "控制器件：胶囊分段切换带滑块、圆形开关与日历选择胶囊，点击均有反馈",
+      "category": "button",
+      "subCategoryId": "sc_b_control",
+      "tags": [
+        "soft-dream",
+        "button",
+        "control",
+        "segmented"
+      ],
+      "size": 7671,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_vaporwave_page_1",
+      "name": "蒸汽波 · 午夜电台",
+      "description": "粉紫渐变夜空配透视网格地面，中间是带色散故障效果的大标题与收听按钮，底部固定播放控制条展示当前曲目与进度。",
+      "category": "page",
+      "subCategoryId": "sc_p_content",
+      "tags": [
+        "vaporwave",
+        "page",
+        "radio",
+        "midnight"
+      ],
+      "size": 15949,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_vaporwave_page_2",
+      "name": "蒸汽波 · 终端播放器",
+      "description": "复古终端窗口样式的播放器应用，CRT 边框内含实时频谱柱、播放状态灯与可点选切换的播放列表。",
+      "category": "page",
+      "subCategoryId": "sc_p_app",
+      "tags": [
+        "vaporwave",
+        "page",
+        "player",
+        "terminal"
+      ],
+      "size": 11329,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_vaporwave_page_3",
+      "name": "蒸汽波 · 数字商店",
+      "description": "Windows 95 风格的立体窗口列出数字商品，缩略图用渐变方块绘制，支持分类筛选与加入清单统计。",
+      "category": "page",
+      "subCategoryId": "sc_p_catalog",
+      "tags": [
+        "vaporwave",
+        "page",
+        "catalog",
+        "win95"
+      ],
+      "size": 10749,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_vaporwave_page_4",
+      "name": "蒸汽波 · 会员登记",
+      "description": "紫色星云背景上的会员登记表，输入框以洋红辉光描边，提交后给出成功或缺失字段提示。",
+      "category": "page",
+      "subCategoryId": "sc_p_form",
+      "tags": [
+        "vaporwave",
+        "page",
+        "signup",
+        "nebula"
+      ],
+      "size": 8800,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_vaporwave_card_1",
+      "name": "蒸汽波 · 专辑卡",
+      "description": "渐变封面的歌单展示卡，含曲名、艺人、时长与一枚可点亮的播放小按钮。",
+      "category": "card",
+      "subCategoryId": "sc_c_display",
+      "tags": [
+        "vaporwave",
+        "card",
+        "album",
+        "music"
+      ],
+      "size": 6279,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_vaporwave_card_2",
+      "name": "蒸汽波 · 数据仪表",
+      "description": "青洋红霓虹数字的数据卡，背景铺细网格线，内嵌迷你折线图并可切换统计周期。",
+      "category": "card",
+      "subCategoryId": "sc_c_data",
+      "tags": [
+        "vaporwave",
+        "card",
+        "metric",
+        "chart"
+      ],
+      "size": 7734,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_vaporwave_card_3",
+      "name": "蒸汽波 · 会员卡",
+      "description": "深紫渐变底的会员卡，烫金文字显示卡号、等级与有效期，右下角压一枚浮雕徽记。",
+      "category": "card",
+      "subCategoryId": "sc_c_member",
+      "tags": [
+        "vaporwave",
+        "card",
+        "member",
+        "gold"
+      ],
+      "size": 5860,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_vaporwave_button_1",
+      "name": "蒸汽波 · 主按钮组",
+      "description": "洋红到青的渐变填充主按钮，带立体按下边框、描边反色与禁用态共四种状态。",
+      "category": "button",
+      "subCategoryId": "sc_b_primary",
+      "tags": [
+        "vaporwave",
+        "button",
+        "primary",
+        "gradient"
+      ],
+      "size": 5236,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_vaporwave_button_2",
+      "name": "蒸汽波 · 图标按钮",
+      "description": "圆形霓虹描边图标按钮组，播放、暂停、收藏与音量图标全部使用内联 SVG 绘制。",
+      "category": "button",
+      "subCategoryId": "sc_b_icon",
+      "tags": [
+        "vaporwave",
+        "button",
+        "icon",
+        "toolbar"
+      ],
+      "size": 6093,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_vaporwave_button_3",
+      "name": "蒸汽波 · 控制器件",
+      "description": "胶囊式频道切换、CRT 扫描线开关与可拖动进度滑块组成的复古播放器控制面板。",
+      "category": "button",
+      "subCategoryId": "sc_b_control",
+      "tags": [
+        "vaporwave",
+        "button",
+        "control",
+        "slider"
+      ],
+      "size": 8346,
+      "createdAt": "2026-12-12T06:48:54.328Z",
+      "updatedAt": "2026-12-12T06:48:54.328Z"
+    },
+    {
+      "id": "ui_signal_page_1",
+      "name": "信号 · 通信调度台",
+      "description": "通信调度界面：左侧频道列表、中间实时频谱强度条、右侧链路状态灯矩阵，点击频道可切换信号源。",
+      "category": "page",
+      "subCategoryId": "sc_p_app",
+      "tags": [
+        "signal",
+        "page",
+        "dispatch",
+        "console"
+      ],
+      "size": 11585,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_signal_page_2",
+      "name": "信号 · 无线电资讯",
+      "description": "无线电资讯长文页，顶部频段标签可切换，侧栏展示对应频段的收听人数、峰值时段与相关频率列表。",
+      "category": "page",
+      "subCategoryId": "sc_p_content",
+      "tags": [
+        "signal",
+        "page",
+        "radio",
+        "editorial"
+      ],
+      "size": 11726,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_signal_page_3",
+      "name": "信号 · 电台目录",
+      "description": "电台目录页，顶部频率刻度条可拖动设定下限，配合类型筛选过滤电台卡片网格并实时统计命中数量。",
+      "category": "page",
+      "subCategoryId": "sc_p_catalog",
+      "tags": [
+        "signal",
+        "page",
+        "catalog",
+        "station"
+      ],
+      "size": 12498,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_signal_page_4",
+      "name": "信号 · 发射许可",
+      "description": "发射许可申请表，右侧频段占用图可点选频段并实时更新参数预览，提交前校验必填项并给出受理编号。",
+      "category": "page",
+      "subCategoryId": "sc_p_form",
+      "tags": [
+        "signal",
+        "page",
+        "license",
+        "form"
+      ],
+      "size": 13526,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_signal_card_1",
+      "name": "信号 · 频率卡",
+      "description": "频率展示卡，大号频率读数配动态波形条、电台名与收听按钮，按下后波形与状态灯同步变化。",
+      "category": "card",
+      "subCategoryId": "sc_c_display",
+      "tags": [
+        "signal",
+        "card",
+        "frequency",
+        "listen"
+      ],
+      "size": 5720,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_signal_card_2",
+      "name": "信号 · 强度卡",
+      "description": "信号强度数据卡，柱状强度图配 dBm 读数与质量评级，可重新采样刷新整组数值与评级灯色。",
+      "category": "card",
+      "subCategoryId": "sc_c_data",
+      "tags": [
+        "signal",
+        "card",
+        "strength",
+        "meter"
+      ],
+      "size": 5829,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_signal_card_3",
+      "name": "信号 · 对讲卡",
+      "description": "对讲操作卡，含频道选择、电平表与呼叫按钮，呼叫接通后状态灯转绿并开始计时，再次按下挂断。",
+      "category": "card",
+      "subCategoryId": "sc_c_action",
+      "tags": [
+        "signal",
+        "card",
+        "intercom",
+        "call"
+      ],
+      "size": 6424,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_signal_button_1",
+      "name": "信号 · 主按钮组",
+      "description": "方正硬边主按钮组，含填充、描边、方形与禁用四态，按钮左端带可切换的状态灯点。",
+      "category": "button",
+      "subCategoryId": "sc_b_primary",
+      "tags": [
+        "signal",
+        "button",
+        "primary",
+        "square"
+      ],
+      "size": 5198,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_signal_button_2",
+      "name": "信号 · 图标按钮组",
+      "description": "硬边方形图标按钮组，天线、发射、放大、锁定、增益与静音图标全部内联 SVG 绘制，选中态以强调色描边标记。",
+      "category": "button",
+      "subCategoryId": "sc_b_icon",
+      "tags": [
+        "signal",
+        "button",
+        "icon",
+        "toolbar"
+      ],
+      "size": 5478,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_signal_button_3",
+      "name": "信号 · 控制器件",
+      "description": "面板控制器件组：可拖动旋转的频率旋钮、带刻度的推子、开关与频道步进器，读数随操作实时变化。",
+      "category": "button",
+      "subCategoryId": "sc_b_control",
+      "tags": [
+        "signal",
+        "button",
+        "control",
+        "knob"
+      ],
+      "size": 11482,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_pixel_page_1",
+      "name": "像素 · 地牢官网",
+      "description": "独立像素游戏官网：阶梯阴影描边的 8-bit 标题、纯 CSS 像素场景截图区、下载与试玩按钮，底部为特性列表与像素页脚。",
+      "category": "page",
+      "subCategoryId": "sc_p_landing",
+      "tags": [
+        "pixel",
+        "page",
+        "indie",
+        "arcade"
+      ],
+      "size": 12309,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_pixel_page_2",
+      "name": "像素 · 状态面板",
+      "description": "RPG 状态面板：CSS 像素头像框、HP/MP/EXP 三条分段血条、敌人血条与 24 格物品栏，选中格子联动下方详情面板。",
+      "category": "page",
+      "subCategoryId": "sc_p_app",
+      "tags": [
+        "pixel",
+        "page",
+        "rpg",
+        "status"
+      ],
+      "size": 16908,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_pixel_page_3",
+      "name": "像素 · 道具商店",
+      "description": "像素道具商店目录：网格格子展示像素图标与稀有度描边价格，顶部稀有度筛选标签，底部结算栏实时累计金币与件数。",
+      "category": "page",
+      "subCategoryId": "sc_p_catalog",
+      "tags": [
+        "pixel",
+        "page",
+        "shop",
+        "items"
+      ],
+      "size": 14072,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_pixel_page_4",
+      "name": "像素 · 角色创建",
+      "description": "角色创建表单：像素职业图标按钮组、难度分段选择与昵称输入，右侧实时预览角色像素像与派生属性。",
+      "category": "page",
+      "subCategoryId": "sc_p_form",
+      "tags": [
+        "pixel",
+        "page",
+        "creator",
+        "rpg"
+      ],
+      "size": 14638,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_pixel_card_1",
+      "name": "像素 · 道具展示卡",
+      "description": "像素道具展示卡：方块图标框、名称与描述分栏，稀有度以描边色块标注，底部展示属性与获取条件。",
+      "category": "card",
+      "subCategoryId": "sc_c_display",
+      "tags": [
+        "pixel",
+        "card",
+        "item",
+        "display"
+      ],
+      "size": 4327,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_pixel_card_2",
+      "name": "像素 · 战绩数据卡",
+      "description": "存档战绩数据卡：方块柱状像素图配关键数值与最高纪录线，可切换周期重绘图表。",
+      "category": "card",
+      "subCategoryId": "sc_c_data",
+      "tags": [
+        "pixel",
+        "card",
+        "record",
+        "chart"
+      ],
+      "size": 6868,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_pixel_card_3",
+      "name": "像素 · 战斗任务卡",
+      "description": "战斗任务卡：回合制按钮组、敌方血条与回合数，攻击后掉血并可能掉落像素道具图标。",
+      "category": "card",
+      "subCategoryId": "sc_c_action",
+      "tags": [
+        "pixel",
+        "card",
+        "battle",
+        "quest"
+      ],
+      "size": 7965,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_pixel_button_1",
+      "name": "像素 · 主按钮组",
+      "description": "主按钮组：硬边填充、描边、禁用与按下四种状态齐备，按下时整体下移 2px 且硬阴影消失。",
+      "category": "button",
+      "subCategoryId": "sc_b_primary",
+      "tags": [
+        "pixel",
+        "button",
+        "primary",
+        "states"
+      ],
+      "size": 4348,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_pixel_button_2",
+      "name": "像素 · 图标按钮组",
+      "description": "像素图标按钮组：心、剑、盾、星星与箭袋等方块拼成的 16×16 像素图标，含选中计数与禁用态。",
+      "category": "button",
+      "subCategoryId": "sc_b_icon",
+      "tags": [
+        "pixel",
+        "button",
+        "icon",
+        "toolbar"
+      ],
+      "size": 7062,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_pixel_button_3",
+      "name": "像素 · 控制器件",
+      "description": "控制器件组：像素方向键盘、装备切换格与分段菜单三件套，方向键可移动角色像素头像。",
+      "category": "button",
+      "subCategoryId": "sc_b_control",
+      "tags": [
+        "pixel",
+        "button",
+        "control",
+        "dpad"
+      ],
+      "size": 9458,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_organic_page_1",
+      "name": "有机 · 苔野农场",
+      "description": "自然农场品牌落地页，hero 区用 CSS blob 形状做有机分割，下方是圆润的作物清单与三条品牌主张。",
+      "category": "page",
+      "subCategoryId": "sc_p_landing",
+      "tags": [
+        "organic",
+        "page",
+        "farm",
+        "landing"
+      ],
+      "size": 10505,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_organic_page_2",
+      "name": "有机 · 植物图鉴",
+      "description": "长文科普阅读页，行宽控制在 62 字符内，引用块做成叶子形状的色块，顶部有阅读进度与正文字号调节。",
+      "category": "page",
+      "subCategoryId": "sc_p_content",
+      "tags": [
+        "organic",
+        "page",
+        "botany",
+        "reading"
+      ],
+      "size": 8753,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_organic_page_3",
+      "name": "有机 · 生长记录",
+      "description": "健康追踪应用界面，SVG 环形进度显示目标完成度，日周月胶囊切换会同步更新进度、步数与饮水等指标。",
+      "category": "page",
+      "subCategoryId": "sc_p_app",
+      "tags": [
+        "organic",
+        "page",
+        "health",
+        "dashboard"
+      ],
+      "size": 9906,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_organic_page_4",
+      "name": "有机 · 问诊预约",
+      "description": "预约问诊表单页，输入框用柔和的不规则圆角，底部一枚大圆角提交按钮，提交后显示确认卡片。",
+      "category": "page",
+      "subCategoryId": "sc_p_form",
+      "tags": [
+        "organic",
+        "page",
+        "form",
+        "booking"
+      ],
+      "size": 8934,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_organic_card_1",
+      "name": "有机 · 春日食谱",
+      "description": "食谱展示卡，封面用 CSS 渐变 blob 形状绘制，配标题、简介、食材标签，可收藏也可换一道菜。",
+      "category": "card",
+      "subCategoryId": "sc_c_display",
+      "tags": [
+        "organic",
+        "card",
+        "recipe",
+        "food"
+      ],
+      "size": 6264,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_organic_card_2",
+      "name": "有机 · 生态指标",
+      "description": "生态数据卡，环形进度配合年度面积折线图，切换本季与本年时数值、同比与曲线一起变化。",
+      "category": "card",
+      "subCategoryId": "sc_c_data",
+      "tags": [
+        "organic",
+        "card",
+        "metric",
+        "chart"
+      ],
+      "size": 7630,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_organic_card_3",
+      "name": "有机 · 苔野会员",
+      "description": "订阅会员卡，渐变有机背景上列出四项权益，可切换年付月付价格，点击行动按钮即完成订阅。",
+      "category": "card",
+      "subCategoryId": "sc_c_action",
+      "tags": [
+        "organic",
+        "card",
+        "membership",
+        "subscribe"
+      ],
+      "size": 7656,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_organic_button_1",
+      "name": "有机 · 胶囊按钮",
+      "description": "主按钮组演示填充、描边、幽灵与禁用四种胶囊状态，圆角 999px，点击后给出状态提示。",
+      "category": "button",
+      "subCategoryId": "sc_b_primary",
+      "tags": [
+        "organic",
+        "button",
+        "primary",
+        "pill"
+      ],
+      "size": 3952,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_organic_button_2",
+      "name": "有机 · 图标按钮",
+      "description": "圆形图标按钮组，叶子、太阳、水滴与山峦全部用内联 SVG 线性绘制，选中态填充苔绿。",
+      "category": "button",
+      "subCategoryId": "sc_b_icon",
+      "tags": [
+        "organic",
+        "button",
+        "icon",
+        "toolbar"
+      ],
+      "size": 5032,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_organic_button_3",
+      "name": "有机 · 自然控件",
+      "description": "控制器件集合：blob 形状的开关切换整页配色，胶囊分段选择视角，可拖动的滑块调整音量。",
+      "category": "button",
+      "subCategoryId": "sc_b_control",
+      "tags": [
+        "organic",
+        "button",
+        "control",
+        "slider"
+      ],
+      "size": 7756,
+      "createdAt": "2026-12-12T07:27:45.820Z",
+      "updatedAt": "2026-12-12T07:27:45.820Z"
+    },
+    {
+      "id": "ui_magazine_page_1",
+      "name": "杂志 · 封面号",
+      "description": "杂志封面页：超大刊头、期号横排条幅、封面故事标题与条形码，点击可轮换另一期封面。",
+      "category": "page",
+      "subCategoryId": "sc_p_showcase",
+      "tags": [
+        "magazine",
+        "page",
+        "cover",
+        "editorial"
+      ],
+      "size": 9747,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_magazine_page_2",
+      "name": "杂志 · 深度长文",
+      "description": "单页深度文章：衬线大标题、导语、首字下沉、双栏正文与页脚页码，可切换栏数与字号。",
+      "category": "page",
+      "subCategoryId": "sc_p_content",
+      "tags": [
+        "magazine",
+        "page",
+        "feature",
+        "reading"
+      ],
+      "size": 8979,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_magazine_page_3",
+      "name": "杂志 · 跨页双栏",
+      "description": "跨页双栏版式：左右不对称栏位、中部出血图版、图注与边栏引文，可切换两种版面方案。",
+      "category": "page",
+      "subCategoryId": "sc_p_content",
+      "tags": [
+        "magazine",
+        "page",
+        "spread",
+        "layout"
+      ],
+      "size": 7603,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_magazine_page_4",
+      "name": "杂志 · 期号目录",
+      "description": "期号目录页：栏目分组清单、标题右对齐页码与点线引导线，按专题或栏目筛选条目。",
+      "category": "page",
+      "subCategoryId": "sc_p_catalog",
+      "tags": [
+        "magazine",
+        "page",
+        "contents",
+        "index"
+      ],
+      "size": 7987,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_magazine_page_5",
+      "name": "杂志 · 人物访谈",
+      "description": "人物访谈页：大幅肖像、问答体排版、侧栏作者小传与大字引文，问答可逐条展开。",
+      "category": "page",
+      "subCategoryId": "sc_p_showcase",
+      "tags": [
+        "magazine",
+        "page",
+        "interview",
+        "profile"
+      ],
+      "size": 7987,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_magazine_page_6",
+      "name": "杂志 · 订阅购买",
+      "description": "杂志订阅页：往期封面缩略网格、三档订阅方案、样刊阅读入口与合计金额，切换方案即时更新价格。",
+      "category": "page",
+      "subCategoryId": "sc_p_landing",
+      "tags": [
+        "magazine",
+        "page",
+        "subscribe",
+        "shop"
+      ],
+      "size": 10208,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_magazine_card_1",
+      "name": "杂志 · 封面故事卡",
+      "description": "封面故事卡：缩略封面、栏目名、标题、摘要与阅读时长，可收藏并展开全文摘要。",
+      "category": "card",
+      "subCategoryId": "sc_c_display",
+      "tags": [
+        "magazine",
+        "card",
+        "story",
+        "feature"
+      ],
+      "size": 5368,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_magazine_card_2",
+      "name": "杂志 · 期刊数据卡",
+      "description": "期刊数据卡：期号统计、发行量与订阅数三组指标，配内联 SVG 柱线图，切换指标即时重绘。",
+      "category": "card",
+      "subCategoryId": "sc_c_data",
+      "tags": [
+        "magazine",
+        "card",
+        "metrics",
+        "chart"
+      ],
+      "size": 7882,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_magazine_card_3",
+      "name": "杂志 · 订阅操作卡",
+      "description": "订阅操作卡：方案选择、优惠信息与订阅按钮，切换方案即时更新金额并给出提交回执。",
+      "category": "card",
+      "subCategoryId": "sc_c_action",
+      "tags": [
+        "magazine",
+        "card",
+        "plan",
+        "subscribe"
+      ],
+      "size": 5704,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_magazine_button_1",
+      "name": "杂志 · 主按钮组",
+      "description": "方正主按钮组：实心黑、反白、描边与禁用四态，字距拉开的衬线标题字，点击给出状态提示。",
+      "category": "button",
+      "subCategoryId": "sc_b_primary",
+      "tags": [
+        "magazine",
+        "button",
+        "primary",
+        "states"
+      ],
+      "size": 4028,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_magazine_button_2",
+      "name": "杂志 · 图标按钮组",
+      "description": "图标按钮组：分享、收藏、字号放大缩小与目录五个内联 SVG 按钮，1px 描边无圆角，目录可展开面板。",
+      "category": "button",
+      "subCategoryId": "sc_b_icon",
+      "tags": [
+        "magazine",
+        "button",
+        "icon",
+        "toolbar"
+      ],
+      "size": 6288,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_magazine_button_3",
+      "name": "杂志 · 翻页控件",
+      "description": "翻页控制器件：上一期与下一期、期号步进与阅读进度条，切换期号时标题与进度同步变化。",
+      "category": "button",
+      "subCategoryId": "sc_b_control",
+      "tags": [
+        "magazine",
+        "button",
+        "paging",
+        "control"
+      ],
+      "size": 7252,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_industrial_page_1",
+      "name": "工业 · 车间调度台",
+      "description": "生产车间调度界面：左侧工位列表、中间产线流程与负载读数、右侧告警面板，点击工位可切换详情，确认告警后计入已处理。",
+      "category": "page",
+      "subCategoryId": "sc_p_app",
+      "tags": [
+        "industrial",
+        "page",
+        "dispatch",
+        "workshop"
+      ],
+      "size": 19550,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_industrial_page_2",
+      "name": "工业 · 备件目录",
+      "description": "备件目录页：尺寸与材质下拉筛选、编号检索、库存状态标签与规格参数表，筛选后实时统计命中条数。",
+      "category": "page",
+      "subCategoryId": "sc_p_catalog",
+      "tags": [
+        "industrial",
+        "page",
+        "catalog",
+        "spares"
+      ],
+      "size": 13659,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_industrial_page_3",
+      "name": "工业 · 维护手册",
+      "description": "设备维护手册页：编号条款、注意事项警示块、参数规格表与带尺寸标注的技术插图，支持按章节跳转。",
+      "category": "page",
+      "subCategoryId": "sc_p_content",
+      "tags": [
+        "industrial",
+        "page",
+        "manual",
+        "blueprint"
+      ],
+      "size": 13069,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_industrial_page_4",
+      "name": "工业 · 巡检工单",
+      "description": "设备巡检工单页：检查项清单逐条判定合格或异常、现场照片位、签名板与提交按钮，缺项时给出提示。",
+      "category": "page",
+      "subCategoryId": "sc_p_form",
+      "tags": [
+        "industrial",
+        "page",
+        "inspection",
+        "workorder"
+      ],
+      "size": 13924,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_industrial_card_1",
+      "name": "工业 · 设备卡",
+      "description": "设备状态卡：机台编号、型号铭牌、运行状态徽章、四项关键指标与启动停机操作按钮。",
+      "category": "card",
+      "subCategoryId": "sc_c_display",
+      "tags": [
+        "industrial",
+        "card",
+        "machine",
+        "status"
+      ],
+      "size": 8114,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_industrial_card_2",
+      "name": "工业 · 产能卡",
+      "description": "产能数据卡：内联 SVG 柱状产量图、达成率百分比与同比增减，可按班次切换统计区间。",
+      "category": "card",
+      "subCategoryId": "sc_c_data",
+      "tags": [
+        "industrial",
+        "card",
+        "output",
+        "chart"
+      ],
+      "size": 8374,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_industrial_card_3",
+      "name": "工业 · 作业卡",
+      "description": "车间作业卡：工序步骤清单、责任人、标准工时与工时进度，签核按钮可逐步推进下一道工序。",
+      "category": "card",
+      "subCategoryId": "sc_c_action",
+      "tags": [
+        "industrial",
+        "card",
+        "operation",
+        "signoff"
+      ],
+      "size": 7959,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_industrial_button_1",
+      "name": "工业 · 主按钮组",
+      "description": "工业主按钮四态：粗实心、硬描边、反白与禁用，小圆角重字重，点击后给出操作回执。",
+      "category": "button",
+      "subCategoryId": "sc_b_primary",
+      "tags": [
+        "industrial",
+        "button",
+        "primary",
+        "states"
+      ],
+      "size": 5067,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_industrial_button_2",
+      "name": "工业 · 图标按钮",
+      "description": "工业图标按钮组：齿轮、扳手、电源与警示三角均为内联 SVG，方形硬边 1.5px 描边，可单选激活。",
+      "category": "button",
+      "subCategoryId": "sc_b_icon",
+      "tags": [
+        "industrial",
+        "button",
+        "icon",
+        "toolbar"
+      ],
+      "size": 5327,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_industrial_button_3",
+      "name": "工业 · 控制器件",
+      "description": "机床控制器件：启停拨杆开关、三档位选择、负载进度条与可拖动旋钮，读数实时联动。",
+      "category": "button",
+      "subCategoryId": "sc_b_control",
+      "tags": [
+        "industrial",
+        "button",
+        "control",
+        "panel"
+      ],
+      "size": 9333,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_quiet_page_1",
+      "name": "安静 · 纸页阅读",
+      "description": "极简长文阅读页：单栏窄行宽正文、顶部细进度条，字号可调，此外不放置任何装饰元素。",
+      "category": "page",
+      "subCategoryId": "sc_p_content",
+      "tags": [
+        "quiet",
+        "page",
+        "reading",
+        "minimal"
+      ],
+      "size": 4551,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_quiet_page_2",
+      "name": "安静 · 一屏一件",
+      "description": "作品集展示页：每屏只放一件作品与一个编号，大片留白配极简导航，通篇不写说明文字。",
+      "category": "page",
+      "subCategoryId": "sc_p_showcase",
+      "tags": [
+        "quiet",
+        "page",
+        "portfolio",
+        "showcase"
+      ],
+      "size": 4442,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_quiet_page_3",
+      "name": "安静 · 专注计时",
+      "description": "专注计时器：中央细线圆环显示进度，一行时间数字与开始/暂停按钮，此外不出现任何其他信息。",
+      "category": "page",
+      "subCategoryId": "sc_p_app",
+      "tags": [
+        "quiet",
+        "page",
+        "timer",
+        "focus"
+      ],
+      "size": 3740,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_quiet_page_4",
+      "name": "安静 · 偏好设置",
+      "description": "安静的设置页：按组排列的设置行，每行只有标题与开关或选项，靠细线和留白分隔，不加多余装饰。",
+      "category": "page",
+      "subCategoryId": "sc_p_form",
+      "tags": [
+        "quiet",
+        "page",
+        "settings",
+        "form"
+      ],
+      "size": 4628,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_quiet_card_1",
+      "name": "安静 · 引文",
+      "description": "引用卡：一段话加一行出处，除此之外什么也没有；读入时缓缓浮现，点击可摘录原文。",
+      "category": "card",
+      "subCategoryId": "sc_c_display",
+      "tags": [
+        "quiet",
+        "card",
+        "quote",
+        "display"
+      ],
+      "size": 2988,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_quiet_card_2",
+      "name": "安静 · 一个数字",
+      "description": "极简数据卡：一个数字、一个单位与一条极小的趋势线，点击可在几组数据之间安静轮换。",
+      "category": "card",
+      "subCategoryId": "sc_c_data",
+      "tags": [
+        "quiet",
+        "card",
+        "metric",
+        "data"
+      ],
+      "size": 2747,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_quiet_card_3",
+      "name": "安静 · 订阅",
+      "description": "订阅卡：只有一个邮箱输入框和一个按钮，不放图也不放图标，提交后只留一行安静的结果提示。",
+      "category": "card",
+      "subCategoryId": "sc_c_action",
+      "tags": [
+        "quiet",
+        "card",
+        "subscribe",
+        "form"
+      ],
+      "size": 3330,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_quiet_button_1",
+      "name": "安静 · 四态按钮",
+      "description": "主按钮组：纯文字、细描边、浅底与禁用四态并排，圆角几乎归零，点击后只换一行小字反馈。",
+      "category": "button",
+      "subCategoryId": "sc_b_primary",
+      "tags": [
+        "quiet",
+        "button",
+        "primary",
+        "states"
+      ],
+      "size": 3004,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_quiet_button_2",
+      "name": "安静 · 悬停才现",
+      "description": "图标按钮组：一组 1px 线性描边的极简图标，平时隐去，悬停或聚焦时才浮现，选中项保持可见。",
+      "category": "button",
+      "subCategoryId": "sc_b_icon",
+      "tags": [
+        "quiet",
+        "button",
+        "icon",
+        "hover"
+      ],
+      "size": 3772,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_quiet_button_3",
+      "name": "安静 · 细线控件",
+      "description": "控制器件：一根细线滑块、一个开关和一个步进器，状态变化缓慢过渡，没有跳动与弹跳。",
+      "category": "button",
+      "subCategoryId": "sc_b_control",
+      "tags": [
+        "quiet",
+        "button",
+        "control",
+        "slider"
+      ],
+      "size": 4993,
+      "createdAt": "2026-12-12T07:43:22.539Z",
+      "updatedAt": "2026-12-12T07:43:22.539Z"
+    },
+    {
+      "id": "ui_high-contrast_page_1",
+      "name": "高对比 · 无障碍长文",
+      "description": "收窄行宽的无障碍长文页，巨大标题与 18px 以上正文，顶部可调字号与高亮模式，左侧目录跟随滚动定位。",
+      "category": "page",
+      "subCategoryId": "sc_p_content",
+      "tags": [
+        "high-contrast",
+        "page",
+        "reading",
+        "accessible"
+      ],
+      "size": 11124,
+      "createdAt": "2026-12-12T08:03:48.748Z",
+      "updatedAt": "2026-12-12T08:03:48.748Z"
+    },
+    {
+      "id": "ui_high-contrast_page_2",
+      "name": "高对比 · 数据仪表",
+      "description": "纯黑白运维仪表页，指标卡、SVG 柱状图与明细表共用 3px 分隔线，切换统计周期时图表与表格同步重绘。",
+      "category": "page",
+      "subCategoryId": "sc_p_app",
+      "tags": [
+        "high-contrast",
+        "page",
+        "dashboard",
+        "chart"
+      ],
+      "size": 12584,
+      "createdAt": "2026-12-12T08:03:48.748Z",
+      "updatedAt": "2026-12-12T08:03:48.748Z"
+    },
+    {
+      "id": "ui_high-contrast_page_3",
+      "name": "高对比 · 产品目录",
+      "description": "粗边框产品目录网格，价格用等宽大字居中，CTA 为亮黄实心块，分类筛选即时过滤并显示结果计数。",
+      "category": "page",
+      "subCategoryId": "sc_p_catalog",
+      "tags": [
+        "high-contrast",
+        "page",
+        "catalog",
+        "pricing"
+      ],
+      "size": 8082,
+      "createdAt": "2026-12-12T08:03:48.748Z",
+      "updatedAt": "2026-12-12T08:03:48.748Z"
+    },
+    {
+      "id": "ui_high-contrast_page_4",
+      "name": "高对比 · 报名表单",
+      "description": "标签在上的粗描边表单，输入框 3px 边框并自带必填标记，校验失败时以亮黄底黑字强提示整条错误原因。",
+      "category": "page",
+      "subCategoryId": "sc_p_form",
+      "tags": [
+        "high-contrast",
+        "page",
+        "form",
+        "signup"
+      ],
+      "size": 7981,
+      "createdAt": "2026-12-12T08:03:48.748Z",
+      "updatedAt": "2026-12-12T08:03:48.748Z"
+    },
+    {
+      "id": "ui_high-contrast_card_1",
+      "name": "高对比 · 公告展示卡",
+      "description": "黑底白字的粗框公告卡，顶部一道亮黄色条压住标题，可一键翻转为白底黑字并展开完整说明。",
+      "category": "card",
+      "subCategoryId": "sc_c_display",
+      "tags": [
+        "high-contrast",
+        "card",
+        "notice",
+        "announcement"
+      ],
+      "size": 4130,
+      "createdAt": "2026-12-12T08:03:48.748Z",
+      "updatedAt": "2026-12-12T08:03:48.748Z"
+    },
+    {
+      "id": "ui_high-contrast_card_2",
+      "name": "高对比 · 关键指标卡",
+      "description": "巨型等宽数字配纯黑粗柱条形图，涨跌用正负号与填充样式区分，切换周期时数字与柱高同步刷新。",
+      "category": "card",
+      "subCategoryId": "sc_c_data",
+      "tags": [
+        "high-contrast",
+        "card",
+        "metric",
+        "bar"
+      ],
+      "size": 5316,
+      "createdAt": "2026-12-12T08:03:48.748Z",
+      "updatedAt": "2026-12-12T08:03:48.748Z"
+    },
+    {
+      "id": "ui_high-contrast_card_3",
+      "name": "高对比 · 操作步骤卡",
+      "description": "带粗边大按钮的操作卡，三步流程逐条加粗标记，点击主按钮推进步骤并更新右上角状态徽标。",
+      "category": "card",
+      "subCategoryId": "sc_c_action",
+      "tags": [
+        "high-contrast",
+        "card",
+        "steps",
+        "action"
+      ],
+      "size": 5758,
+      "createdAt": "2026-12-12T08:03:48.748Z",
+      "updatedAt": "2026-12-12T08:03:48.748Z"
+    },
+    {
+      "id": "ui_high-contrast_button_1",
+      "name": "高对比 · 反转主按钮组",
+      "description": "纯黑纯白反转的主按钮组，含亮黄强调、描边与禁用四态，焦点环为 3px 亮黄外框加偏移，点击即切换选中态。",
+      "category": "button",
+      "subCategoryId": "sc_b_primary",
+      "tags": [
+        "high-contrast",
+        "button",
+        "primary",
+        "focus"
+      ],
+      "size": 4251,
+      "createdAt": "2026-12-12T08:03:48.748Z",
+      "updatedAt": "2026-12-12T08:03:48.748Z"
+    },
+    {
+      "id": "ui_high-contrast_button_2",
+      "name": "高对比 · 粗描边图标钮",
+      "description": "48px 方形图标按钮组，图标描边 2.4px 且带外框，按下即反色，选中项用实心方块标记。",
+      "category": "button",
+      "subCategoryId": "sc_b_icon",
+      "tags": [
+        "high-contrast",
+        "button",
+        "icon",
+        "toolbar"
+      ],
+      "size": 4828,
+      "createdAt": "2026-12-12T08:03:48.748Z",
+      "updatedAt": "2026-12-12T08:03:48.748Z"
+    },
+    {
+      "id": "ui_high-contrast_button_3",
+      "name": "高对比 · 粗控件组",
+      "description": "粗轨道滑块、大号方块开关与步进器三件套，全部使用 3px 以上描边，滑块支持拖拽与方向键调节。",
+      "category": "button",
+      "subCategoryId": "sc_b_control",
+      "tags": [
+        "high-contrast",
+        "button",
+        "control",
+        "slider"
+      ],
+      "size": 6750,
+      "createdAt": "2026-12-12T08:03:48.748Z",
+      "updatedAt": "2026-12-12T08:03:48.748Z"
+    },
+    {
+      "id": "ui_holographic_page_1",
+      "name": "全息渐变 · 智核引擎",
+      "description": "深靛底上的 AI 产品落地页：全息渐变大标题、半透明玻璃特性卡与发光按钮，顶部色相切换可整体旋转整套渐变。",
+      "category": "page",
+      "subCategoryId": "sc_p_landing",
+      "tags": [
+        "holographic",
+        "page",
+        "landing",
+        "aurora"
+      ],
+      "size": 12370,
+      "createdAt": "2026-12-12T08:03:48.748Z",
+      "updatedAt": "2026-12-12T08:03:48.748Z"
+    },
+    {
+      "id": "ui_holographic_page_2",
+      "name": "全息渐变 · 棱镜画廊",
+      "description": "渐变网格铺满的作品集展示墙，卡片封面用多层 radial-gradient 绘制彩色流体，悬停时渐变加速流动并可分类筛选。",
+      "category": "page",
+      "subCategoryId": "sc_p_showcase",
+      "tags": [
+        "holographic",
+        "page",
+        "showcase",
+        "prism"
+      ],
+      "size": 10116,
+      "createdAt": "2026-12-12T08:03:48.748Z",
+      "updatedAt": "2026-12-12T08:03:48.748Z"
+    },
+    {
+      "id": "ui_holographic_page_3",
+      "name": "全息渐变 · 频谱控制台",
+      "description": "多色渐变侧栏加半透明面板的应用控制台，含彩色数据条与内联 SVG 趋势图，切换模块时读数与柱条重新动画。",
+      "category": "page",
+      "subCategoryId": "sc_p_app",
+      "tags": [
+        "holographic",
+        "page",
+        "console",
+        "dashboard"
+      ],
+      "size": 11877,
+      "createdAt": "2026-12-12T08:03:48.748Z",
+      "updatedAt": "2026-12-12T08:03:48.748Z"
+    },
+    {
+      "id": "ui_holographic_page_4",
+      "name": "全息渐变 · 极光套餐",
+      "description": "渐变定价卡三档并列，推荐档用发光描边与角标突出，月付与年付分段切换实时改写价格与折扣。",
+      "category": "page",
+      "subCategoryId": "sc_p_pricing",
+      "tags": [
+        "holographic",
+        "page",
+        "pricing",
+        "spectrum"
+      ],
+      "size": 9418,
+      "createdAt": "2026-12-12T08:03:48.748Z",
+      "updatedAt": "2026-12-12T08:03:48.748Z"
+    },
+    {
+      "id": "ui_holographic_card_1",
+      "name": "全息渐变 · 棱镜封面卡",
+      "description": "多色 linear-gradient 封面加玻璃质感标签的展示卡，点击封面可轮换封面配色并收藏。",
+      "category": "card",
+      "subCategoryId": "sc_c_display",
+      "tags": [
+        "holographic",
+        "card",
+        "cover",
+        "prism"
+      ],
+      "size": 5448,
+      "createdAt": "2026-12-12T08:03:48.748Z",
+      "updatedAt": "2026-12-12T08:03:48.748Z"
+    },
+    {
+      "id": "ui_holographic_card_2",
+      "name": "全息渐变 · 彩虹进度环",
+      "description": "SVG 彩虹渐变描边的进度环数据卡，环内数值与下方三项指标联动更新。",
+      "category": "card",
+      "subCategoryId": "sc_c_data",
+      "tags": [
+        "holographic",
+        "card",
+        "metric",
+        "ring"
+      ],
+      "size": 6369,
+      "createdAt": "2026-12-12T08:03:48.748Z",
+      "updatedAt": "2026-12-12T08:03:48.748Z"
+    },
+    {
+      "id": "ui_holographic_card_3",
+      "name": "全息渐变 · 虹彩会员证",
+      "description": "conic-gradient 虹彩卡面配金属光泽扫过效果，显示卡号、等级与有效期，可隐藏卡号并切换等级。",
+      "category": "card",
+      "subCategoryId": "sc_c_member",
+      "tags": [
+        "holographic",
+        "card",
+        "member",
+        "iridescent"
+      ],
+      "size": 6784,
+      "createdAt": "2026-12-12T08:03:48.748Z",
+      "updatedAt": "2026-12-12T08:03:48.748Z"
+    },
+    {
+      "id": "ui_holographic_button_1",
+      "name": "全息渐变 · 主按钮组",
+      "description": "渐变填充、玻璃描边、外发光与禁用四态主按钮组，点击后在底部提示条回显触发结果。",
+      "category": "button",
+      "subCategoryId": "sc_b_primary",
+      "tags": [
+        "holographic",
+        "button",
+        "primary",
+        "gradient"
+      ],
+      "size": 4562,
+      "createdAt": "2026-12-12T08:03:48.748Z",
+      "updatedAt": "2026-12-12T08:03:48.748Z"
+    },
+    {
+      "id": "ui_holographic_button_2",
+      "name": "全息渐变 · 光晕图标键",
+      "description": "圆形渐变描边与渐变填充两种图标按钮，SVG 图标带彩色光晕，支持选中与收藏态。",
+      "category": "button",
+      "subCategoryId": "sc_b_icon",
+      "tags": [
+        "holographic",
+        "button",
+        "icon",
+        "halo"
+      ],
+      "size": 6056,
+      "createdAt": "2026-12-12T08:03:48.748Z",
+      "updatedAt": "2026-12-12T08:03:48.748Z"
+    },
+    {
+      "id": "ui_holographic_button_3",
+      "name": "全息渐变 · 色相控制器",
+      "description": "可拖动的色相滑块实时旋转全局渐变，配渐变流动开关与三段式动效切换器。",
+      "category": "button",
+      "subCategoryId": "sc_b_control",
+      "tags": [
+        "holographic",
+        "button",
+        "control",
+        "hue"
+      ],
+      "size": 10492,
+      "createdAt": "2026-12-12T08:03:48.748Z",
+      "updatedAt": "2026-12-12T08:03:48.748Z"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>器材展示卡 · 极简拟物</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <article class="card">
+    <div class="card__visual">
+      <svg viewBox="0 0 220 140" aria-label="云墨键盘示意">
+        <rect x="18" y="34" width="184" height="72" rx="10" fill="#e9e3d7" stroke="rgba(33,31,28,.18)" />
+        <g fill="#cdc6b6">
+          <rect x="30" y="46" width="14" height="14" rx="3" /><rect x="48" y="46" width="14" height="14" rx="3" />
+          <rect x="66" y="46" width="14" height="14" rx="3" /><rect x="84" y="46" width="14" height="14" rx="3" />
+          <rect x="102" y="46" width="14" height="14" rx="3" /><rect x="120" y="46" width="14" height="14" rx="3" />
+          <rect x="138" y="46" width="14" height="14" rx="3" /><rect x="156" y="46" width="14" height="14" rx="3" />
+          <rect x="174" y="46" width="14" height="14" rx="3" />
+          <rect x="30" y="64" width="20" height="14" rx="3" /><rect x="54" y="64" width="14" height="14" rx="3" />
+          <rect x="72" y="64" width="14" height="14" rx="3" /><rect x="90" y="64" width="14" height="14" rx="3" />
+          <rect x="108" y="64" width="14" height="14" rx="3" /><rect x="126" y="64" width="14" height="14" rx="3" />
+          <rect x="144" y="64" width="14" height="14" rx="3" /><rect x="162" y="64" width="26" height="14" rx="3" />
+          <rect x="30" y="82" width="26" height="14" rx="3" /><rect x="60" y="82" width="14" height="14" rx="3" />
+          <rect x="78" y="82" width="14" height="14" rx="3" /><rect x="96" y="82" width="14" height="14" rx="3" />
+          <rect x="114" y="82" width="66" height="14" rx="3" />
+        </g>
+      </svg>
+    </div>
+
+    <div class="card__body">
+      <span class="card__kind">客制化键盘</span>
+      <h2 class="card__title">云墨 68 键</h2>
+      <p class="card__text">
+        静音红轴，Gasket 结构，铝合金一体外壳。配重下沉，敲击不晃。
+      </p>
+      <ul class="card__specs">
+        <li><span>轴体</span><b>静音红轴</b></li>
+        <li><span>结构</span><b>Gasket</b></li>
+        <li><span>键帽</span><b>热升华 PBT</b></li>
+      </ul>
+    </div>
+
+    <div class="card__foot">
+      <span class="card__price">¥1,280</span>
+      <button class="action" type="button" id="add">加入清单</button>
+    </div>
+  </article>
+
+  <p class="hint" id="hint">清单里已有 0 件器材</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

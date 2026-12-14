@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>图标按钮组 · 极简拟物</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <header class="stage__head">
+    <h1>图标按钮</h1>
+    <p>圆形用于工具条，方形用于面板，带标签的一档更适合新手。</p>
+  </header>
+
+  <section class="group">
+    <span class="group__label">圆形</span>
+    <div class="group__row">
+      <button class="ico ico--round is-on" type="button" aria-label="播放">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" /></svg>
+      </button>
+      <button class="ico ico--round" type="button" aria-label="暂停">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14M15 5v14" /></svg>
+      </button>
+      <button class="ico ico--round" type="button" aria-label="停止">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="6.5" width="11" height="11" rx="1.5" /></svg>
+      </button>
+      <button class="ico ico--round" type="button" aria-label="录音">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6" /><path d="M12 3v3M12 18v3M3 12h3M18 12h3" /></svg>
+      </button>
+    </div>
+  </section>
+
+  <section class="group">
+    <span class="group__label">方形</span>
+    <div class="group__row">
+      <button class="ico ico--square" type="button" aria-label="撤销">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7 4 12l5 5" /><path d="M4 12h9a6 6 0 0 1 0 12h-1" /></svg>
+      </button>
+      <button class="ico ico--square" type="button" aria-label="重做">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 7l5 5-5 5" /><path d="M20 12h-9a6 6 0 0 0 0 12h1" /></svg>
+      </button>
+      <button class="ico ico--square" type="button" aria-label="设置">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2" /><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M18.4 5.6l-1.8 1.8M7.4 16.6l-1.8 1.8" /></svg>
+      </button>
+      <button class="ico ico--square" type="button" aria-label="锁定">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2" /><path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg>
+      </button>
+    </div>
+  </section>
+
+  <section class="group">
+    <span class="group__label">带标签</span>
+    <div class="group__row">
+      <button class="ico ico--label" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16v-5a4 4 0 0 1 4-4h4l5-4v18l-5-4H8a4 4 0 0 0-4 4z" /></svg>
+        <span>监听</span>
+      </button>
+      <button class="ico ico--label" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12" /><path d="M7 10a7 7 0 1 0 10 0" /></svg>
+        <span>待机</span>
+      </button>
+      <button class="ico ico--label" type="button" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
+        <span>导出</span>
+      </button>
+    </div>
+  </section>
+
+  <p class="tip" id="tip">当前动作：播放</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

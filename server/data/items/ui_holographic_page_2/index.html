@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>棱镜画廊 · Holographic</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="bar">
+  <span class="bar__brand">PRISM WORKS</span>
+  <span class="bar__count" id="count">8 件作品</span>
+</header>
+
+<main class="wrap">
+  <nav class="filters" id="filters">
+    <button class="filter is-on" type="button" data-kind="all">全部</button>
+    <button class="filter" type="button" data-kind="ui">界面</button>
+    <button class="filter" type="button" data-kind="brand">品牌</button>
+    <button class="filter" type="button" data-kind="motion">动效</button>
+  </nav>
+
+  <ul class="grid" id="grid">
+    <li class="work" data-kind="ui">
+      <span class="work__cover" style="--c1:#4be3ff;--c2:#a86bff;--c3:#ff5ec4" aria-hidden="true"></span>
+      <span class="work__body">
+        <strong class="work__title">棱镜导航</strong>
+        <span class="work__meta">界面系统 · 2026</span>
+      </span>
+      <span class="work__tag">UI</span>
+    </li>
+    <li class="work" data-kind="brand">
+      <span class="work__cover" style="--c1:#ff9f43;--c2:#ff5ec4;--c3:#a86bff" aria-hidden="true"></span>
+      <span class="work__body">
+        <strong class="work__title">溢光标识</strong>
+        <span class="work__meta">品牌视觉 · 2026</span>
+      </span>
+      <span class="work__tag">BR</span>
+    </li>
+    <li class="work" data-kind="motion">
+      <span class="work__cover" style="--c1:#7df9a0;--c2:#4be3ff;--c3:#a86bff" aria-hidden="true"></span>
+      <span class="work__body">
+        <strong class="work__title">流光片头</strong>
+        <span class="work__meta">动效设计 · 2026</span>
+      </span>
+      <span class="work__tag">MO</span>
+    </li>
+    <li class="work" data-kind="ui">
+      <span class="work__cover" style="--c1:#4be3ff;--c2:#ff9f43;--c3:#a86bff" aria-hidden="true"></span>
+      <span class="work__body">
+        <strong class="work__title">光谱控制台</strong>
+        <span class="work__meta">界面系统 · 2025</span>
+      </span>
+      <span class="work__tag">UI</span>
+    </li>
+    <li class="work" data-kind="brand">
+      <span class="work__cover" style="--c1:#ff5ec4;--c2:#a86bff;--c3:#4be3ff" aria-hidden="true"></span>
+      <span class="work__body">
+        <strong class="work__title">虹彩包装</strong>
+        <span class="work__meta">品牌视觉 · 2025</span>
+      </span>
+      <span class="work__tag">BR</span>
+    </li>
+    <li class="work" data-kind="motion">
+      <span class="work__cover" style="--c1:#a86bff;--c2:#7df9a0;--c3:#4be3ff" aria-hidden="true"></span>
+      <span class="work__body">
+        <strong class="work__title">光栅转场</strong>
+        <span class="work__meta">动效设计 · 2025</span>
+      </span>
+      <span class="work__tag">MO</span>
+    </li>
+    <li class="work" data-kind="ui">
+      <span class="work__cover" style="--c1:#ff9f43;--c2:#7df9a0;--c3:#4be3ff" aria-hidden="true"></span>
+      <span class="work__body">
+        <strong class="work__title">玻璃工作台</strong>
+        <span class="work__meta">界面系统 · 2025</span>
+      </span>
+      <span class="work__tag">UI</span>
+    </li>
+    <li class="work" data-kind="brand">
+      <span class="work__cover" style="--c1:#4be3ff;--c2:#ff5ec4;--c3:#ff9f43" aria-hidden="true"></span>
+      <span class="work__body">
+        <strong class="work__title">极光字体</strong>
+        <span class="work__meta">品牌视觉 · 2024</span>
+      </span>
+      <span class="work__tag">BR</span>
+    </li>
+  </ul>
+
+  <p class="empty" id="empty" hidden>该分类下暂无作品</p>
+</main>
+
+<aside class="spot" id="spot" hidden>
+  <div class="spot__head">
+    <span class="spot__label">当前选中</span>
+    <button class="spot__close" type="button" id="close">收起</button>
+  </div>
+  <strong class="spot__title" id="spotTitle">棱镜导航</strong>
+  <p class="spot__text" id="spotText">界面系统 · 2026</p>
+</aside>
+
+<script src="./script.js"></script>
+</body>
+</html>

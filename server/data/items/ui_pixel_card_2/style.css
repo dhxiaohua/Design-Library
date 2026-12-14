@@ -1,0 +1,78 @@
+:root{
+  --bg:#0a1014;
+  --panel:#101a20;
+  --panel-2:#16242c;
+  --line:#2d4a58;
+  --ink:#e6f4f8;
+  --ink-2:#8fb0bc;
+  --teal:#45d0c9;
+  --teal-2:#7ff0e8;
+  --gold:#ffc63f;
+  --up:#57c94b;
+  --shadow:#04080a;
+  --mono:ui-monospace,"Cascadia Code",Consolas,"PingFang SC","Microsoft YaHei",monospace;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  min-height:100vh;
+  display:grid;
+  place-items:center;
+  padding:40px 16px;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--mono);
+  font-size:14px;
+  line-height:1.7;
+  letter-spacing:.04em;
+  -webkit-font-smoothing:none;
+}
+.stage{width:min(440px,100%)}
+.card{
+  padding:24px;
+  background:var(--panel);
+  border:4px solid var(--line);
+  box-shadow:inset 0 0 0 2px var(--panel-2),6px 6px 0 var(--shadow);
+}
+.card__head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+.card__label{display:block;font-size:11px;letter-spacing:.14em;color:var(--ink-2)}
+.card__value{display:block;margin-top:8px;font-size:34px;font-weight:700;line-height:1;color:var(--teal-2)}
+.card__delta{padding:3px 10px;font-size:12px;color:var(--up);background:#132b18;border:2px solid #2c5a35}
+.chart{
+  position:relative;
+  margin:24px 0 0;
+  padding:16px 16px 24px;
+  background:#0b1418;
+  border:2px solid var(--line);
+}
+.chart svg{width:100%;height:120px;display:block}
+.chart rect{shape-rendering:crispEdges}
+.chart__best{fill:none;stroke:var(--gold);stroke-width:2;stroke-dasharray:6 4;shape-rendering:crispEdges}
+.chart__axis{position:absolute;left:16px;bottom:6px;font-size:10px;letter-spacing:.1em;color:var(--ink-2)}
+.tabs{display:flex;gap:8px;margin:16px 0 0}
+.tab{
+  flex:1;
+  height:32px;
+  font-family:var(--mono);
+  font-size:12px;
+  letter-spacing:.1em;
+  color:var(--ink-2);
+  background:var(--panel-2);
+  border:2px solid var(--line);
+  cursor:pointer;
+  transition:transform .06s steps(2,end),box-shadow .06s steps(2,end),background .12s steps(2,end),color .12s steps(2,end);
+}
+.tab:active{transform:translate(3px,3px);box-shadow:none}
+.tab.is-on{color:#0a1014;background:var(--teal);border-color:var(--teal)}
+.card__list{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:8px;
+  margin:20px 0 0;
+  padding:16px 0 0;
+  border-top:2px solid var(--line);
+  list-style:none;
+}
+.card__list li{display:flex;flex-direction:column;gap:4px}
+.card__list span{font-size:11px;letter-spacing:.1em;color:var(--ink-2)}
+.card__list strong{font-size:17px;color:var(--gold)}

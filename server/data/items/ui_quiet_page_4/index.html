@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>偏好设置 · 安静</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="wrap">
+  <h1 class="wrap__title">偏好</h1>
+
+  <section class="group">
+    <h2 class="group__title">显示</h2>
+    <div class="group__rows">
+      <div class="row">
+        <span class="row__label">深色模式</span>
+        <button class="switch" type="button" role="switch" aria-checked="false">
+          <span class="switch__knob"></span>
+        </button>
+      </div>
+      <div class="row">
+        <span class="row__label">界面底色</span>
+        <button class="row__option" type="button" data-values="纸白,米灰,暖白">纸白</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="group">
+    <h2 class="group__title">提醒</h2>
+    <div class="group__rows">
+      <div class="row">
+        <span class="row__label">允许通知</span>
+        <button class="switch is-on" type="button" role="switch" aria-checked="true">
+          <span class="switch__knob"></span>
+        </button>
+      </div>
+      <div class="row">
+        <span class="row__label">每日提醒时间</span>
+        <button class="row__option" type="button" data-values="08:00,12:00,20:00">08:00</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="group">
+    <h2 class="group__title">通用</h2>
+    <div class="group__rows">
+      <div class="row">
+        <span class="row__label">自动同步</span>
+        <button class="switch" type="button" role="switch" aria-checked="false">
+          <span class="switch__knob"></span>
+        </button>
+      </div>
+      <div class="row">
+        <span class="row__label">已用空间</span>
+        <span class="row__value">1.2 GB</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

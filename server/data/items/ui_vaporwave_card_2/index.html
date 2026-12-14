@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>数据仪表 · Vaporwave</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="scanline" aria-hidden="true"></div>
+
+<main class="stage">
+  <article class="metric">
+    <header class="metric__head">
+      <div>
+        <span class="metric__label">本月收听时长</span>
+        <strong class="metric__value" id="value">42.8<em>小时</em></strong>
+      </div>
+      <span class="metric__delta" id="delta">▲ 18.4%</span>
+    </header>
+
+    <div class="metric__grid" aria-hidden="true"></div>
+
+    <svg class="spark" viewBox="0 0 320 96" preserveAspectRatio="none" aria-label="收听时长趋势">
+      <defs>
+        <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#05d9e8" stop-opacity=".45" />
+          <stop offset="100%" stop-color="#ff2e9a" stop-opacity="0" />
+        </linearGradient>
+      </defs>
+      <path class="spark__area" id="area" d="M0 78 L40 70 L80 74 L120 54 L160 60 L200 40 L240 48 L280 26 L320 32 L320 96 L0 96 Z" />
+      <path class="spark__line" id="line" d="M0 78 L40 70 L80 74 L120 54 L160 60 L200 40 L240 48 L280 26 L320 32" />
+      <circle class="spark__dot" id="dot" cx="320" cy="32" r="4" />
+    </svg>
+
+    <div class="metric__tabs" id="tabs">
+      <button class="tab is-on" type="button" data-range="week">周</button>
+      <button class="tab" type="button" data-range="month">月</button>
+      <button class="tab" type="button" data-range="year">年</button>
+    </div>
+
+    <ul class="metric__stats">
+      <li><span>峰值时段</span><strong id="peak">02:00</strong></li>
+      <li><span>收藏曲目</span><strong id="fav">18</strong></li>
+      <li><span>连续天数</span><strong id="days">27</strong></li>
+    </ul>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

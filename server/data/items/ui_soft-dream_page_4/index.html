@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>甜梦工坊 · 软甜梦幻</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="wash" aria-hidden="true">
+  <span class="wash__blob wash__blob--a"></span>
+  <span class="wash__blob wash__blob--b"></span>
+  <span class="wash__blob wash__blob--c"></span>
+</div>
+
+<header class="nav">
+  <span class="nav__brand"><span class="nav__dot" aria-hidden="true"></span>甜梦工坊</span>
+  <nav class="nav__menu">
+    <a class="nav__link is-on" href="#menu">菜单</a>
+    <a class="nav__link" href="#store">门店</a>
+    <a class="nav__link" href="#">关于</a>
+  </nav>
+  <button class="nav__order" id="order" type="button">预约取货</button>
+</header>
+
+<main>
+  <section class="collage">
+    <div class="collage__copy">
+      <span class="collage__eyebrow">每日现做 · 手工甜品</span>
+      <h1 class="collage__title">把下午的颜色<br />做成一块马卡龙</h1>
+      <p class="collage__text">我们只用当季的果泥和进口杏仁粉，每天早上八点开始烤第一批。没有香精，没有隔夜，售完就等明天。</p>
+      <div class="collage__actions">
+        <button class="btn btn--primary" id="cta" type="button">看看今日甜点</button>
+        <span class="collage__note">营业中 · 今日剩余 32 份</span>
+      </div>
+    </div>
+
+    <div class="collage__art" aria-hidden="true">
+      <span class="tile tile--pink"></span>
+      <span class="tile tile--lilac"></span>
+      <span class="tile tile--sky"></span>
+      <span class="tile tile--butter"></span>
+      <svg class="dessert dessert--macaron" viewBox="0 0 120 120">
+        <ellipse cx="60" cy="38" rx="36" ry="27" fill="#f7cede" />
+        <ellipse cx="60" cy="38" rx="26" ry="19" fill="#fbe4ee" opacity=".75" />
+        <ellipse cx="60" cy="62" rx="36" ry="11" fill="#fff6f9" />
+        <ellipse cx="60" cy="84" rx="36" ry="27" fill="#f4c3d8" />
+      </svg>
+      <svg class="dessert dessert--cake" viewBox="0 0 120 120">
+        <path d="M26 92V56l34-22 34 22v36z" fill="#fde2c4" />
+        <path d="M26 56l34 22 34-22-34-22z" fill="#fff0dc" />
+        <path d="M60 78v34l34-22V56z" fill="#f6c9da" />
+        <path d="M60 34v44l34-22V56z" fill="#e9b9cf" />
+        <circle cx="60" cy="22" r="7" fill="#ef9fc4" />
+      </svg>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="menu__head">
+      <h2 class="menu__title" id="menuTitle">今日菜单</h2>
+      <div class="menu__tabs" id="tabs">
+        <button class="menu__tab is-on" type="button" data-kind="all">全部</button>
+        <button class="menu__tab" type="button" data-kind="macaron">马卡龙</button>
+        <button class="menu__tab" type="button" data-kind="cake">蛋糕</button>
+        <button class="menu__tab" type="button" data-kind="drink">饮品</button>
+      </div>
+    </div>
+    <ul class="menu__list" id="list">
+      <li class="dish" data-kind="macaron">
+        <div class="dish__row">
+          <span class="dish__name">玫瑰荔枝马卡龙</span>
+          <span class="dish__price">¥18</span>
+        </div>
+        <p class="dish__note">今早现烤的外壳，夹心是微微酸的荔枝果泥</p>
+      </li>
+      <li class="dish" data-kind="macaron">
+        <div class="dish__row">
+          <span class="dish__name">海盐开心果</span>
+          <span class="dish__price">¥22</span>
+        </div>
+        <p class="dish__note">撒一层海盐，甜度刚刚好</p>
+      </li>
+      <li class="dish" data-kind="cake">
+        <div class="dish__row">
+          <span class="dish__name">焦糖海盐芝士</span>
+          <span class="dish__price">¥36</span>
+        </div>
+        <p class="dish__note">六寸，需提前一天预订</p>
+      </li>
+      <li class="dish" data-kind="cake">
+        <div class="dish__row">
+          <span class="dish__name">栗子奶油卷</span>
+          <span class="dish__price">¥28</span>
+        </div>
+        <p class="dish__note">秋天的栗子，藏在奶油里</p>
+      </li>
+      <li class="dish" data-kind="drink">
+        <div class="dish__row">
+          <span class="dish__name">桂花米酿拿铁</span>
+          <span class="dish__price">¥26</span>
+        </div>
+        <p class="dish__note">温热的那杯，下午喝最好</p>
+      </li>
+      <li class="dish" data-kind="drink">
+        <div class="dish__row">
+          <span class="dish__name">紫苏气泡饮</span>
+          <span class="dish__price">¥19</span>
+        </div>
+        <p class="dish__note">带一点草本香，冰镇后更好喝</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="store" id="store">
+    <h2 class="store__title">门店与时间</h2>
+    <div class="store__grid">
+      <div class="store__item">
+        <span class="store__label">地址</span>
+        <p class="store__value">杭州市西湖区南山路 18 号 甜梦工坊 1F</p>
+      </div>
+      <div class="store__item">
+        <span class="store__label">营业时间</span>
+        <p class="store__value">周一至周五 10:00 – 20:30<br />周六日 09:00 – 21:00</p>
+      </div>
+      <div class="store__item">
+        <span class="store__label">联系方式</span>
+        <p class="store__value">0571-8800 2266<br />hello@tianmeng.works</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

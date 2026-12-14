@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>发射许可 · Signal</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="bar">
+  <span class="bar__brand">LICENSE</span>
+  <span class="bar__unit">发射许可申请 / 表格 LIC-2026</span>
+  <span class="bar__right"><span class="lamp lamp--amber" id="sysLamp" aria-hidden="true"></span><span class="bar__tag">待提交</span></span>
+</header>
+
+<main class="wrap">
+  <form class="form" id="form" novalidate>
+    <section class="block">
+      <div class="block__head">申请单位</div>
+      <label class="field">
+        <span class="field__label">单位名称</span>
+        <input class="field__input" type="text" name="org" placeholder="示例：北岸无线电俱乐部" />
+      </label>
+      <label class="field">
+        <span class="field__label">联系人</span>
+        <input class="field__input" type="text" name="person" placeholder="姓名" />
+      </label>
+      <label class="field">
+        <span class="field__label">通信联络</span>
+        <input class="field__input" type="text" name="contact" placeholder="电话或值台频道" />
+      </label>
+    </section>
+
+    <section class="block">
+      <div class="block__head">发射参数</div>
+      <label class="field">
+        <span class="field__label">呼号</span>
+        <input class="field__input" type="text" name="call" placeholder="例如 BY-4712" />
+      </label>
+      <div class="field">
+        <span class="field__label">使用频段</span>
+        <div class="bands" id="bands">
+          <label class="band"><input type="radio" name="band" value="LF" /><span>LF</span></label>
+          <label class="band"><input type="radio" name="band" value="MF" /><span>MF</span></label>
+          <label class="band"><input type="radio" name="band" value="HF" checked /><span>HF</span></label>
+          <label class="band"><input type="radio" name="band" value="VHF" /><span>VHF</span></label>
+          <label class="band"><input type="radio" name="band" value="UHF" /><span>UHF</span></label>
+        </div>
+      </div>
+      <label class="field">
+        <span class="field__label">发射功率 W</span>
+        <input class="field__input" type="number" name="power" value="25" min="1" max="200" />
+      </label>
+      <label class="field">
+        <span class="field__label">台址坐标</span>
+        <input class="field__input" type="text" name="site" placeholder="例如 39.9042 N / 116.4074 E" />
+      </label>
+    </section>
+
+    <section class="block">
+      <div class="block__head">使用时段</div>
+      <div class="hours">
+        <label class="hour"><input type="checkbox" name="hour" value="day" checked /><span>白天 06:00-18:00</span></label>
+        <label class="hour"><input type="checkbox" name="hour" value="night" /><span>夜间 18:00-06:00</span></label>
+      </div>
+      <label class="field">
+        <span class="field__label">备注</span>
+        <textarea class="field__input field__input--area" name="note" rows="3" placeholder="天线形式、架设高度等补充说明"></textarea>
+      </label>
+    </section>
+
+    <p class="msg msg--error" id="error" hidden></p>
+    <p class="msg msg--ok" id="ok" hidden></p>
+
+    <button class="submit" type="submit" id="submit">提交申请</button>
+    <p class="note">提交即表示承诺遵守发射功率与占频时段限制。</p>
+  </form>
+
+  <aside class="side">
+    <div class="panel__head">频段占用<span id="bandLabel">HF</span></div>
+    <div class="spectrum" id="spectrum">
+      <button class="spectrum__seg" type="button" data-band="LF">LF</button>
+      <button class="spectrum__seg" type="button" data-band="MF">MF</button>
+      <button class="spectrum__seg is-on" type="button" data-band="HF">HF</button>
+      <button class="spectrum__seg" type="button" data-band="VHF">VHF</button>
+      <button class="spectrum__seg" type="button" data-band="UHF">UHF</button>
+    </div>
+
+    <div class="panel__head">参数预览</div>
+    <ul class="preview">
+      <li><span>频段</span><strong id="pvBand">HF</strong></li>
+      <li><span>功率</span><strong id="pvPower">25 W</strong></li>
+      <li><span>台址</span><strong id="pvSite">未填写</strong></li>
+      <li><span>占用判定</span><strong id="pvState" class="is-warn">待校验</strong></li>
+    </ul>
+
+    <div class="panel__head">说明</div>
+    <p class="side__text">
+      民用频段功率上限 25 W，需登记台址；超过上限的申请将转入人工复核流程，通常需要 15 个工作日。
+    </p>
+  </aside>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>春日食谱 · 有机</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <article class="dish" id="dish">
+    <div class="dish__cover" aria-hidden="true">
+      <span class="dish__blob"></span>
+      <svg class="dish__steam" viewBox="0 0 120 60">
+        <path d="M40 54 C32 40 48 34 40 20" />
+        <path d="M60 54 C52 38 68 32 60 16" />
+        <path d="M80 54 C72 42 88 36 80 24" />
+      </svg>
+    </div>
+
+    <div class="dish__body">
+      <span class="dish__kicker" id="kicker">本周推荐 · 第 12 周</span>
+      <h2 class="dish__title" id="title">雪菜炒芥兰</h2>
+      <p class="dish__text" id="text">
+        芥兰梗斜刀片薄，雪菜先干锅焙香，最后下梗翻炒二十秒，梗脆叶软。
+      </p>
+
+      <ul class="dish__tags" id="tags">
+        <li>芥兰</li>
+        <li>雪菜</li>
+        <li>十分钟</li>
+      </ul>
+
+      <footer class="dish__foot">
+        <button class="btn btn--solid" id="swap" type="button">换一道</button>
+        <button class="btn btn--ghost" id="save" type="button">收藏</button>
+      </footer>
+    </div>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

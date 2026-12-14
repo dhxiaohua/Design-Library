@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>习惯打卡卡 · 软甜梦幻</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="wash" aria-hidden="true">
+  <span class="wash__blob wash__blob--a"></span>
+  <span class="wash__blob wash__blob--b"></span>
+</div>
+
+<main class="stage">
+  <article class="habit">
+    <header class="habit__head">
+      <span class="habit__label">今日习惯</span>
+      <span class="habit__count" id="count">连续 12 天</span>
+    </header>
+
+    <h2 class="habit__title">喝一杯温水</h2>
+    <p class="habit__text" id="text">今天还没打卡。喝一杯水，给身体一个轻轻的开始就好。</p>
+
+    <div class="habit__dots" id="dots" aria-label="最近七天打卡">
+      <span class="dot is-on"></span>
+      <span class="dot is-on"></span>
+      <span class="dot is-on"></span>
+      <span class="dot is-on"></span>
+      <span class="dot is-on"></span>
+      <span class="dot is-on"></span>
+      <span class="dot"></span>
+    </div>
+
+    <button class="check" id="check" type="button" aria-pressed="false">
+      <span class="check__ring">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6.5 12.5 3.6 3.8 7.4-8.6" /></svg>
+      </span>
+      <span class="check__text" id="checkText">打卡</span>
+    </button>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

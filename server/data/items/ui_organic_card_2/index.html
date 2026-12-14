@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>生态指标 · 有机</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <article class="card">
+    <header class="card__head">
+      <div>
+        <span class="card__label">土壤有机质</span>
+        <strong class="card__value" id="value">3.24<em>%</em></strong>
+      </div>
+      <span class="card__delta" id="delta">▲ 同比 +12.4%</span>
+    </header>
+
+    <div class="card__ring">
+      <svg class="ring" viewBox="0 0 120 120" aria-label="有机质达成度">
+        <circle class="ring__track" cx="60" cy="60" r="48" />
+        <circle class="ring__bar" id="ringBar" cx="60" cy="60" r="48" />
+      </svg>
+      <span class="card__ringText" id="ringText">目标 2.8%</span>
+    </div>
+
+    <svg class="chart" viewBox="-4 0 308 90" preserveAspectRatio="none" aria-label="月度有机质趋势">
+      <defs>
+        <linearGradient id="orgFill" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#5d7a4d" stop-opacity=".55" />
+          <stop offset="100%" stop-color="#5d7a4d" stop-opacity=".08" />
+        </linearGradient>
+      </defs>
+      <path class="chart__area" id="area" d="M0 72 L30 68 L60 64 L90 58 L120 54 L150 44 L180 40 L210 32 L240 28 L270 22 L300 18 L300 90 L0 90 Z" />
+      <path class="chart__line" id="line" d="M0 72 L30 68 L60 64 L90 58 L120 54 L150 44 L180 40 L210 32 L240 28 L270 22 L300 18" />
+      <circle class="chart__dot" id="dot" cx="300" cy="18" r="4" />
+    </svg>
+
+    <div class="tabs" id="tabs">
+      <button class="tabs__item is-on" type="button" data-key="month">本月</button>
+      <button class="tabs__item" type="button" data-key="quarter">本季</button>
+      <button class="tabs__item" type="button" data-key="year">本年</button>
+    </div>
+
+    <ul class="stats">
+      <li><span>检测地块</span><strong>12 块</strong></li>
+      <li><span>堆肥用量</span><strong id="sCompost">8.4 t</strong></li>
+      <li><span>蚯蚓密度</span><strong id="sWorm">每平米 31 条</strong></li>
+    </ul>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

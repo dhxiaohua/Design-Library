@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>反转主按钮组 · High Contrast</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <header class="stage__head">
+    <h1>主按钮组</h1>
+    <p>用 Tab 键走一遍，每个按钮都会出现 3px 亮黄焦点外框。</p>
+  </header>
+
+  <div class="group">
+    <button class="btn btn--solid" type="button">主要操作</button>
+    <button class="btn btn--invert" type="button">反转按钮</button>
+    <button class="btn btn--accent" type="button">强调按钮</button>
+    <button class="btn btn--outline" type="button">描边按钮</button>
+    <button class="btn" type="button" disabled>禁用按钮</button>
+  </div>
+
+  <div class="group">
+    <button class="btn btn--solid" type="button" id="mode" aria-pressed="false">高亮模式</button>
+  </div>
+
+  <p class="tip" id="tip" aria-live="polite">尚未选择任何按钮</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

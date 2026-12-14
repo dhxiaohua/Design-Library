@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>期号目录 · 拾页</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="head">
+  <h1 class="head__title">目录</h1>
+  <span class="head__issue">CONTENTS · NO. 24 · 2026 冬季号</span>
+</header>
+
+<nav class="filter" id="filter" aria-label="栏目筛选">
+  <button class="filter__btn is-on" type="button" data-key="all">全部</button>
+  <button class="filter__btn" type="button" data-key="feature">专题</button>
+  <button class="filter__btn" type="button" data-key="people">人物</button>
+  <button class="filter__btn" type="button" data-key="place">现场</button>
+  <button class="filter__btn" type="button" data-key="column">专栏</button>
+</nav>
+
+<div class="wrap">
+  <ol class="toc" id="toc">
+    <li class="toc__group" data-group="feature">
+      <h2 class="toc__group-title">专题 <span>FEATURE</span></h2>
+      <ul class="toc__items">
+        <li class="toc__item" data-key="feature"><span class="toc__name">慢下来的城市</span><span class="toc__dots"></span><span class="toc__page">06</span></li>
+        <li class="toc__item" data-key="feature"><span class="toc__name">我们为什么总在赶路</span><span class="toc__dots"></span><span class="toc__page">12</span></li>
+        <li class="toc__item" data-key="feature"><span class="toc__name">两种手艺</span><span class="toc__dots"></span><span class="toc__page">18</span></li>
+      </ul>
+    </li>
+
+    <li class="toc__group" data-group="people">
+      <h2 class="toc__group-title">人物 <span>PEOPLE</span></h2>
+      <ul class="toc__items">
+        <li class="toc__item" data-key="people"><span class="toc__name">把一条街画成地图的人</span><span class="toc__dots"></span><span class="toc__page">28</span></li>
+        <li class="toc__item" data-key="people"><span class="toc__name">守夜的三个钟表匠</span><span class="toc__dots"></span><span class="toc__page">34</span></li>
+      </ul>
+    </li>
+
+    <li class="toc__group" data-group="place">
+      <h2 class="toc__group-title">现场 <span>ON SITE</span></h2>
+      <ul class="toc__items">
+        <li class="toc__item" data-key="place"><span class="toc__name">凌晨五点的批发市场</span><span class="toc__dots"></span><span class="toc__page">40</span></li>
+        <li class="toc__item" data-key="place"><span class="toc__name">一间印刷厂的最后一夜</span><span class="toc__dots"></span><span class="toc__page">44</span></li>
+      </ul>
+    </li>
+
+    <li class="toc__group" data-group="column">
+      <h2 class="toc__group-title">专栏 <span>COLUMN</span></h2>
+      <ul class="toc__items">
+        <li class="toc__item" data-key="column"><span class="toc__name">纸的重量</span><span class="toc__dots"></span><span class="toc__page">52</span></li>
+        <li class="toc__item" data-key="column"><span class="toc__name">读者来信</span><span class="toc__dots"></span><span class="toc__page">58</span></li>
+        <li class="toc__item" data-key="column"><span class="toc__name">封面故事手记</span><span class="toc__dots"></span><span class="toc__page">60</span></li>
+      </ul>
+    </li>
+  </ol>
+
+  <p class="empty" id="empty" hidden>该栏目本期没有内容</p>
+</div>
+
+<footer class="foot">
+  <span id="count">共 10 篇</span>
+  <span>拾页 · 2026 冬季号 · 第 24 期 · 定价 ¥ 68</span>
+</footer>
+
+<script src="./script.js"></script>
+</body>
+</html>

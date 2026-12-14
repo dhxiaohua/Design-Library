@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>通信调度台 · Signal</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="bar">
+  <span class="bar__brand">SIGNAL</span>
+  <span class="bar__unit">DISPATCH / UHF</span>
+  <span class="bar__right">
+    <span class="lamp lamp--green" aria-hidden="true"></span>
+    <span class="bar__clock" id="clock">--:--:--</span>
+  </span>
+</header>
+
+<main class="deck">
+  <aside class="panel">
+    <div class="panel__head">频道列表<span id="chanCount">06</span></div>
+    <ul class="chans" id="chanList">
+      <li class="chan is-on" data-name="塔台调度" data-freq="118.7" data-lv="88">
+        <span class="chan__id">CH-01</span>
+        <span class="chan__name">塔台调度</span>
+        <span class="chan__db">-54</span>
+      </li>
+      <li class="chan" data-name="海岸守望" data-freq="156.8" data-lv="74">
+        <span class="chan__id">CH-02</span>
+        <span class="chan__name">海岸守望</span>
+        <span class="chan__db">-61</span>
+      </li>
+      <li class="chan" data-name="山岭中继" data-freq="412.4" data-lv="62">
+        <span class="chan__id">CH-03</span>
+        <span class="chan__name">山岭中继</span>
+        <span class="chan__db">-68</span>
+      </li>
+      <li class="chan" data-name="港区调度" data-freq="121.9" data-lv="94">
+        <span class="chan__id">CH-04</span>
+        <span class="chan__name">港区调度</span>
+        <span class="chan__db">-49</span>
+      </li>
+      <li class="chan" data-name="气象播报" data-freq="162.5" data-lv="51">
+        <span class="chan__id">CH-05</span>
+        <span class="chan__name">气象播报</span>
+        <span class="chan__db">-72</span>
+      </li>
+      <li class="chan" data-name="应急演练" data-freq="39.5" data-lv="33">
+        <span class="chan__id">CH-06</span>
+        <span class="chan__name">应急演练</span>
+        <span class="chan__db">-83</span>
+      </li>
+    </ul>
+    <div class="panel__foot">链路已建立 03 / 06</div>
+  </aside>
+
+  <section class="panel meter">
+    <header class="meter__head">
+      <h1 class="meter__title" id="chanName">塔台调度</h1>
+      <span class="meter__freq" id="freq">118.700 MHz</span>
+    </header>
+    <div class="meter__scale">
+      <span>-120</span><span>-90</span><span>-60</span><span>-30</span>
+    </div>
+    <div class="bars" id="bars"></div>
+    <div class="meter__foot">
+      <span class="readout">电平 <strong id="db">-54</strong> dBm</span>
+      <span class="readout">占用 <strong id="busy">32</strong> %</span>
+      <span class="readout">误码 <strong id="ber">0.0040</strong></span>
+    </div>
+  </section>
+
+  <aside class="panel">
+    <div class="panel__head">链路状态灯<span id="lampCount">00</span></div>
+    <div class="lamps" id="lampGrid"></div>
+    <ul class="legend">
+      <li><i class="lamp lamp--green"></i>正常</li>
+      <li><i class="lamp lamp--amber"></i>告警</li>
+      <li><i class="lamp lamp--red"></i>中断</li>
+      <li><i class="lamp lamp--off"></i>空闲</li>
+    </ul>
+  </aside>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

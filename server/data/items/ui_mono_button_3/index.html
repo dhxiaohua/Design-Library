@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>分段控件 · Monochromatic</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <header class="stage__head">
+    <h1>分段控件</h1>
+    <p>滑块跟随选中项移动，键盘左右方向键亦可切换。</p>
+  </header>
+
+  <div class="seg" id="seg">
+    <span class="seg__thumb" id="thumb" aria-hidden="true"></span>
+    <button class="seg__item is-on" type="button" data-index="0">列表</button>
+    <button class="seg__item" type="button" data-index="1">网格</button>
+    <button class="seg__item" type="button" data-index="2">看板</button>
+    <button class="seg__item" type="button" data-index="3">日历</button>
+  </div>
+
+  <p class="tip" id="tip">当前视图：列表</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

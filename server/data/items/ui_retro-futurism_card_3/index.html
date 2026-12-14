@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>切角徽章卡 · Retro Futurism</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="grid-bg" aria-hidden="true"></div>
+
+<div class="stage">
+  <article class="card">
+    <div class="card__corner" aria-hidden="true"></div>
+    <div class="emblem" aria-hidden="true">
+      <svg viewBox="0 0 64 64">
+        <path d="M32 4 L58 18 L58 46 L32 60 L6 46 L6 18 Z" />
+        <path class="emblem__inner" d="M32 14 L48 23 L48 41 L32 50 L16 41 L16 23 Z" />
+        <path class="emblem__mark" d="M23 32 L29 38 L42 24" />
+      </svg>
+    </div>
+
+    <span class="card__rank">等级 07 · 稀有</span>
+    <h2 class="card__title">深空驻留者</h2>
+    <p class="card__text">连续 30 个轨道周期保持在岗，期间设备零故障、指令零延迟。</p>
+
+    <ul class="card__list">
+      <li><span>驻留周期</span><strong>30</strong></li>
+      <li><span>累计时长</span><strong>46 h</strong></li>
+      <li><span>解锁于</span><strong>2026-11-30</strong></li>
+    </ul>
+
+    <button class="btn" type="button" id="equip">装配徽章</button>
+  </article>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>

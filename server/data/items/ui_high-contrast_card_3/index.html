@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>操作步骤卡 · High Contrast</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <article class="card">
+    <header class="card__head">
+      <h2 class="card__title">开通无障碍配色方案</h2>
+      <span class="card__state" id="state">未开始</span>
+    </header>
+
+    <ol class="steps" id="steps">
+      <li class="step">
+        <span class="step__no">1</span>
+        <div class="step__body">
+          <strong class="step__title">导入配色方案</strong>
+          <p class="step__text">选择高对比主题文件，系统会校验对比度是否达标。</p>
+        </div>
+      </li>
+      <li class="step">
+        <span class="step__no">2</span>
+        <div class="step__body">
+          <strong class="step__title">绑定快捷键</strong>
+          <p class="step__text">为高亮模式指定一个全局快捷键，一键切换黑白底。</p>
+        </div>
+      </li>
+      <li class="step">
+        <span class="step__no">3</span>
+        <div class="step__body">
+          <strong class="step__title">在沙箱中预览</strong>
+          <p class="step__text">用 Tab 键走查一遍，确认每个焦点环都清晰可见。</p>
+        </div>
+      </li>
+    </ol>
+
+    <div class="card__actions">
+      <button class="btn btn--primary" type="button" id="next">开始执行</button>
+      <button class="btn" type="button" id="reset">重置</button>
+    </div>
+
+    <p class="card__log" id="log" aria-live="polite">当前进度：0 / 3</p>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

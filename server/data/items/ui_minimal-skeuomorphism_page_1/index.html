@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>岩间 P1 · 桌面音响</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="top">
+  <span class="top__mark">岩间</span>
+  <nav class="top__nav">
+    <a href="#feature">特性</a>
+    <a href="#spec">参数</a>
+    <a href="#">附件</a>
+  </nav>
+  <button class="top__cta" type="button" id="book">预约试听</button>
+</header>
+
+<main class="hero">
+  <div class="hero__stage" id="stage">
+    <span class="stage__tag" id="tag">砂岩色</span>
+    <svg class="stage__figure" viewBox="0 0 320 320" role="img" aria-label="岩间 P1 桌面音响示意">
+      <defs>
+        <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#fbf9f4" />
+          <stop offset="1" stop-color="#cdc5b6" />
+        </linearGradient>
+      </defs>
+      <ellipse cx="160" cy="268" rx="98" ry="16" fill="rgba(33,31,28,.14)" />
+      <rect x="72" y="48" width="176" height="212" rx="26" fill="url(#body)" />
+      <rect x="72" y="48" width="176" height="212" rx="26" fill="none" stroke="rgba(33,31,28,.16)" />
+      <circle cx="160" cy="132" r="48" fill="#efe9dd" stroke="rgba(33,31,28,.18)" />
+      <circle cx="160" cy="132" r="21" fill="#ccc3b2" stroke="rgba(33,31,28,.3)" />
+      <circle cx="160" cy="132" r="6" fill="#8d8577" />
+      <circle cx="160" cy="222" r="15" fill="#e3ddd0" stroke="rgba(33,31,28,.22)" />
+      <g stroke="rgba(33,31,28,.1)">
+        <path d="M92 168h136M92 182h136M92 196h136" />
+      </g>
+    </svg>
+    <div class="stage__swatch" role="group" aria-label="配色">
+      <button class="swatch is-on" type="button" data-tone="sand">砂岩</button>
+      <button class="swatch" type="button" data-tone="ink">墨岩</button>
+      <button class="swatch" type="button" data-tone="clay">陶土</button>
+    </div>
+  </div>
+
+  <div class="hero__copy">
+    <span class="hero__eyebrow">P1 · 桌面音响</span>
+    <h1 class="hero__title">把一整间听感<br />收进一只手</h1>
+    <p class="hero__lead">
+      双同轴单元搭配被动辐射器，哑光实木腔体把多余谐波留在箱体内。放在桌面、靠墙、入睡，都不必重调。
+    </p>
+    <div class="hero__price">
+      <span class="price__num">¥2,480</span>
+      <span class="price__note">含三年质保与一次上门调音</span>
+    </div>
+    <div class="hero__cta">
+      <button class="btn btn--solid" type="button" id="buy">加入购物车</button>
+      <button class="btn btn--line" type="button" id="draw">查看结构图</button>
+    </div>
+    <p class="hero__note" id="note">现货 · 三个工作日内发出</p>
+  </div>
+</main>
+
+<section class="feature" id="feature">
+  <article class="feat">
+    <span class="feat__num">01</span>
+    <h2 class="feat__title">哑光实木腔体</h2>
+    <p class="feat__text">整块榉木掏空打磨，表面做哑光处理，指纹留不住，光也不刺眼。</p>
+  </article>
+  <article class="feat">
+    <span class="feat__num">02</span>
+    <h2 class="feat__title">同轴双单元</h2>
+    <p class="feat__text">高音振膜与中低音同轴排布，声像稳定，听人声时不必把音量推大。</p>
+  </article>
+  <article class="feat">
+    <span class="feat__num">03</span>
+    <h2 class="feat__title">实体旋钮</h2>
+    <p class="feat__text">一颗带阻尼的金属旋钮负责音量与配对，盲操也能停在想要的刻度上。</p>
+  </article>
+</section>
+
+<section class="spec" id="spec">
+  <header class="spec__head">
+    <h2>技术参数</h2>
+    <span>单位：毫米 / 克</span>
+  </header>
+  <table class="spec__table">
+    <tbody>
+      <tr><th scope="row">整机尺寸</th><td>168 × 148 × 226</td></tr>
+      <tr><th scope="row">单元配置</th><td>1.8″ 同轴 + 4″ 被动辐射器</td></tr>
+      <tr><th scope="row">频响范围</th><td>52 Hz – 22 kHz（±3 dB）</td></tr>
+      <tr><th scope="row">额定功率</th><td>2 × 20 W</td></tr>
+      <tr><th scope="row">连接方式</th><td>蓝牙 5.3 / USB-C / 3.5 mm</td></tr>
+      <tr><th scope="row">电池容量</th><td>4,600 mAh · 续航 18 小时</td></tr>
+      <tr><th scope="row">整机重量</th><td>2,860</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<footer class="foot">
+  <span>岩间声学 · 杭州</span>
+  <span>工作日 10:00 – 19:00 · 400-820-1174</span>
+</footer>
+
+<script src="./script.js"></script>
+</body>
+</html>

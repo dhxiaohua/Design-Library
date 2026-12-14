@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>午夜电台 · Vaporwave</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="sky" aria-hidden="true">
+  <span class="sky__sun"></span>
+  <span class="sky__star sky__star--a"></span>
+  <span class="sky__star sky__star--b"></span>
+  <span class="sky__star sky__star--c"></span>
+  <span class="sky__star sky__star--d"></span>
+  <span class="sky__ripple sky__ripple--1"></span>
+  <span class="sky__ripple sky__ripple--2"></span>
+</div>
+<div class="grid-floor" aria-hidden="true"></div>
+<div class="scanline" aria-hidden="true"></div>
+
+<header class="topbar">
+  <span class="brand">MIDNIGHT RADIO</span>
+  <span class="brand__jp">ミッドナイト</span>
+  <span class="topbar__right"><span class="clock" id="clock">00:00:00</span></span>
+</header>
+
+<main class="stage">
+  <section class="hero">
+    <p class="hero__kicker">FLUORESCENT · EST. 1987</p>
+    <h1 class="hero__title" data-text="MIDNIGHT">MIDNIGHT</h1>
+    <h2 class="hero__title hero__title--sub" data-text="AQUA">AQUA</h2>
+    <p class="hero__lead">深夜电子频道 · 每晚 22:00 — 04:00 循环播放</p>
+    <div class="hero__actions">
+      <button class="btn btn--primary" id="playBtn" type="button">▶ 收听直播</button>
+      <button class="btn" id="favBtn" type="button">☆ 收藏频道</button>
+    </div>
+  </section>
+
+  <section class="schedule">
+    <h3 class="schedule__title">节目单 <span>_SCHEDULE_</span></h3>
+    <ul class="schedule__list" id="scheduleList">
+      <li class="slot is-on" data-title="Neon Sunset Drive" data-artist="Mariko Vhs" data-len="204">
+        <span class="slot__time">22:00</span>
+        <span class="slot__name">Neon Sunset Drive</span>
+        <span class="slot__artist">Mariko Vhs</span>
+      </li>
+      <li class="slot" data-title="Palm Mall After Rain" data-artist="Glass Taxi" data-len="257">
+        <span class="slot__time">22:30</span>
+        <span class="slot__name">Palm Mall After Rain</span>
+        <span class="slot__artist">Glass Taxi</span>
+      </li>
+      <li class="slot" data-title="VHS Rainbow Memory" data-artist="Cassette Ghost" data-len="191">
+        <span class="slot__time">23:10</span>
+        <span class="slot__name">VHS Rainbow Memory</span>
+        <span class="slot__artist">Cassette Ghost</span>
+      </li>
+      <li class="slot" data-title="Strawberry Soda" data-artist="Mariko Vhs" data-len="223">
+        <span class="slot__time">23:50</span>
+        <span class="slot__name">Strawberry Soda</span>
+        <span class="slot__artist">Mariko Vhs</span>
+      </li>
+      <li class="slot" data-title="Orbital Elevator" data-artist="Yuu Kansai" data-len="238">
+        <span class="slot__time">00:30</span>
+        <span class="slot__name">Orbital Elevator</span>
+        <span class="slot__artist">Yuu Kansai</span>
+      </li>
+    </ul>
+  </section>
+</main>
+
+<section class="deck">
+  <div class="deck__now">
+    <span class="deck__label">正在播放</span>
+    <strong class="deck__title" id="nowTitle">Neon Sunset Drive</strong>
+    <span class="deck__artist" id="nowArtist">Mariko Vhs</span>
+  </div>
+  <div class="deck__bar"><span class="deck__fill" id="progress"></span></div>
+  <div class="deck__ctrl">
+    <button class="icon" id="prevBtn" type="button" aria-label="上一首">◀◀</button>
+    <button class="icon icon--main" id="toggleBtn" type="button" aria-label="播放或暂停">▶</button>
+    <button class="icon" id="nextBtn" type="button" aria-label="下一首">▶▶</button>
+    <span class="deck__time" id="timeText">0:00 / 3:24</span>
+  </div>
+</section>
+
+<script src="./script.js"></script>
+</body>
+</html>

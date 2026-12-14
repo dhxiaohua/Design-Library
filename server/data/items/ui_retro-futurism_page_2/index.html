@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>空间站公告 · Retro Futurism</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="grid-bg" aria-hidden="true"></div>
+
+<article class="notice">
+  <header class="notice__head">
+    <div class="notice__meta">
+      <span class="notice__code">公告编号 STN-2026-114</span>
+      <span class="notice__dot" aria-hidden="true"></span>
+      <span class="notice__code">发布于 2026-12-08</span>
+      <span class="notice__dot" aria-hidden="true"></span>
+      <span class="notice__code">全体乘员</span>
+    </div>
+    <h1 class="notice__title">关于下阶段轨道机动与配电重构的通知</h1>
+    <p class="notice__lead">
+      为配合新一代实验舱的投运，本站在本季度末实施两次轨道机动，并同步调整三号与四号配电分区的负载分配。
+      机动窗口内部分设备将短时离线。
+    </p>
+  </header>
+
+  <section class="section">
+    <h2 class="section__title"><span>01</span>机动安排</h2>
+    <p class="section__text">
+      第一次机动定于月末夜间窗口执行，历时约 42 分钟，轨道高度由 408 km 提升至 412 km。
+      第二次机动安排在实验舱对接完成之后，窗口期另行通知。
+    </p>
+    <ul class="facts">
+      <li class="facts__item"><span>窗口</span><strong>月末 02:40 - 03:22</strong></li>
+      <li class="facts__item"><span>姿态</span><strong>惯性保持 / 三轴稳定</strong></li>
+      <li class="facts__item"><span>影响</span><strong>姿控推力器与数据链</strong></li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2 class="section__title"><span>02</span>配电调整</h2>
+    <p class="section__text">
+      三号分区将新增两组蓄电池，负载优先级由高到低依次为生保系统、实验冷链、常规照明。
+      常规照明在机动期间将切换为低功率模式。
+    </p>
+    <details class="detail">
+      <summary class="detail__summary">展开查看分区负载明细</summary>
+      <div class="detail__body">
+        <div class="meter"><span class="meter__label">三号分区</span><span class="meter__bar"><i style="width:82%"></i></span><span class="meter__value">82%</span></div>
+        <div class="meter"><span class="meter__label">四号分区</span><span class="meter__bar"><i style="width:46%"></i></span><span class="meter__value">46%</span></div>
+        <div class="meter"><span class="meter__label">实验舱</span><span class="meter__bar"><i style="width:63%"></i></span><span class="meter__value">63%</span></div>
+      </div>
+    </details>
+  </section>
+
+  <footer class="notice__foot">
+    <span>ORBITAL-7 站内公共事务组</span>
+    <span class="notice__stamp">已归档</span>
+  </footer>
+</article>
+
+<script src="./script.js"></script>
+</body>
+</html>

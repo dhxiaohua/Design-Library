@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>会员卡 · Vaporwave</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="scanline" aria-hidden="true"></div>
+
+<main class="stage">
+  <article class="vip">
+    <span class="vip__jp" aria-hidden="true">会員証</span>
+    <span class="vip__sheen" aria-hidden="true"></span>
+
+    <header class="vip__head">
+      <span class="vip__brand">AQUA FM</span>
+      <span class="vip__tier">GOLD</span>
+    </header>
+
+    <div class="vip__chip" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+    </div>
+
+    <strong class="vip__number" id="number">4820 9917 3306 5524</strong>
+
+    <footer class="vip__foot">
+      <span class="vip__holder">夜行骑手 / NIGHT RIDER</span>
+      <span class="vip__exp">VALID 2026.12 — 2027.12</span>
+    </footer>
+
+    <span class="vip__seal" aria-hidden="true">
+      <svg viewBox="0 0 64 64">
+        <circle cx="32" cy="32" r="27" />
+        <circle class="vip__seal-inner" cx="32" cy="32" r="20" />
+        <path class="vip__seal-mark" d="M22 33l7 7 14-15" />
+      </svg>
+    </span>
+  </article>
+
+  <p class="tip" id="tip">点击卡号可切换显示状态</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

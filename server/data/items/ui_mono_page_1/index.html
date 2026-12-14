@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>阅读器 · Monochromatic</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="bar">
+  <span class="bar__brand">MONO</span>
+  <nav class="bar__nav">
+    <a href="#">文章</a>
+    <a href="#">归档</a>
+    <a href="#">关于</a>
+  </nav>
+  <button class="bar__search" type="button">搜索</button>
+</header>
+
+<main class="layout">
+  <aside class="toc" aria-label="目录">
+    <span class="toc__label">目录</span>
+    <ol class="toc__list">
+      <li><a class="is-on" href="#s1">为什么单色更好用</a></li>
+      <li><a href="#s2">明度阶的用法</a></li>
+      <li><a href="#s3">用字重替代颜色</a></li>
+      <li><a href="#s4">留白也是结构</a></li>
+    </ol>
+  </aside>
+
+  <article class="doc">
+    <header class="doc__head">
+      <span class="doc__eyebrow">设计随笔 · 第 12 期</span>
+      <h1 class="doc__title">为什么单色更好用</h1>
+      <p class="doc__lead">
+        当界面里只剩下明与暗，注意力就不再被颜色切碎，用户会先看见结构，再看见内容。
+      </p>
+      <div class="doc__meta">
+        <span>2026-12-09</span>
+        <span>阅读约 6 分钟</span>
+        <span>周砚</span>
+      </div>
+    </header>
+
+    <section class="doc__section" id="s1">
+      <h2>颜色的成本</h2>
+      <p>
+        彩色是高效的提示手段，也是高效的干扰手段。当一个界面同时用红、绿、蓝、黄去表达状态，
+        真正重要的那一处反而会被淹没。单色界面把所有颜色预算都省下来，只在需要强调时用一次。
+      </p>
+      <blockquote class="quote">克制不是少做，而是把力气花在该花的地方。</blockquote>
+    </section>
+
+    <section class="doc__section" id="s2">
+      <h2>明度阶的用法</h2>
+      <p>
+        把色相固定在一个窄区间内，剩下的变量只有明度。纸面、卡片、分隔线、正文、次要说明，
+        各自占据一档明度，层级自然成立，不需要额外描边或阴影。
+      </p>
+      <div class="scale" aria-label="明度阶示例">
+        <span class="scale__item" style="--v:#ffffff">100</span>
+        <span class="scale__item" style="--v:#f4f5f8">90</span>
+        <span class="scale__item" style="--v:#e6e8ee">80</span>
+        <span class="scale__item" style="--v:#cfd3dd">70</span>
+        <span class="scale__item" style="--v:#a9afbe">60</span>
+        <span class="scale__item" style="--v:#7c8393">50</span>
+        <span class="scale__item" style="--v:#4d5364">40</span>
+        <span class="scale__item" style="--v:#272b36">30</span>
+        <span class="scale__item" style="--v:#14161d">20</span>
+      </div>
+    </section>
+
+    <section class="doc__section" id="s3">
+      <h2>用字重替代颜色</h2>
+      <p>
+        当标题与正文同为一种颜色时，层级只能靠字重、字号与行距承担。
+        这套方案看起来朴素，却比彩色方案更经得起长时间阅读。
+      </p>
+    </section>
+
+    <section class="doc__section" id="s4">
+      <h2>留白也是结构</h2>
+      <p>
+        区块之间不需要分割线，只要给出足够的间距，读者自然知道哪里结束、哪里开始。
+        分割线是补救手段，不该是默认方案。
+      </p>
+    </section>
+  </article>
+
+  <aside class="meta" aria-label="文章信息">
+    <div class="meta__block">
+      <span class="meta__label">字数</span>
+      <strong class="meta__value">2,480</strong>
+    </div>
+    <div class="meta__block">
+      <span class="meta__label">版本</span>
+      <strong class="meta__value">v3</strong>
+    </div>
+    <button class="meta__action" type="button">收藏</button>
+  </aside>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

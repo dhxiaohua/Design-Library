@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>频率卡 · Signal</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <article class="card" id="card">
+    <header class="card__head">
+      <span class="card__label">正在播出</span>
+      <span class="lamp lamp--off" id="lamp" aria-hidden="true"></span>
+    </header>
+
+    <div class="card__freq">
+      <span id="freq">101.9</span><em>MHz</em>
+    </div>
+
+    <div class="wave" id="wave" aria-hidden="true"></div>
+
+    <h2 class="card__name">海岸人民广播</h2>
+    <p class="card__meta">FM · 立体声 · 24 小时播音</p>
+
+    <div class="card__foot">
+      <button class="btn btn--solid" id="listen" type="button">收听</button>
+      <span class="card__state" id="state">已停止</span>
+    </div>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

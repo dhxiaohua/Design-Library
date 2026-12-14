@@ -1,0 +1,89 @@
+:root{
+  --bg:#ffffff;
+  --fg:#000000;
+  --surface:#ffffff;
+  --line:#000000;
+  --accent:#ffd400;
+  --on-accent:#000000;
+  --sans:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  --mono:ui-monospace,"Cascadia Code",Consolas,monospace;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  min-height:100vh;
+  display:grid;
+  place-items:center;
+  padding:44px 18px;
+  background:var(--bg);
+  color:var(--fg);
+  font-family:var(--sans);
+  font-size:18px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.stage{width:min(460px,100%)}
+.card{padding:26px 24px 22px;border:3px solid var(--line);background:var(--surface)}
+.card__head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px}
+.card__label{font-size:16px;font-weight:700;letter-spacing:.06em}
+.card__delta{
+  padding:3px 12px;
+  font-family:var(--mono);
+  font-size:15px;
+  font-weight:700;
+  background:var(--accent);
+  color:var(--on-accent);
+  border:2px solid var(--on-accent);
+}
+.card__delta.is-down{background:var(--surface);color:var(--fg);border-color:var(--line)}
+.card__value{
+  display:block;
+  margin:16px 0 22px;
+  font-family:var(--mono);
+  font-size:clamp(46px,9vw,64px);
+  font-weight:700;
+  line-height:1;
+  letter-spacing:-.03em;
+}
+.bars{
+  display:flex;
+  align-items:flex-end;
+  gap:6px;
+  height:140px;
+  padding-bottom:10px;
+  border-bottom:3px solid var(--line);
+}
+.bars i{
+  flex:1;
+  height:var(--h);
+  background:var(--fg);
+  border:0;
+}
+.bars i.is-peak{background:var(--accent);border:3px solid var(--line)}
+.tabs{display:flex;border:3px solid var(--line);margin-top:22px}
+.tab{
+  flex:1;
+  height:44px;
+  font-family:inherit;
+  font-size:17px;
+  font-weight:700;
+  color:var(--fg);
+  background:var(--surface);
+  border:0;
+  cursor:pointer;
+}
+.tab + .tab{border-left:3px solid var(--line)}
+.tab.is-on{background:var(--fg);color:var(--surface)}
+.card__stats{
+  list-style:none;
+  margin:22px 0 0;
+  padding:18px 0 0;
+  border-top:3px solid var(--line);
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+}
+.card__stats li{display:flex;flex-direction:column;gap:4px}
+.card__stats span{font-size:14px;font-weight:700}
+.card__stats strong{font-family:var(--mono);font-size:20px;font-weight:700}

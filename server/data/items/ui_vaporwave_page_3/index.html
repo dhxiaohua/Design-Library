@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>数字商店 · Vaporwave</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="desktop">
+  <section class="win">
+    <header class="win__titlebar">
+      <span class="win__icon" aria-hidden="true"></span>
+      <span class="win__name">AQUA_MALL.EXE</span>
+      <span class="win__ctrls">
+        <button type="button" aria-label="最小化">_</button>
+        <button type="button" aria-label="最大化">□</button>
+        <button type="button" aria-label="关闭">×</button>
+      </span>
+    </header>
+
+    <nav class="win__menubar">
+      <span>文件</span><span>编辑</span><span>视图</span><span>帮助</span>
+    </nav>
+
+    <div class="win__toolbar">
+      <span class="tool__label">分类</span>
+      <button class="tool is-on" type="button" data-filter="all">全部</button>
+      <button class="tool" type="button" data-filter="tape">磁带</button>
+      <button class="tool" type="button" data-filter="loop">循环音</button>
+      <button class="tool" type="button" data-filter="pack">素材包</button>
+    </div>
+
+    <ul class="goods" id="goods">
+      <li class="good" data-kind="tape">
+        <span class="good__thumb good__thumb--1" aria-hidden="true"></span>
+        <span class="good__info">
+          <strong class="good__name">城市黎明 · 磁带版</strong>
+          <span class="good__meta">MK-1988 · 全新 · 限量 300 盘</span>
+        </span>
+        <span class="good__price">¥ 128</span>
+        <button class="good__buy" type="button">加入</button>
+      </li>
+      <li class="good" data-kind="loop">
+        <span class="good__thumb good__thumb--2" aria-hidden="true"></span>
+        <span class="good__info">
+          <strong class="good__name">Strawberry Soda · 循环音</strong>
+          <span class="good__meta">LP-014 · 无限循环 · 320kbps</span>
+        </span>
+        <span class="good__price">¥ 24</span>
+        <button class="good__buy" type="button">加入</button>
+      </li>
+      <li class="good" data-kind="pack">
+        <span class="good__thumb good__thumb--3" aria-hidden="true"></span>
+        <span class="good__info">
+          <strong class="good__name">粉色雨季 · 素材包</strong>
+          <span class="good__meta">PK-207 · 含 48 张扫描图与配色文件</span>
+        </span>
+        <span class="good__price">¥ 89</span>
+        <button class="good__buy" type="button">加入</button>
+      </li>
+      <li class="good" data-kind="tape">
+        <span class="good__thumb good__thumb--4" aria-hidden="true"></span>
+        <span class="good__info">
+          <strong class="good__name">商场闭店之后 · 磁带版</strong>
+          <span class="good__meta">MK-1991 · 二手 · 含原带盒</span>
+        </span>
+        <span class="good__price">¥ 66</span>
+        <button class="good__buy" type="button">加入</button>
+      </li>
+      <li class="good" data-kind="loop">
+        <span class="good__thumb good__thumb--5" aria-hidden="true"></span>
+        <span class="good__info">
+          <strong class="good__name">VHS Rainbow Memory · 循环音</strong>
+          <span class="good__meta">LP-032 · 含磁带噪声采样</span>
+        </span>
+        <span class="good__price">¥ 32</span>
+        <button class="good__buy" type="button">加入</button>
+      </li>
+      <li class="good" data-kind="pack">
+        <span class="good__thumb good__thumb--6" aria-hidden="true"></span>
+        <span class="good__info">
+          <strong class="good__name">霓虹招牌 · 素材包</strong>
+          <span class="good__meta">PK-311 · 含 16 个矢量招牌与字体</span>
+        </span>
+        <span class="good__price">¥ 45</span>
+        <button class="good__buy" type="button">加入</button>
+      </li>
+    </ul>
+
+    <footer class="win__statusbar">
+      <span id="status">已载入 6 件商品</span>
+      <span class="win__status--right" id="sum">清单合计 ¥ 0</span>
+    </footer>
+  </section>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>

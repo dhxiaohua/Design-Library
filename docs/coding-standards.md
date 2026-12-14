@@ -72,7 +72,7 @@ const emit = defineEmits<{ (e: 'open', id: string): void }>()
 - 提交信息格式：`type(scope): 摘要`，type 取 `feat` / `fix` / `docs` / `refactor` / `chore` / `test`。
 - 示例：`feat(store): 增加索引串行写入`、`docs(log): 记录阶段 1 完成`。
 - 一次提交只做一件事；文档与代码可分开提交。
-- 不提交 `server/data/`、`node_modules/`、`dist/`、日志文件。
+- 不提交 `node_modules/`、`dist/`、日志文件；`server/data/` 中的条目与索引按 2026-12-14 用户决定纳入版本库。
 - 不执行强推、不改写已推送历史。
 
 ## 9. 验证要求
@@ -87,6 +87,6 @@ const emit = defineEmits<{ (e: 'open', id: string): void }>()
 
 ## 10. 数据与备份
 
-- 数据目录固定 `server/data/`，已加入 `.gitignore`，不进版本库。
+- 数据目录固定 `server/data/`，已纳入版本库；本地运行会写入该目录，提交前留意工作区变更。
 - 备份方式：设置页「导出全部」，或直接复制 `server/data/`。
 - 修改数据结构时必须做兼容读取（旧索引缺少字段时给默认值），并在开发日志记录变更。
