@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>产品目录 · High Contrast</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="bar">
+  <span class="bar__brand">STORE</span>
+  <span class="bar__count" id="count">共 6 件商品</span>
+  <button class="bar__toggle" type="button" id="mode" aria-pressed="false">高亮模式</button>
+</header>
+
+<main class="wrap">
+  <nav class="filters" id="filters" aria-label="商品分类">
+    <button class="filter is-on" type="button" data-filter="all">全部</button>
+    <button class="filter" type="button" data-filter="audio">音频</button>
+    <button class="filter" type="button" data-filter="input">输入</button>
+    <button class="filter" type="button" data-filter="display">显示</button>
+  </nav>
+
+  <ul class="grid" id="grid">
+    <li class="good" data-kind="audio">
+      <span class="good__tag">音频</span>
+      <h2 class="good__name">HC-900 监听耳机</h2>
+      <p class="good__desc">40mm 动圈单元，封闭式结构，线材可换。</p>
+      <strong class="good__price">¥ 1,299</strong>
+      <button class="good__cta" type="button">立即购买</button>
+    </li>
+    <li class="good" data-kind="audio">
+      <span class="good__tag">音频</span>
+      <h2 class="good__name">HC-200 便携音箱</h2>
+      <p class="good__desc">一体成型铝壳，单键极简操作，续航 18 小时。</p>
+      <strong class="good__price">¥ 469</strong>
+      <button class="good__cta" type="button">立即购买</button>
+    </li>
+    <li class="good" data-kind="input">
+      <span class="good__tag">输入</span>
+      <h2 class="good__name">HC-77 机械键盘</h2>
+      <p class="good__desc">75% 配列，全键热插拔，双色键帽。</p>
+      <strong class="good__price">¥ 899</strong>
+      <button class="good__cta" type="button">立即购买</button>
+    </li>
+    <li class="good" data-kind="input">
+      <span class="good__tag">输入</span>
+      <h2 class="good__name">HC-05 大键鼠标</h2>
+      <p class="good__desc">高对比度刻度，定位清晰，按键寿命三千万次。</p>
+      <strong class="good__price">¥ 219</strong>
+      <button class="good__cta" type="button">立即购买</button>
+    </li>
+    <li class="good good--hot" data-kind="display">
+      <span class="good__tag good__tag--hot">新品</span>
+      <h2 class="good__name">HC-27 电子纸屏</h2>
+      <p class="good__desc">27 英寸黑白墨水面板，零背光，强光下依然可读。</p>
+      <strong class="good__price">¥ 4,580</strong>
+      <button class="good__cta" type="button">立即购买</button>
+    </li>
+    <li class="good" data-kind="display">
+      <span class="good__tag">显示</span>
+      <h2 class="good__name">HC-14 便携显示器</h2>
+      <p class="good__desc">14 英寸 IPS，全接口 Type-C，即插即用。</p>
+      <strong class="good__price">¥ 1,780</strong>
+      <button class="good__cta" type="button">立即购买</button>
+    </li>
+  </ul>
+
+  <p class="empty" id="empty" hidden>该分类下暂无商品</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

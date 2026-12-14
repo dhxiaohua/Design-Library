@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>智核引擎 · Holographic</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="aura" aria-hidden="true">
+  <span class="aura__blob aura__blob--a"></span>
+  <span class="aura__blob aura__blob--b"></span>
+  <span class="aura__blob aura__blob--c"></span>
+</div>
+
+<header class="nav">
+  <span class="nav__brand">NOVA<em>CORE</em></span>
+  <nav class="nav__links">
+    <a href="#">能力</a>
+    <a href="#">方案</a>
+    <a href="#">文档</a>
+  </nav>
+  <button class="nav__cta" type="button" id="trial">免费试用</button>
+</header>
+
+<main class="hero">
+  <span class="hero__badge" id="badge">多模态推理 · 青蓝主题</span>
+  <h1 class="hero__title">让每一次<span class="hero__grad">推理</span>都自带光</h1>
+  <p class="hero__lead">
+    智核引擎把视觉、文本与语音模型收进同一条流水线，毫秒级返回结构化结果，
+    开发者只需要一个端点，其余交给流式管线。
+  </p>
+  <div class="hero__actions">
+    <button class="btn btn--fill" type="button" id="start">立即开始</button>
+    <button class="btn btn--glass" type="button">观看演示</button>
+  </div>
+  <div class="chips" id="chips">
+    <button class="chip is-on" type="button" data-hue="190">青蓝</button>
+    <button class="chip" type="button" data-hue="265">紫罗兰</button>
+    <button class="chip" type="button" data-hue="330">品红</button>
+    <button class="chip" type="button" data-hue="35">琥珀</button>
+  </div>
+</main>
+
+<section class="feats">
+  <article class="feat">
+    <span class="feat__icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M13 3 4 14h6l-1 7 9-11h-6z" /></svg>
+    </span>
+    <h3 class="feat__title">流式响应</h3>
+    <p class="feat__text">首字延迟压到 120ms，长文本边生成边渲染，界面不再等待整段结果。</p>
+  </article>
+  <article class="feat">
+    <span class="feat__icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M12 3 3 19h18L12 3z" /><path d="M12 10v4" /></svg>
+    </span>
+    <h3 class="feat__title">统一结构</h3>
+    <p class="feat__text">所有模态输出同一套 schema，解析层只需写一次，业务侧直接消费字段。</p>
+  </article>
+  <article class="feat">
+    <span class="feat__icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" /><path d="M12 4v16M4 12h16" /></svg>
+    </span>
+    <h3 class="feat__title">弹性配额</h3>
+    <p class="feat__text">按秒计费并自动扩缩，高峰期并行度上调无需人工干预。</p>
+  </article>
+</section>
+
+<section class="stats">
+  <div class="stat">
+    <strong class="stat__value">120<em>ms</em></strong>
+    <span class="stat__label">首字延迟</span>
+  </div>
+  <div class="stat">
+    <strong class="stat__value">98.4<em>%</em></strong>
+    <span class="stat__label">解析成功率</span>
+  </div>
+  <div class="stat">
+    <strong class="stat__value">12<em>万</em></strong>
+    <span class="stat__label">日均调用</span>
+  </div>
+  <div class="stat">
+    <strong class="stat__value">42<em>ms</em></strong>
+    <span class="stat__label">端到端耗时</span>
+  </div>
+</section>
+
+<section class="cta">
+  <h2 class="cta__title">今天就把模型接进你的产品</h2>
+  <p class="cta__text">注册即可获得 100 万次免费额度，无需绑定支付方式。</p>
+  <button class="btn btn--fill btn--wide" type="button" id="ctaBtn">开始免费试用</button>
+</section>
+
+<script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>霓虹按钮组 · Retro Futurism</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="grid-bg" aria-hidden="true"></div>
+
+<section class="board">
+  <header class="board__head">
+    <h1>霓虹按钮组</h1>
+    <span>5 种状态 · 等宽标签</span>
+  </header>
+
+  <div class="row">
+    <button class="btn btn--glow" type="button">启动程序</button>
+    <button class="btn btn--solid" type="button">确认接入</button>
+    <button class="btn btn--cut" type="button">中止任务</button>
+    <button class="btn btn--ghost" type="button">查看日志</button>
+    <button class="btn btn--glow" type="button" disabled>权限不足</button>
+  </div>
+
+  <div class="row row--stack">
+    <button class="btn btn--warn" type="button" id="warn">强制中断</button>
+    <button class="btn btn--ghost" type="button" id="reset">恢复默认</button>
+  </div>
+
+  <p class="hint" id="hint">等待操作</p>
+</section>
+
+<script src="./script.js"></script>
+</body>
+</html>

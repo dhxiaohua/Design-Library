@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>无线电资讯 · Signal</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="bar">
+  <span class="bar__brand">SHORTWAVE</span>
+  <span class="bar__unit">无线电资讯 / 日报</span>
+  <span class="bar__right"><span class="bar__date">2026-12-12</span></span>
+</header>
+
+<main class="wrap">
+  <article class="doc">
+    <header class="doc__head">
+      <div class="tags" id="tags">
+        <button class="tag is-on" type="button" data-band="hf">短波 HF</button>
+        <button class="tag" type="button" data-band="vhf">甚高频 VHF</button>
+        <button class="tag" type="button" data-band="uhf">特高频 UHF</button>
+      </div>
+      <h1 class="doc__title" id="title">北纬 47 度的一次短波通联</h1>
+      <p class="doc__lead" id="lead">
+        清晨五点四十分，功率放大器预热完毕。操作员把频率微调到 3.758 MHz，
+        耳机里先是电流的底噪，随后浮出一段被磁暴撕碎的摩尔斯电码。
+      </p>
+      <div class="doc__meta">
+        <span>记者 陈默</span>
+        <span>2026-12-12</span>
+        <span>阅读约 6 分钟</span>
+      </div>
+    </header>
+
+    <section class="doc__section">
+      <h2 class="doc__h2">01 / 底噪之下</h2>
+      <p>
+        短波段的传播依赖电离层反射，昼夜更替会让可用频段整体上移或下移一个量级。
+        当值的电台几乎都养成了一个习惯：在整点前后听一遍相邻频段，判断当天的衰落区在哪里。
+      </p>
+      <p>
+        这份耐心在数字通信普及之后显得多余，但对守台的人来说，它仍然是判断链路可用性的唯一可靠依据。
+      </p>
+    </section>
+
+    <section class="doc__section">
+      <h2 class="doc__h2">02 / 守台人的仪表盘</h2>
+      <p>
+        接收机面板上的信号强度指针很少指向满格。值班员真正关心的是指针的抖动幅度：
+        抖动大，说明频段正在衰落；指针稳定，说明这一路链路还有几小时的窗口期。
+      </p>
+      <blockquote class="quote">频率会变，习惯不会。</blockquote>
+    </section>
+
+    <footer class="doc__foot">
+      <button class="btn btn--solid" id="save" type="button">收藏稿件</button>
+      <span class="doc__state" id="state">未收藏</span>
+    </footer>
+  </article>
+
+  <aside class="side">
+    <div class="panel__head">收听数据<span id="bandTag">HF</span></div>
+    <ul class="stats">
+      <li><span>峰值时段</span><strong id="peak">02:00 — 04:00</strong></li>
+      <li><span>收听人数</span><strong id="listeners">12,480</strong></li>
+      <li><span>平均停留</span><strong id="dwell">08:34</strong></li>
+    </ul>
+
+    <div class="panel__head">时段分布</div>
+    <div class="chart" id="chart"></div>
+
+    <div class="panel__head">相关频率</div>
+    <ul class="links" id="links"></ul>
+  </aside>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

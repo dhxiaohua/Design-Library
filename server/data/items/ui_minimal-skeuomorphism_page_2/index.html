@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>工位控制台 · 极简拟物</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="app">
+  <aside class="rail">
+    <span class="rail__brand">声研所</span>
+    <nav class="rail__nav" id="rail">
+      <button class="rail__btn is-on" type="button" data-view="source">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6v12M8 12h8M16 8l4 4-4 4" /></svg>
+        <span>音源</span>
+      </button>
+      <button class="rail__btn" type="button" data-view="mic">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M6 11a6 6 0 0 0 12 0M12 17v4" /></svg>
+        <span>麦克风</span>
+      </button>
+      <button class="rail__btn" type="button" data-view="room">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V8l8-4 8 4v12" /><path d="M9 20v-6h6v6" /></svg>
+        <span>监听室</span>
+      </button>
+      <button class="rail__btn" type="button" data-view="power">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v8" /><path d="M7.5 6.5a8 8 0 1 0 9 0" /></svg>
+        <span>电源</span>
+      </button>
+    </nav>
+    <span class="rail__foot">v2.4</span>
+  </aside>
+
+  <main class="deck">
+    <header class="deck__head">
+      <div class="deck__id">
+        <h1 class="deck__title" id="viewTitle">音源</h1>
+        <p class="deck__sub" id="viewSub">当前输入：光学同轴</p>
+      </div>
+      <span class="lamp is-on" id="lamp">监听中</span>
+    </header>
+
+    <section class="meter">
+      <span class="meter__label">输出电平</span>
+      <div class="meter__track"><span class="meter__fill" id="meterFill"></span></div>
+      <span class="meter__value" id="meterValue">-17 dB</span>
+    </section>
+
+    <section class="stats">
+      <article class="stat">
+        <span class="stat__label">本次会话</span>
+        <strong class="stat__value" id="statA">02:14</strong>
+      </article>
+      <article class="stat">
+        <span class="stat__label">峰值电平</span>
+        <strong class="stat__value" id="statB">-3.1 dB</strong>
+      </article>
+      <article class="stat">
+        <span class="stat__label">占用带宽</span>
+        <strong class="stat__value" id="statC">42 kHz</strong>
+      </article>
+    </section>
+
+    <section class="log">
+      <h2 class="log__title">设备记录</h2>
+      <ul class="log__list" id="logList"></ul>
+    </section>
+  </main>
+
+  <aside class="rack">
+    <h2 class="rack__title">监听设置</h2>
+
+    <div class="knob" id="knob" role="slider" tabindex="0" aria-label="监听音量" aria-valuemin="0" aria-valuemax="100" aria-valuenow="72">
+      <span class="knob__dial"><span class="knob__mark"></span></span>
+      <span class="knob__label">监听音量</span>
+      <span class="knob__value" id="knobValue">72%</span>
+    </div>
+
+    <div class="knob" id="knobBass" role="slider" tabindex="0" aria-label="低频旋钮" aria-valuemin="0" aria-valuemax="100" aria-valuenow="40">
+      <span class="knob__dial"><span class="knob__mark"></span></span>
+      <span class="knob__label">低频微调</span>
+      <span class="knob__value" id="bassValue">40%</span>
+    </div>
+
+    <div class="fader">
+      <span class="fader__label">低频补偿</span>
+      <input class="fader__range" type="range" id="fader" min="-6" max="6" step="1" value="0" />
+      <span class="fader__value" id="faderValue">0 dB</span>
+    </div>
+
+    <p class="rack__tip">旋钮可按住拖动，也可用方向键微调。</p>
+  </aside>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>

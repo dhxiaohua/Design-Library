@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>订阅操作卡 · 拾页</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <article class="card">
+    <header class="card__head">
+      <span class="card__kicker">订阅 · SUBSCRIBE</span>
+      <h2 class="card__title">拾页 · 全年订阅</h2>
+    </header>
+
+    <div class="choices" id="choices">
+      <label class="choice is-on">
+        <input type="radio" name="plan" value="68" checked />
+        <span class="choice__name">单期</span>
+        <span class="choice__price">¥ 68</span>
+      </label>
+      <label class="choice">
+        <input type="radio" name="plan" value="372" />
+        <span class="choice__name">半年</span>
+        <span class="choice__price">¥ 372</span>
+      </label>
+      <label class="choice">
+        <input type="radio" name="plan" value="680" />
+        <span class="choice__name">全年</span>
+        <span class="choice__price">¥ 680</span>
+      </label>
+    </div>
+
+    <ul class="perks">
+      <li>每期纸质刊 + 电子版</li>
+      <li>顺丰到付，可随时停订</li>
+      <li>订阅者专属往期目录册</li>
+    </ul>
+
+    <p class="offer" id="offer">全年订阅立减 ¥ 80，赠年度手提袋</p>
+
+    <footer class="card__foot">
+      <span class="card__price" id="price">¥ 68</span>
+      <button class="card__btn" id="submit" type="button">订阅</button>
+    </footer>
+
+    <p class="card__done" id="done" hidden>已提交订阅申请，编号 SUB-24-0417</p>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

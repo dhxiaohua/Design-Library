@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>控制器件 · Industrial</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <header class="stage__head">
+    <h1>机床控制面板</h1>
+    <p>启停开关、档位选择、负载条与旋钮，读数实时联动。</p>
+  </header>
+
+  <section class="panel">
+    <div class="ctl">
+      <span class="ctl__label">启停</span>
+      <button class="sw" type="button" id="sw" role="switch" aria-checked="true">
+        <span class="sw__body">
+          <span class="sw__knob"></span>
+        </span>
+        <span class="sw__text" id="swText">运行</span>
+      </button>
+    </div>
+
+    <div class="ctl">
+      <span class="ctl__label">档位</span>
+      <div class="gears" id="gears">
+        <button class="gear is-on" type="button" data-gear="一档">I</button>
+        <button class="gear" type="button" data-gear="二档">II</button>
+        <button class="gear" type="button" data-gear="三档">III</button>
+        <button class="gear" type="button" data-gear="四档">IV</button>
+      </div>
+    </div>
+
+    <div class="ctl">
+      <span class="ctl__label">负载</span>
+      <span class="load">
+        <span class="load__fill" id="loadFill"></span>
+        <span class="load__mark" style="left:85%"></span>
+      </span>
+      <span class="ctl__value" id="loadVal">54%</span>
+    </div>
+
+    <div class="ctl">
+      <span class="ctl__label">进给</span>
+      <span class="load">
+        <span class="load__fill load__fill--rust" id="feedFill"></span>
+      </span>
+      <span class="ctl__value" id="feedVal">41%</span>
+    </div>
+
+    <div class="ctl ctl--knob">
+      <span class="ctl__label">倍率</span>
+      <span class="knob" id="knob" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+        <span class="knob__mark"></span>
+      </span>
+      <span class="ctl__value ctl__value--big" id="knobVal">50%</span>
+    </div>
+
+    <p class="tip" id="tip">运行 · 一档 · 负载 54% · 进给 41%</p>
+  </section>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

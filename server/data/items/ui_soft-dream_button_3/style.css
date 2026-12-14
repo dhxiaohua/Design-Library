@@ -1,0 +1,132 @@
+:root{
+  --ink:#3d3550;
+  --ink-2:#5d5478;
+  --ink-3:#8d84a8;
+  --card:rgba(255,255,255,.68);
+  --line:rgba(255,255,255,.9);
+  --accent:#8b74e2;
+  --accent-2:#ef9fc4;
+  --accent-3:#6fb9e6;
+  --shadow:0 24px 52px rgba(176,138,190,.24);
+  --shadow-soft:0 10px 26px rgba(176,138,190,.16);
+  --sans:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  --mono:ui-monospace,"Cascadia Code",Consolas,monospace;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  min-height:100vh;
+  display:grid;
+  place-items:center;
+  padding:56px 16px;
+  color:var(--ink);
+  font-family:var(--sans);
+  background:
+    radial-gradient(700px 480px at 12% -6%,rgba(246,201,218,.5),transparent 62%),
+    radial-gradient(640px 460px at 94% 8%,rgba(211,194,245,.46),transparent 60%),
+    linear-gradient(168deg,#fdf2f8 0%,#f4eefb 56%,#eaf4fb 100%);
+  -webkit-font-smoothing:antialiased;
+}
+.wash{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.wash__blob{position:absolute;border-radius:50%;filter:blur(72px);opacity:.5}
+.wash__blob--a{width:400px;height:400px;left:-90px;top:-90px;background:radial-gradient(circle,rgba(246,201,218,.9),transparent 70%)}
+.wash__blob--b{width:420px;height:420px;right:-100px;bottom:-110px;background:radial-gradient(circle,rgba(179,220,245,.85),transparent 70%)}
+.stage{position:relative;z-index:1;width:min(560px,100%)}
+.stage__head{text-align:center;margin-bottom:34px}
+.stage__head h1{margin:0 0 12px;font-size:28px;font-weight:500;letter-spacing:.02em}
+.stage__head p{margin:0;font-size:14px;color:var(--ink-3)}
+.block{
+  margin-bottom:18px;
+  padding:22px 24px 24px;
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:26px;
+  box-shadow:var(--shadow-soft);
+  backdrop-filter:blur(14px);
+}
+.block__label{display:block;margin-bottom:14px;font-size:11px;letter-spacing:.16em;color:var(--ink-3)}
+.block__note{margin:14px 0 0;font-size:13px;color:var(--ink-2)}
+.seg{
+  position:relative;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  padding:5px;
+  background:rgba(255,255,255,.62);
+  border:1px solid rgba(255,255,255,.9);
+  border-radius:999px;
+}
+.seg__thumb{
+  position:absolute;
+  top:5px;
+  bottom:5px;
+  left:5px;
+  width:calc((100% - 10px) / 3);
+  border-radius:999px;
+  background:linear-gradient(120deg,#f3a9c8,#a98cf0);
+  box-shadow:0 10px 22px rgba(180,140,210,.34);
+  transition:transform .24s ease;
+}
+.seg__item{
+  position:relative;
+  z-index:1;
+  height:40px;
+  font-family:inherit;
+  font-size:14px;
+  color:var(--ink-2);
+  background:transparent;
+  border:0;
+  border-radius:999px;
+  cursor:pointer;
+  transition:color .2s ease;
+}
+.seg__item:hover{color:var(--ink)}
+.seg__item.is-on{color:#fff;font-weight:600}
+.switch-row{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.switch-row__text{font-size:14px;color:var(--ink-2)}
+.switch{
+  position:relative;
+  width:56px;
+  height:30px;
+  flex:none;
+  padding:0;
+  background:rgba(141,132,168,.22);
+  border:0;
+  border-radius:999px;
+  cursor:pointer;
+  transition:background .24s ease;
+}
+.switch.is-on{background:linear-gradient(120deg,#f3a9c8,#a98cf0)}
+.switch__knob{
+  position:absolute;
+  top:3px;
+  left:3px;
+  width:24px;
+  height:24px;
+  border-radius:50%;
+  background:#fff;
+  box-shadow:0 4px 10px rgba(150,120,170,.34);
+  transition:transform .24s ease;
+}
+.switch.is-on .switch__knob{transform:translateX(26px)}
+.dates{display:flex;flex-wrap:wrap;gap:10px}
+.date{
+  width:68px;
+  padding:10px 0 12px;
+  font-family:inherit;
+  color:var(--ink-2);
+  background:rgba(255,255,255,.72);
+  border:1px solid transparent;
+  border-radius:999px;
+  cursor:pointer;
+  transition:transform .18s ease,color .2s ease,background .2s ease,border-color .2s ease;
+}
+.date:hover{transform:translateY(-2px)}
+.date b{display:block;font-family:var(--mono);font-size:17px;font-weight:600}
+.date em{display:block;margin-top:3px;font-style:normal;font-size:11px;color:var(--ink-3)}
+.date.is-on{
+  color:#fff;
+  background:linear-gradient(120deg,#f3a9c8,#a98cf0);
+  border-color:transparent;
+  box-shadow:0 10px 22px rgba(180,140,210,.32);
+}
+.date.is-on em{color:rgba(255,255,255,.85)}

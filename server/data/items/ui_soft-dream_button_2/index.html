@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>图标按钮 · 软甜梦幻</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="wash" aria-hidden="true">
+  <span class="wash__blob wash__blob--a"></span>
+  <span class="wash__blob wash__blob--b"></span>
+</div>
+
+<main class="stage">
+  <header class="stage__head">
+    <h1>图标按钮</h1>
+    <p>圆形柔光按钮，悬停时有呼吸般的光晕扩散。</p>
+  </header>
+
+  <div class="icons">
+    <button class="icon icon--heart" type="button" data-label="喜欢" aria-label="喜欢">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.4s-7.6-4.7-7.6-9.6A4.2 4.2 0 0 1 12 8.1a4.2 4.2 0 0 1 7.6 2.7c0 4.9-7.6 9.6-7.6 9.6z" /></svg>
+    </button>
+    <button class="icon icon--bell" type="button" data-label="提醒" aria-label="提醒">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16.4H6c1.2-1.6 1.7-3.3 1.7-5.4A4.3 4.3 0 0 1 12 6.7a4.3 4.3 0 0 1 4.3 4.3c0 2.1.5 3.8 1.7 5.4z" /><path d="M10.2 19.2a2 2 0 0 0 3.6 0" /></svg>
+    </button>
+    <button class="icon icon--star" type="button" data-label="收藏" aria-label="收藏">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 4 2.5 5 5.5.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.5-.8z" /></svg>
+    </button>
+    <button class="icon icon--share" type="button" data-label="分享" aria-label="分享">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.2V4.4" /><path d="m8.2 8.2 3.8-3.8 3.8 3.8" /><path d="M5.2 13.6v4.8a2 2 0 0 0 2 2h9.6a2 2 0 0 0 2-2v-4.8" /></svg>
+    </button>
+    <button class="icon icon--moon" type="button" data-label="夜间模式" aria-label="夜间模式">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 14.6A7.8 7.8 0 0 1 9.4 4.6a8.2 8.2 0 1 0 10 10z" /></svg>
+    </button>
+    <button class="icon icon--lock" type="button" data-label="隐私空间" aria-label="隐私空间" disabled>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.4" width="14" height="9.6" rx="2.4" /><path d="M8.2 10.4V7.6a3.8 3.8 0 0 1 7.6 0v2.8" /></svg>
+    </button>
+  </div>
+
+  <p class="tip" id="tip">当前操作：暂无</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

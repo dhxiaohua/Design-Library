@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>图标按钮组 · 拾页</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <header class="stage__head">
+    <h1 class="stage__title">阅读工具</h1>
+    <span class="stage__note">1px 描边 · 无圆角</span>
+  </header>
+
+  <div class="bar" id="bar">
+    <button class="ico" type="button" aria-label="分享" data-label="分享">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.4" /><circle cx="6" cy="12" r="2.4" /><circle cx="18" cy="19" r="2.4" /><path d="M8.2 10.8 15.8 6.4M8.2 13.2l7.6 4.4" /></svg>
+    </button>
+    <button class="ico" type="button" aria-label="收藏" data-label="收藏" id="fav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-5-6 5z" /></svg>
+    </button>
+    <span class="bar__sep" aria-hidden="true"></span>
+    <button class="ico ico--text" type="button" aria-label="放大字号" data-label="字号放大" id="larger"><span class="ico__glyph">A<span class="ico__plus">+</span></span></button>
+    <button class="ico ico--text" type="button" aria-label="缩小字号" data-label="字号缩小" id="smaller"><span class="ico__glyph">A<span class="ico__minus">−</span></span></button>
+    <span class="bar__sep" aria-hidden="true"></span>
+    <button class="ico" type="button" aria-label="目录" data-label="目录" id="toc">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" /></svg>
+    </button>
+  </div>
+
+  <nav class="panel" id="panel" hidden>
+    <span class="panel__title">本篇目录</span>
+    <ol class="panel__list">
+      <li>一、路线是一种记忆</li>
+      <li>二、慢一点的可能</li>
+      <li>三、留给自己的三分钟</li>
+    </ol>
+  </nav>
+
+  <article class="sample" id="sample">
+    <p>清晨六点四十分，街角的早餐铺已经排起队。没有人催促谁，只是各自把一秒一秒用完。</p>
+  </article>
+
+  <p class="tip" id="tip">当前状态：未收藏</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>对讲卡 · Signal</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <article class="card" id="card">
+    <header class="card__head">
+      <span class="card__label">对讲</span>
+      <span class="card__state" id="state">待机</span>
+    </header>
+
+    <ul class="chans" id="chans">
+      <li><button class="chan is-on" type="button" data-name="塔台调度">CH-01 塔台调度</button></li>
+      <li><button class="chan" type="button" data-name="港区调度">CH-04 港区调度</button></li>
+      <li><button class="chan" type="button" data-name="山岭中继">CH-03 山岭中继</button></li>
+    </ul>
+
+    <div class="level" id="level" aria-hidden="true"></div>
+    <div class="level__scale"><span>弱</span><span>电平</span><span>强</span></div>
+
+    <footer class="card__foot">
+      <button class="call" id="call" type="button">呼叫</button>
+      <span class="card__timer" id="timer">00:00</span>
+    </footer>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

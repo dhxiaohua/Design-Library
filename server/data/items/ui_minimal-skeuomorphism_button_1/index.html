@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>主按钮四态 · 极简拟物</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <header class="stage__head">
+    <h1>主按钮四态</h1>
+    <p>每一颗按钮都是一件小器物：顶边高光、底边暗沿，按下去会陷进桌面一点。</p>
+  </header>
+
+  <div class="row">
+    <button class="btn btn--fill" type="button">确认下单</button>
+    <button class="btn btn--fill" type="button">保存草稿</button>
+  </div>
+
+  <div class="row">
+    <button class="btn btn--outline" type="button">查看条款</button>
+    <button class="btn btn--outline" type="button">取消订单</button>
+  </div>
+
+  <div class="row">
+    <button class="btn btn--text" type="button">了解更多</button>
+    <button class="btn btn--text" type="button">跳过这一步</button>
+  </div>
+
+  <div class="row">
+    <button class="btn btn--fill" type="button" disabled>库存不足</button>
+    <button class="btn btn--outline" type="button" disabled>暂不可用</button>
+  </div>
+
+  <p class="tip" id="tip">点击任意可用按钮查看反馈</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

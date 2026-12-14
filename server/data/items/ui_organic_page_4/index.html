@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>问诊预约 · 有机</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<main class="wrap">
+  <section class="panel">
+    <header class="panel__head">
+      <span class="panel__mark" aria-hidden="true"></span>
+      <h1 class="panel__title">预约一次问诊</h1>
+      <p class="panel__text">
+        苔野诊所每周三、周六开放。先说说你的情况，我们再留出合适的时间。
+      </p>
+    </header>
+
+    <form class="form" id="form" novalidate>
+      <label class="field">
+        <span class="field__label">怎么称呼你</span>
+        <input class="field__input" id="name" name="name" type="text" placeholder="林岸" autocomplete="name" />
+      </label>
+
+      <label class="field">
+        <span class="field__label">联系方式</span>
+        <input class="field__input" id="contact" name="contact" type="text" placeholder="手机或邮箱" autocomplete="off" />
+      </label>
+
+      <div class="field">
+        <span class="field__label">想聊的方向</span>
+        <div class="chips" id="chips">
+          <label class="chip"><input type="radio" name="topic" value="睡眠" checked /><span>睡眠</span></label>
+          <label class="chip"><input type="radio" name="topic" value="饮食" /><span>饮食</span></label>
+          <label class="chip"><input type="radio" name="topic" value="情绪" /><span>情绪</span></label>
+          <label class="chip"><input type="radio" name="topic" value="体力" /><span>体力</span></label>
+        </div>
+      </div>
+
+      <label class="field">
+        <span class="field__label">最近的情况（可留空）</span>
+        <textarea class="field__area" id="note" name="note" rows="4" placeholder="睡得浅，晚饭常常拖到八点以后…"></textarea>
+      </label>
+
+      <p class="error" id="error" hidden>请先留下称呼和联系方式</p>
+
+      <button class="submit" type="submit">提交预约</button>
+
+      <p class="form__fine">诊所只在本地保存这份记录，不会发到别处。</p>
+    </form>
+  </section>
+
+  <section class="done" id="done" hidden>
+    <span class="done__mark" aria-hidden="true"></span>
+    <h2 class="done__title">收到了，我们记下了</h2>
+    <p class="done__text" id="doneText"></p>
+    <button class="done__again" id="again" type="button">再填一份</button>
+  </section>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "id": "ui_quiet_card_3",
+  "name": "安静 · 订阅",
+  "description": "订阅卡：只有一个邮箱输入框和一个按钮，不放图也不放图标，提交后只留一行安静的结果提示。",
+  "category": "card",
+  "subCategoryId": "sc_c_action",
+  "tags": [
+    "quiet",
+    "card",
+    "subscribe",
+    "form"
+  ],
+  "files": {
+    "html": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n<title>订阅 · 安静</title>\n<link rel=\"stylesheet\" href=\"./style.css\" />\n</head>\n<body>\n<main class=\"stage\">\n  <form class=\"sub\" id=\"form\" novalidate>\n    <input class=\"sub__input\" id=\"email\" type=\"email\" name=\"email\" placeholder=\"name@example.com\" autocomplete=\"email\" />\n    <button class=\"sub__btn\" type=\"submit\">订阅</button>\n    <p class=\"sub__note\" id=\"note\" role=\"status\"></p>\n  </form>\n</main>\n\n<script src=\"./script.js\"></script>\n</body>\n</html>",
+    "css": ":root{\n  --paper:#faf9f6;\n  --line:#eceae4;\n  --ink:#33312e;\n  --ink-2:#6d6a63;\n  --ink-3:#9b978e;\n  --accent:#8ba6ae;\n  --sans:-apple-system,\"Segoe UI\",\"PingFang SC\",\"Microsoft YaHei\",sans-serif;\n  --mono:ui-monospace,\"Cascadia Code\",Consolas,monospace;\n}\n*{box-sizing:border-box}\nbody{\n  margin:0;\n  min-height:100vh;\n  display:grid;\n  place-items:center;\n  padding:48px 24px;\n  background:var(--paper);\n  color:var(--ink);\n  font-family:var(--sans);\n  -webkit-font-smoothing:antialiased;\n}\n.stage{width:min(360px,100%)}\n.sub{display:flex;flex-direction:column;gap:14px}\n.sub__input{\n  height:44px;\n  padding:0 2px;\n  font-family:inherit;\n  font-size:15px;\n  color:var(--ink);\n  background:transparent;\n  border:0;\n  border-bottom:1px solid var(--line);\n  border-radius:0;\n  outline:none;\n  transition:border-color .4s ease;\n}\n.sub__input::placeholder{color:var(--ink-3)}\n.sub__input:focus{border-bottom-color:var(--accent)}\n.sub__btn{\n  height:44px;\n  font-family:inherit;\n  font-size:14px;\n  letter-spacing:.16em;\n  color:var(--ink);\n  background:transparent;\n  border:1px solid var(--line);\n  border-radius:2px;\n  cursor:pointer;\n  transition:color .35s ease,background .35s ease,border-color .35s ease;\n}\n.sub__btn:hover{color:var(--paper);background:var(--accent);border-color:var(--accent)}\n.sub__btn:disabled{color:var(--ink-3);cursor:default;background:transparent;border-color:var(--line)}\n.sub__note{\n  margin:0;\n  min-height:18px;\n  font-size:12px;\n  letter-spacing:.06em;\n  color:var(--ink-3);\n  opacity:0;\n  transition:opacity .4s ease;\n}\n.sub__note.is-on{opacity:1}\n.sub__note.is-on[data-state=\"ok\"]{color:var(--accent)}\n@media (max-width:480px){\n  .stage{width:100%}\n}",
+    "js": "/* 邮箱格式校验与结果提示 */\n(function () {\n  var form = document.getElementById('form');\n  var input = document.getElementById('email');\n  var btn = form.querySelector('.sub__btn');\n  var note = document.getElementById('note');\n  var pattern = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}$/;\n\n  function say(text, state) {\n    note.textContent = text;\n    note.dataset.state = state;\n    note.classList.add('is-on');\n  }\n\n  form.addEventListener('submit', function (event) {\n    event.preventDefault();\n    var value = input.value.trim();\n\n    if (!value) {\n      say('请填写邮箱地址', 'warn');\n      input.focus();\n      return;\n    }\n    if (!pattern.test(value)) {\n      say('邮箱格式看起来不太对', 'warn');\n      input.focus();\n      return;\n    }\n\n    btn.disabled = true;\n    btn.textContent = '提交中';\n    say('正在提交…', 'ok');\n\n    setTimeout(function () {\n      btn.disabled = false;\n      btn.textContent = '订阅';\n      say('已订阅，感谢你', 'ok');\n      input.value = '';\n    }, 1200);\n  });\n})();"
+  },
+  "size": 3330,
+  "createdAt": "2026-12-12T07:43:22.539Z",
+  "updatedAt": "2026-12-12T07:43:22.539Z"
+}

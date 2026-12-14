@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>主按钮组 · Industrial</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <header class="stage__head">
+    <h1>主按钮组</h1>
+    <p>安全黄实心、硬描边、反白与禁用四态，圆角 2–3px，字重 700。</p>
+  </header>
+
+  <section class="group">
+    <div class="spec">
+      <span class="spec__label">实心 / PRIMARY</span>
+      <button class="btn btn--solid" type="button">执行作业</button>
+    </div>
+    <div class="spec">
+      <span class="spec__label">描边 / OUTLINE</span>
+      <button class="btn btn--outline" type="button">取消</button>
+    </div>
+    <div class="spec">
+      <span class="spec__label">反白 / INVERSE</span>
+      <button class="btn btn--inverse" type="button">返回</button>
+    </div>
+    <div class="spec">
+      <span class="spec__label">禁用 / DISABLED</span>
+      <button class="btn btn--solid" type="button" disabled>锁定工位</button>
+    </div>
+  </section>
+
+  <div class="strip" aria-hidden="true"></div>
+
+  <section class="group group--row">
+    <button class="btn btn--solid btn--lg" type="button">启动产线</button>
+    <button class="btn btn--outline btn--lg" type="button">急停复位</button>
+    <button class="btn btn--danger" type="button">报废</button>
+  </section>
+
+  <p class="receipt" id="receipt">等待操作…</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

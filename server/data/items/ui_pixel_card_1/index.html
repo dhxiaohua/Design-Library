@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>道具展示卡 · Pixel</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <article class="card card--legend">
+    <header class="card__top">
+      <span class="card__icon">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="7" y="0" width="2" height="2" /><rect x="6" y="2" width="4" height="8" /><rect x="4" y="10" width="8" height="2" /><rect x="7" y="12" width="2" height="4" /></svg>
+      </span>
+      <div class="card__id">
+        <h2 class="card__name">王之残刃</h2>
+        <span class="card__rarity">传说</span>
+      </div>
+      <span class="card__no">No.004</span>
+    </header>
+
+    <p class="card__desc">
+      断成两截的传说之剑，锋刃仍然割手。持有者会在每个回合结束时失去一点生命。
+    </p>
+
+    <ul class="card__stats">
+      <li><span>攻击</span><strong>+32</strong></li>
+      <li><span>重量</span><strong>4</strong></li>
+      <li><span>耐久</span><strong>9/9</strong></li>
+    </ul>
+
+    <footer class="card__foot">
+      <span class="card__where">获取 · 地下墓穴 B3</span>
+      <button class="card__btn" type="button" id="pick">拾取</button>
+    </footer>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

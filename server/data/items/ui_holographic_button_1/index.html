@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>主按钮组 · Holographic</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <header class="stage__head">
+    <h1>主按钮组</h1>
+    <p>四种状态：渐变填充、玻璃描边、外发光、禁用。</p>
+  </header>
+
+  <div class="row">
+    <button class="btn btn--fill" type="button" data-state="渐变填充">开始推理</button>
+    <button class="btn btn--glass" type="button" data-state="玻璃描边">查看文档</button>
+    <button class="btn btn--glow" type="button" data-state="外发光">生成密钥</button>
+    <button class="btn btn--fill" type="button" data-state="渐变填充" disabled>升级套餐</button>
+  </div>
+
+  <div class="row row--stack">
+    <button class="btn btn--glass btn--wide" type="button" id="wide">进入控制台</button>
+  </div>
+
+  <p class="tip" id="tip">等待操作</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

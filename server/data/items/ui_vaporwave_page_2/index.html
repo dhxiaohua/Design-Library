@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>终端播放器 · Vaporwave</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="scanline" aria-hidden="true"></div>
+
+<main class="stage">
+  <section class="crt">
+    <header class="crt__bar">
+      <span class="crt__dot crt__dot--r"></span>
+      <span class="crt__dot crt__dot--y"></span>
+      <span class="crt__dot crt__dot--g"></span>
+      <span class="crt__title">AQUA_PLAYER.EXE</span>
+      <span class="crt__led" id="led" aria-hidden="true"></span>
+    </header>
+
+    <div class="crt__body">
+      <section class="scope">
+        <div class="scope__screen">
+          <div class="scope__wave" id="wave" aria-hidden="true"></div>
+          <div class="scope__info">
+            <span class="scope__label">NOW PLAYING</span>
+            <strong class="scope__title" id="npTitle">Neon Sunset Drive</strong>
+            <span class="scope__meta" id="npMeta">Mariko Vhs · 3:24</span>
+          </div>
+        </div>
+        <div class="scope__ctrl">
+          <button class="key" id="ppBtn" type="button">▶ / ❚❚</button>
+          <button class="key" id="loopBtn" type="button">LOOP</button>
+          <span class="scope__vol"><span class="scope__volfill" id="volFill"></span></span>
+          <span class="scope__voltext" id="volText">VOL 80</span>
+        </div>
+      </section>
+
+      <aside class="playlist">
+        <h3 class="playlist__title">PLAYLIST <span>01-05</span></h3>
+        <ol class="playlist__list" id="plist">
+          <li class="pl is-on" data-title="Neon Sunset Drive" data-artist="Mariko Vhs" data-len="3:24">
+            <span class="pl__no">01</span><span class="pl__name">Neon Sunset Drive</span><span class="pl__len">3:24</span>
+          </li>
+          <li class="pl" data-title="Palm Mall After Rain" data-artist="Glass Taxi" data-len="4:17">
+            <span class="pl__no">02</span><span class="pl__name">Palm Mall After Rain</span><span class="pl__len">4:17</span>
+          </li>
+          <li class="pl" data-title="VHS Rainbow Memory" data-artist="Cassette Ghost" data-len="3:11">
+            <span class="pl__no">03</span><span class="pl__name">VHS Rainbow Memory</span><span class="pl__len">3:11</span>
+          </li>
+          <li class="pl" data-title="Strawberry Soda" data-artist="Mariko Vhs" data-len="3:43">
+            <span class="pl__no">04</span><span class="pl__name">Strawberry Soda</span><span class="pl__len">3:43</span>
+          </li>
+          <li class="pl" data-title="Orbital Elevator" data-artist="Yuu Kansai" data-len="3:58">
+            <span class="pl__no">05</span><span class="pl__name">Orbital Elevator</span><span class="pl__len">3:58</span>
+          </li>
+        </ol>
+        <p class="playlist__foot" id="status">READY.</p>
+      </aside>
+    </div>
+
+    <footer class="crt__foot">
+      <span class="crt__jp">オーディオ装置</span>
+      <span>48.0 kHz · STEREO · 24BIT</span>
+    </footer>
+  </section>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

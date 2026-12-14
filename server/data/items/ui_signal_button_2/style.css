@@ -1,0 +1,77 @@
+:root{
+  --void:#070a0e;
+  --panel:#0d1218;
+  --panel-2:#121a23;
+  --line:#1c2732;
+  --line-2:#2a3745;
+  --ink:#dbe6f0;
+  --ink-2:#8ea0b2;
+  --ink-3:#5a697a;
+  --accent:#c8ff00;
+  --accent-soft:rgba(200,255,0,.12);
+  --red:#ff4b3e;
+  --green:#3ad46f;
+  --amber:#ffb020;
+  --mono:ui-monospace,"Cascadia Code",Consolas,"PingFang SC","Microsoft YaHei",monospace;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  min-height:100vh;
+  display:grid;
+  place-items:center;
+  padding:48px 16px;
+  background:var(--void);
+  color:var(--ink);
+  font-family:var(--mono);
+  font-size:13px;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+  background-image:
+    linear-gradient(rgba(200,255,0,.030) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(200,255,0,.030) 1px,transparent 1px);
+  background-size:32px 32px;
+}
+.stage{position:relative;z-index:1;width:min(620px,100%)}
+.stage__head{text-align:center;margin-bottom:32px}
+.stage__head h1{margin:0 0 10px;font-size:22px;font-weight:700;letter-spacing:.3em;color:var(--accent);text-shadow:0 0 14px rgba(200,255,0,.3)}
+.stage__head p{margin:0;font-size:13px;color:var(--ink-3)}
+.bar{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;padding:20px;background:var(--panel);border:1px solid var(--line)}
+.ico{
+  position:relative;
+  width:52px;height:52px;
+  display:grid;
+  place-items:center;
+  color:var(--ink-2);
+  background:var(--panel-2);
+  border:1px solid var(--line-2);
+  border-radius:0;
+  cursor:pointer;
+  transition:color .15s ease,border-color .15s ease,background .15s ease,box-shadow .15s ease;
+}
+.ico svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.ico:hover:not(:disabled){color:var(--accent);border-color:var(--accent);box-shadow:0 0 14px rgba(200,255,0,.2)}
+.ico:active:not(:disabled){transform:translateY(1px)}
+.ico.is-on{color:var(--void);background:var(--accent);border-color:var(--accent)}
+.ico.is-on::after{
+  content:"";
+  position:absolute;
+  right:-1px;bottom:-1px;
+  width:7px;height:7px;
+  background:var(--green);
+  border:1px solid var(--void);
+}
+.ico:disabled{color:#3f4b58;background:#0b1015;border-color:#18212b;cursor:not-allowed}
+.tip{
+  margin:28px 0 0;
+  text-align:center;
+  font-size:12px;
+  letter-spacing:.14em;
+  color:var(--ink-3);
+}

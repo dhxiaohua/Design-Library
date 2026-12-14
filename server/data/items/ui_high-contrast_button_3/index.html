@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>粗控件组 · High Contrast</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <header class="stage__head">
+    <h1>控制器件</h1>
+    <p>滑块可拖拽，也可用方向键微调；开关与步进器均为大点击区。</p>
+  </header>
+
+  <section class="block">
+    <h2 class="block__title">对比度强度</h2>
+    <div class="slider" id="slider">
+      <span class="slider__track" id="track">
+        <span class="slider__fill" id="fill"></span>
+        <span class="slider__thumb" id="thumb" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60" aria-label="对比度强度"></span>
+      </span>
+      <span class="slider__value" id="sliderValue">60%</span>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2 class="block__title">高亮模式</h2>
+    <button class="switch" id="switch" type="button" role="switch" aria-checked="false">
+      <span class="switch__track"><span class="switch__knob"></span></span>
+      <span class="switch__text" id="switchText">已关闭</span>
+    </button>
+  </section>
+
+  <section class="block">
+    <h2 class="block__title">字号倍率</h2>
+    <div class="stepper">
+      <button class="stepper__btn" type="button" id="minus" aria-label="减小">−</button>
+      <span class="stepper__value" id="stepValue">100%</span>
+      <button class="stepper__btn" type="button" id="plus" aria-label="增大">+</button>
+    </div>
+  </section>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

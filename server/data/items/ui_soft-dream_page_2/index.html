@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>情绪日记 · 软甜梦幻</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="glow" aria-hidden="true">
+  <span class="glow__blob glow__blob--a"></span>
+  <span class="glow__blob glow__blob--b"></span>
+  <span class="glow__blob glow__blob--c"></span>
+</div>
+
+<header class="top">
+  <span class="top__brand">慢慢记</span>
+  <span class="top__date">12 月 12 日 · 周六 · 第 218 天</span>
+</header>
+
+<main class="sheet">
+  <section class="mood">
+    <div class="mood__head">
+      <h1 class="mood__title">今天的心情</h1>
+      <span class="mood__summary" id="summary">平静 · 适合独处与散步</span>
+    </div>
+    <div class="mood__row" id="moodRow">
+      <button class="mood__item" type="button" data-mood="雀跃" data-note="雀跃 · 适合出门走走">
+        <span class="mood__dot" style="--c:#f6b9d0"></span>
+        <span class="mood__name">雀跃</span>
+      </button>
+      <button class="mood__item is-on" type="button" data-mood="平静" data-note="平静 · 适合独处与散步">
+        <span class="mood__dot" style="--c:#c9b6f2"></span>
+        <span class="mood__name">平静</span>
+      </button>
+      <button class="mood__item" type="button" data-mood="温柔" data-note="温柔 · 想和人说说话">
+        <span class="mood__dot" style="--c:#f8d7a8"></span>
+        <span class="mood__name">温柔</span>
+      </button>
+      <button class="mood__item" type="button" data-mood="低落" data-note="低落 · 给自己一段空白">
+        <span class="mood__dot" style="--c:#a9c8ea"></span>
+        <span class="mood__name">低落</span>
+      </button>
+      <button class="mood__item" type="button" data-mood="疲惫" data-note="疲惫 · 早点休息就好">
+        <span class="mood__dot" style="--c:#b6d9cd"></span>
+        <span class="mood__name">疲惫</span>
+      </button>
+    </div>
+  </section>
+
+  <article class="entry">
+    <header class="entry__head">
+      <span class="entry__tag">随笔</span>
+      <h2 class="entry__title">把下午的光线留在窗台</h2>
+      <span class="entry__meta">12 月 12 日 · 21:07 · 写了 3 分钟</span>
+    </header>
+    <p class="entry__text">四点半的时候光线斜着进来，落在窗台上刚好一小块。我把杯子挪过去，让它替我晒一会儿太阳。这样的时刻不必被记住什么，只要待着就好。</p>
+    <p class="entry__text">晚上整理桌面，把白天的琐碎一层层收好。忽然觉得，情绪也是这样的：不需要解决它，只需要给它一个位置安放。</p>
+    <footer class="entry__foot">
+      <span class="entry__chip">#发呆</span>
+      <span class="entry__chip">#周末</span>
+      <button class="entry__like" id="like" type="button">♡ 12</button>
+    </footer>
+  </article>
+
+  <section class="timeline">
+    <h2 class="timeline__title">这一周</h2>
+    <ol class="timeline__list" id="timeline">
+      <li class="moment">
+        <span class="moment__dot"></span>
+        <div class="moment__body">
+          <span class="moment__date">12 月 11 日</span>
+          <p class="moment__text">加班到很晚，回家路上买了一个热豆浆，握着手心忽然就暖了。</p>
+        </div>
+      </li>
+      <li class="moment">
+        <span class="moment__dot"></span>
+        <div class="moment__body">
+          <span class="moment__date">12 月 10 日</span>
+          <p class="moment__text">和朋友散步两小时，聊了很多没用的事，却比开会轻松太多。</p>
+        </div>
+      </li>
+      <li class="moment is-hidden">
+        <span class="moment__dot"></span>
+        <div class="moment__body">
+          <span class="moment__date">12 月 09 日</span>
+          <p class="moment__text">把冬天的被子换上了，晒过太阳的绒毛有一点点甜味。</p>
+        </div>
+      </li>
+      <li class="moment is-hidden">
+        <span class="moment__dot"></span>
+        <div class="moment__body">
+          <span class="moment__date">12 月 08 日</span>
+          <p class="moment__text">很久没写字了，写了两行就卡住，但没关系，先记下来。</p>
+        </div>
+      </li>
+    </ol>
+    <button class="timeline__more" id="more" type="button">展开更早的记录</button>
+  </section>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

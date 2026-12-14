@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>主按钮组 · 拾页</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <header class="stage__head">
+    <h1 class="stage__title">订阅与购买</h1>
+    <span class="stage__note">四态按钮 · 方正无圆角</span>
+  </header>
+
+  <section class="row">
+    <button class="btn btn--solid" type="button" data-state="实心黑">立即订阅</button>
+    <button class="btn btn--outline" type="button" data-state="描边">查看样刊</button>
+    <button class="btn btn--solid" type="button" disabled data-state="实心黑">暂不可用</button>
+  </section>
+
+  <section class="strip">
+    <span class="strip__label">反白 · REVERSED</span>
+    <button class="btn btn--reverse" type="button" data-state="反白">在黑底上使用</button>
+  </section>
+
+  <section class="row row--wide">
+    <button class="btn btn--solid btn--wide" type="button" data-state="实心黑">续订全年订阅并获取赠品</button>
+  </section>
+
+  <p class="tip" id="tip">等待操作</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

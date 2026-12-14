@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>控制器件 · Vaporwave</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="scanline" id="scan" aria-hidden="true"></div>
+
+<main class="stage">
+  <header class="stage__head">
+    <h1>CONTROL DECK</h1>
+    <p>频道胶囊、扫描线开关与可拖动的进度滑块。</p>
+  </header>
+
+  <section class="panel">
+    <div class="panel__label">CHANNEL</div>
+    <div class="capsule" id="capsule">
+      <span class="capsule__thumb" id="thumb" aria-hidden="true"></span>
+      <button class="capsule__item is-on" type="button" data-name="MIDNIGHT AQUA">Aqua</button>
+      <button class="capsule__item" type="button" data-name="MALL WALK FM">Mall</button>
+      <button class="capsule__item" type="button" data-name="VHS CHANNEL 3">VHS</button>
+    </div>
+
+    <div class="panel__label">SCANLINE</div>
+    <div class="switch" id="switch" role="switch" aria-checked="true" tabindex="0">
+      <span class="switch__track"><span class="switch__knob"></span></span>
+      <span class="switch__text" id="switchText">扫描线：开</span>
+    </div>
+
+    <div class="panel__label">SEEK</div>
+    <div class="seek" id="seek">
+      <span class="seek__fill" id="fill"></span>
+      <span class="seek__knob" id="knob"></span>
+    </div>
+    <div class="seek__meta">
+      <span id="cur">1:12</span>
+      <span id="total">3:24</span>
+    </div>
+
+    <p class="tip" id="tip">频道：MIDNIGHT AQUA</p>
+  </section>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

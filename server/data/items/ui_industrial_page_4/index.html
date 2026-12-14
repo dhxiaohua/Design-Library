@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>巡检工单 · Industrial</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="head">
+  <span class="head__brand">设备巡检工单</span>
+  <span class="head__id">WI-2026-0418</span>
+  <span class="head__right">机台 HB-03 / 夜班</span>
+</header>
+
+<main class="wrap">
+  <section class="panel">
+    <div class="panel__head">检查项清单 <span id="progress">0 / 6 已检</span></div>
+    <ul class="checks" id="checks">
+      <li class="check" data-no="01">
+        <span class="check__no">01</span>
+        <span class="check__text">液压油位在标线范围内，油箱无渗漏</span>
+        <span class="check__judge">
+          <button class="judge judge--ok" type="button">合格</button>
+          <button class="judge judge--ng" type="button">异常</button>
+        </span>
+      </li>
+      <li class="check" data-no="02">
+        <span class="check__no">02</span>
+        <span class="check__text">皮带张紧度合格，无打滑与异常磨损</span>
+        <span class="check__judge">
+          <button class="judge judge--ok" type="button">合格</button>
+          <button class="judge judge--ng" type="button">异常</button>
+        </span>
+      </li>
+      <li class="check" data-no="03">
+        <span class="check__no">03</span>
+        <span class="check__text">急停按钮回弹正常，动作可靠</span>
+        <span class="check__judge">
+          <button class="judge judge--ok" type="button">合格</button>
+          <button class="judge judge--ng" type="button">异常</button>
+        </span>
+      </li>
+      <li class="check" data-no="04">
+        <span class="check__no">04</span>
+        <span class="check__text">防护门联锁有效，开门时机台停机</span>
+        <span class="check__judge">
+          <button class="judge judge--ok" type="button">合格</button>
+          <button class="judge judge--ng" type="button">异常</button>
+        </span>
+      </li>
+      <li class="check" data-no="05">
+        <span class="check__no">05</span>
+        <span class="check__text">各紧固件无松动，底脚地脚螺栓齐全</span>
+        <span class="check__judge">
+          <button class="judge judge--ok" type="button">合格</button>
+          <button class="judge judge--ng" type="button">异常</button>
+        </span>
+      </li>
+      <li class="check" data-no="06">
+        <span class="check__no">06</span>
+        <span class="check__text">现场噪声与温升在允许范围内</span>
+        <span class="check__judge">
+          <button class="judge judge--ok" type="button">合格</button>
+          <button class="judge judge--ng" type="button">异常</button>
+        </span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="panel">
+    <div class="panel__head">现场照片 <span id="shotCount">0 / 2</span></div>
+    <div class="shots">
+      <button class="shot" type="button" data-slot="0">
+        <span class="shot__ph" aria-hidden="true">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4l2-2h6l2 2h4v12H3z" /><circle cx="12" cy="13" r="3.4" /></svg>
+        </span>
+        <span class="shot__label">照片位 1</span>
+      </button>
+      <button class="shot" type="button" data-slot="1">
+        <span class="shot__ph" aria-hidden="true">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4l2-2h6l2 2h4v12H3z" /><circle cx="12" cy="13" r="3.4" /></svg>
+        </span>
+        <span class="shot__label">照片位 2</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="panel__head">复核与提交</div>
+    <div class="sign">
+      <canvas class="sign__pad" id="pad" width="520" height="150" aria-label="签名板"></canvas>
+      <div class="sign__side">
+        <button class="btn btn--ghost" type="button" id="clear">清除签名</button>
+        <p class="sign__state" id="signState">未签名</p>
+        <label class="field">
+          <span class="field__label">复核人</span>
+          <input class="field__input" id="reviewer" type="text" placeholder="输入复核人姓名" />
+        </label>
+      </div>
+    </div>
+    <p class="note" id="note">请完成全部检查项判定并签名后提交。</p>
+    <button class="btn btn--solid" type="button" id="submit">提交工单</button>
+  </section>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

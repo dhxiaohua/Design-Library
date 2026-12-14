@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flowly — 把一天的乱，理成一条线</title>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<!-- ===== 导航 ===== -->
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top">
+      <span class="mark"><i></i><i></i></span>
+      <span>Flowly</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#features"><span>功能</span></a>
+      <a href="#flow"><span>工作流</span></a>
+      <a href="#showcase"><span>界面</span></a>
+      <a href="#pricing"><span>定价</span></a>
+      <a href="#faq"><span>常见问题</span></a>
+    </nav>
+    <div class="nav-cta">
+      <a class="login" href="#top"><span>登录</span></a>
+      <a class="btn btn-primary" href="#pricing"><span>免费开始</span></a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="打开菜单"><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <span class="shape s1"></span>
+    <span class="shape s2"></span>
+    <span class="shape s3"></span>
+    <span class="shape s4"></span>
+    <div class="wrap">
+      <div class="wrapline">
+        <span class="badge"><span class="dot"></span><span>Flowly 4.0 已发布 · <b>智能排程</b> 正式上线</span></span>
+        <h1>把一天的乱<br>理成<em>一条线</em>。</h1>
+        <p class="lead">任务、日历、笔记和团队进度，收在同一个窗口里。不用在十个应用之间来回跳，也不用再问别人「这个到哪了」。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#pricing">
+            <span>免费开始使用</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#showcase"><span>看看它长什么样</span></a>
+        </div>
+        <div class="hero-note">
+          <span>免信用卡</span><i>·</i><span>3 分钟上手</span><i>·</i><span>Mac / Windows / iOS / Android</span>
+        </div>
+      </div>
+
+      <!-- 产品界面（纯 CSS 绘制） -->
+      <div class="mock">
+        <div class="mock-bar">
+          <span class="d d1"></span><span class="d d2"></span><span class="d d3"></span>
+          <span class="mock-url">flowly.app / today</span>
+        </div>
+        <div class="mock-body">
+          <aside class="rail">
+            <div class="row on"><span class="sq"></span><span>今天</span></div>
+            <div class="row"><span class="sq"></span><span>收件箱</span></div>
+            <div class="row"><span class="sq"></span><span>项目</span></div>
+            <div class="row"><span class="sq"></span><span>日历</span></div>
+            <div class="rail-label">团队</div>
+            <div class="row"><span class="sq"></span><span>产品重启</span></div>
+            <div class="row"><span class="sq"></span><span>品牌官网</span></div>
+          </aside>
+          <div class="main">
+            <div class="main-head">
+              <h3>今天 · 12 月 12 日</h3>
+              <span class="sub">星期五</span>
+              <span class="pill hot">3 项待办</span>
+            </div>
+            <ul class="tasks">
+              <li>
+                <span class="check on"></span>
+                <span class="t done">整理 Launch 页文案定稿</span>
+                <span class="tag green">已完成</span>
+              </li>
+              <li>
+                <span class="check"></span>
+                <span class="t">写完 Q4 复盘的第一版</span>
+                <span class="tag red">14:00</span>
+              </li>
+              <li>
+                <span class="check"></span>
+                <span class="t">和设计过一遍注册流程</span>
+                <span class="tag blue">16:30</span>
+              </li>
+              <li>
+                <span class="check"></span>
+                <span class="t">回三封客户邮件</span>
+                <span class="tag">20 分钟</span>
+              </li>
+            </ul>
+            <div class="side">
+              <div class="mini">
+                <span class="lab">专注中</span>
+                <span class="big">18:42</span>
+                <span class="bar"><i style="width:63%"></i></span>
+              </div>
+              <div class="mini">
+                <span class="lab">本周完成</span>
+                <span class="big">18<small> / 24</small></span>
+                <span class="bar b2"><i style="width:75%"></i></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 用户条 -->
+      <div class="strip">
+        <p>12,000+ 个团队每天在这里开工</p>
+        <div class="logos">
+          <span>星河设计</span>
+          <span>未迟科技</span>
+          <span>木棉 Studio</span>
+          <span>引力资本</span>
+          <span>三叶草咖啡</span>
+          <span>有声工作室</span>
+        </div>
+      </div>
+
+      <div class="stats reveal">
+        <div class="stat"><b>12 万+</b><span>日活用户</span></div>
+        <div class="stat"><b>4.9</b><span>应用商店评分</span></div>
+        <div class="stat"><b>1.2 亿</b><span>已完成的任务</span></div>
+        <div class="stat"><b>99.99%</b><span>服务可用性</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 功能 ===== -->
+  <section class="sec" id="features">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Features</span>
+        <h2>少一点切换，<br>多一点完成。</h2>
+        <p class="lead">Flowly 不做更多功能，只把最容易断掉的那几处接起来。</p>
+      </div>
+
+      <div class="feat-grid">
+        <div class="card reveal">
+          <div class="icon i1">
+            <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h13"/></svg>
+          </div>
+          <h3>一处收集</h3>
+          <p>邮件、聊天、网页剪藏、语音，全都落进同一个收件箱。先记下来，再决定它属于哪。</p>
+        </div>
+
+        <div class="card reveal">
+          <div class="icon i3">
+            <svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M8 4.5v15"/></svg>
+          </div>
+          <h3>今天只做三件事</h3>
+          <p>智能排程按截止时间、依赖和你的精力曲线，把真正重要的推到最前面。</p>
+        </div>
+
+        <div class="card reveal">
+          <div class="icon i2">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+          </div>
+          <h3>时间块日历</h3>
+          <p>任务拖进日历就占住时间，冲突自动提醒。计划不再只是写下来，而是真的会发生。</p>
+        </div>
+
+        <div class="card reveal">
+          <div class="icon i4">
+            <svg viewBox="0 0 24 24"><path d="M12 4v10"/><rect x="9" y="3.5" width="6" height="9" rx="3"/><path d="M6 11a6 6 0 0 0 12 0M12 17v3"/></svg>
+          </div>
+          <h3>一键会议纪要</h3>
+          <p>录音转写、结论提炼、待办自动拆出来并分配给参会人，散会时纪要已经在群里了。</p>
+        </div>
+
+        <div class="card reveal">
+          <div class="icon i5">
+            <svg viewBox="0 0 24 24"><rect x="3.5" y="4" width="7" height="16" rx="1.5"/><rect x="13.5" y="4" width="7" height="9" rx="1.5"/></svg>
+          </div>
+          <h3>进度不用追问</h3>
+          <p>看板随任务自动同步，谁卡住、哪一步在等，一眼看见。周五不用再挨个发消息。</p>
+        </div>
+
+        <div class="card reveal">
+          <div class="icon i6">
+            <svg viewBox="0 0 24 24"><path d="M12 3.5 20 7v5.5c0 4.6-3.3 7.3-8 8.5-4.7-1.2-8-3.9-8-8.5V7z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg>
+          </div>
+          <h3>专注模式</h3>
+          <p>一个键，把通知、红点和未读全部按下。接下来的 25 分钟只属于这一件事。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 工作流 ===== -->
+  <section class="sec flow" id="flow">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">How it works</span>
+        <h2>三步，从混乱到清楚。</h2>
+        <p class="lead">不需要先学一套方法论。把东西丢进来，剩下的交给它排序。</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <span class="num">01</span>
+          <h3>收进来</h3>
+          <p>想到什么就先扔进收件箱。邮箱转发、快捷键、手机小组件，三个入口，不打断你手上的事。</p>
+        </div>
+        <div class="step reveal">
+          <span class="num">02</span>
+          <h3>排清楚</h3>
+          <p>每天早上花两分钟，把收件箱清空、把今天要做的拖进时间块。冲突会当场提醒你。</p>
+        </div>
+        <div class="step reveal">
+          <span class="num">03</span>
+          <h3>做到底</h3>
+          <p>专注模式锁住当下这一件，做完自动归档并记一笔时间。一周结束，复盘已经生成好了。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 界面展示 ===== -->
+  <section class="sec" id="showcase">
+    <div class="wrap">
+      <div class="showcase-head reveal">
+        <div class="sec-head">
+          <span class="eyebrow">Inside</span>
+          <h2>一个窗口，<br>装下你的一整天。</h2>
+        </div>
+        <div class="tabs" id="tabs">
+          <button class="tab on" data-panel="p1"><span>今天的计划</span></button>
+          <button class="tab" data-panel="p2"><span>项目看板</span></button>
+          <button class="tab" data-panel="p3"><span>周复盘</span></button>
+        </div>
+      </div>
+
+      <div class="panel-box reveal">
+        <!-- 视图 1 -->
+        <div class="panel on" id="p1">
+          <div class="p-head">
+            <h4>12 月 12 日 · 今天</h4>
+            <span>预计 6 小时 20 分 · 已排入 4 / 5</span>
+          </div>
+          <ul class="tasks">
+            <li><span class="check on"></span><span class="t done">整理 Launch 页文案定稿</span><span class="tag green">已归档</span></li>
+            <li><span class="check on"></span><span class="t done">回复设计师的三条评论</span><span class="tag green">已归档</span></li>
+            <li><span class="check"></span><span class="t">写完 Q4 复盘的第一版</span><span class="tag red">14:00 – 15:30</span></li>
+            <li><span class="check"></span><span class="t">和设计过一遍注册流程</span><span class="tag blue">16:30 – 17:00</span></li>
+            <li><span class="check"></span><span class="t">回三封客户邮件</span><span class="tag">20 分钟</span></li>
+          </ul>
+        </div>
+
+        <!-- 视图 2 -->
+        <div class="panel" id="p2">
+          <div class="p-head">
+            <h4>产品重启 · 第 4 周</h4>
+            <span>3 人协作 · 本周完成 11 项</span>
+          </div>
+          <div class="board">
+            <div class="col">
+              <div class="col-title"><span>待开始</span><b>3</b></div>
+              <div class="kcard"><span class="kt">竞品定价结构整理</span><div class="kfoot"><span class="dotc" style="background:#FFC93C"></span><span style="font-size:11px;color:#8B929E">资料</span></div></div>
+              <div class="kcard"><span class="kt">注册流程动效稿</span><div class="kfoot"><span class="dotc" style="background:#FF8FB1"></span><span style="font-size:11px;color:#8B929E">设计</span></div></div>
+            </div>
+            <div class="col">
+              <div class="col-title"><span>进行中</span><b>2</b></div>
+              <div class="kcard"><span class="kt">Landing 页开发</span><div class="kfoot"><span class="dotc" style="background:#2B44FF"></span><span style="font-size:11px;color:#8B929E">前端 · 明天</span></div></div>
+              <div class="kcard"><span class="kt"> onboarding 文案</span><div class="kfoot"><span class="dotc" style="background:#0FB98A"></span><span style="font-size:11px;color:#8B929E">内容 · 周四</span></div></div>
+            </div>
+            <div class="col">
+              <div class="col-title"><span>已完成</span><b>11</b></div>
+              <div class="kcard"><span class="kt">品牌色与字体规范</span><div class="kfoot"><span class="dotc" style="background:#FF5A36"></span><span style="font-size:11px;color:#8B929E">已验收</span></div></div>
+              <div class="kcard"><span class="kt">数据埋点方案</span><div class="kfoot"><span class="dotc" style="background:#0FB98A"></span><span style="font-size:11px;color:#8B929E">已验收</span></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 视图 3 -->
+        <div class="panel" id="p3">
+          <div class="p-head">
+            <h4>第 50 周 · 12 月 8 日 – 12 月 14 日</h4>
+            <span>专注 14 小时 05 分 · 比上周 +18%</span>
+          </div>
+          <div class="chart">
+            <div class="bcol"><i style="height:46%"></i><em>周一</em></div>
+            <div class="bcol"><i style="height:68%"></i><em>周二</em></div>
+            <div class="bcol"><i style="height:54%"></i><em>周三</em></div>
+            <div class="bcol hi"><i style="height:92%"></i><em>周四</em></div>
+            <div class="bcol"><i style="height:72%"></i><em>周五</em></div>
+            <div class="bcol"><i style="height:22%"></i><em>周六</em></div>
+            <div class="bcol"><i style="height:12%"></i><em>周日</em></div>
+          </div>
+          <div class="chart-foot">
+            <span class="cf">完成率<b>78%</b></span>
+            <span class="cf">平均专注时长<b>2h 12m</b></span>
+            <span class="cf">被打断次数<b>6 次</b></span>
+            <span class="cf">最清醒的时段<b>09:00 – 11:00</b></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 定价 ===== -->
+  <section class="sec pricing" id="pricing">
+    <div class="wrap">
+      <div class="price-head reveal">
+        <div class="sec-head">
+          <span class="eyebrow">Pricing</span>
+          <h2>先免费用，<br>觉得值再付。</h2>
+        </div>
+        <div class="bill-toggle" id="billToggle">
+          <button class="on" data-bill="m"><span>月付</span></button>
+          <button data-bill="y"><span>年付</span><span class="save">省 32%</span></button>
+        </div>
+      </div>
+
+      <div class="plans">
+        <div class="plan reveal">
+          <span class="pname">个人版</span>
+          <span class="pdesc">够了，如果你只是想把事做完</span>
+          <div class="price">
+            <span class="cur">¥</span><span class="num">0</span><span class="per">永久</span>
+          </div>
+          <span class="bill-note">无需信用卡</span>
+          <ul>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>无限任务与笔记</span></li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>3 个项目</span></li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>日历双向同步</span></li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>全平台客户端</span></li>
+          </ul>
+          <a class="btn btn-ghost btn-block" href="#top"><span>开始使用</span></a>
+        </div>
+
+        <div class="plan hi reveal">
+          <span class="flag">最受欢迎</span>
+          <span class="pname">Pro</span>
+          <span class="pdesc">给每天都在赶事的人</span>
+          <div class="price">
+            <span class="cur">¥</span><span class="num" data-m="28" data-y="19">28</span><span class="per">/ 月</span>
+          </div>
+          <span class="bill-note" data-m="按月付费，随时取消" data-y="按年付费 ¥228，立省 32%">按月付费，随时取消</span>
+          <ul>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>个人版全部功能</span></li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>无限项目与时间块</span></li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>智能排程与冲突提醒</span></li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>会议纪要与转写 60 分钟 / 月</span></li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>自定义专注模式</span></li>
+          </ul>
+          <a class="btn btn-white btn-block" href="#top"><span>免费试用 14 天</span></a>
+        </div>
+
+        <div class="plan reveal">
+          <span class="pname">团队</span>
+          <span class="pdesc">当「到哪了」这个问题消失</span>
+          <div class="price">
+            <span class="cur">¥</span><span class="num" data-m="48" data-y="32">48</span><span class="per">/ 人 / 月</span>
+          </div>
+          <span class="bill-note" data-m="按月付费，最少 3 人" data-y="按年付费 ¥384 / 人，立省 32%">按月付费，最少 3 人</span>
+          <ul>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Pro 全部功能</span></li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>团队看板与进度视图</span></li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>权限管理与共享视图</span></li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>周报自动汇总</span></li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>SSO 与审计日志</span></li>
+          </ul>
+          <a class="btn btn-dark btn-block" href="#top"><span>联系销售</span></a>
+        </div>
+      </div>
+      <p style="margin:26px 0 0;font-size:12.5px;color:#7C838F">所有价格含税。教育与非营利组织五折，写邮件给 hello@flowly.app 即可。</p>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="sec" id="faq">
+    <div class="wrap">
+      <div class="faq-cols">
+        <div class="sec-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>可能想问的。</h2>
+          <p class="lead">没找到答案？直接写信给我们，工作日内两小时回。</p>
+        </div>
+        <div class="faq reveal">
+          <details open>
+            <summary>它能替代我现在的待办应用吗？</summary>
+            <p>大多数情况可以。Flowly 自带任务、日历、笔记和看板，如果你只用一个待办工具，可以整体迁过来。支持从主流工具一键导入，历史数据不会丢。</p>
+          </details>
+          <details>
+            <summary>数据存在哪里？会不会被拿去做训练？</summary>
+            <p>数据加密存储，可选国内或海外节点。你的内容不会用于任何模型训练，团队版还可以设置本地留存策略与导出权限。</p>
+          </details>
+          <details>
+            <summary>离线的时候还能用吗？</summary>
+            <p>可以。桌面端和移动端都有本地缓存，改动会在联网后自动同步；冲突时会保留两个版本让你选，不会静默覆盖。</p>
+          </details>
+          <details>
+            <summary>团队版按人计费，临时成员怎么算？</summary>
+            <p>只对活跃成员计费。访客账号（只能看指定视图）不计费，成员停用后下一个账单周期自动从席位里移除。</p>
+          </details>
+          <details>
+            <summary>可以随时取消吗？</summary>
+            <p>随时取消，当期剩余天数继续可用。取消后账号降级为个人版，数据完整保留，随时可以再升回来。</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 结尾 CTA ===== -->
+  <section class="final">
+    <div class="wrap">
+      <h2>今天就少乱一点。</h2>
+      <p>免费版已经够用很久了。把明天要做的事先丢进去，看看它被排成什么样。</p>
+      <div class="hero-actions">
+        <a class="btn btn-white" href="#top">
+          <span>免费开始使用</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#showcase" style="border-color:rgba(255,255,255,.75);color:#fff"><span>先看演示</span></a>
+      </div>
+      <div class="mini-note">30 秒注册 · 不需要信用卡 · 随时导出全部数据</div>
+    </div>
+  </section>
+</main>
+
+<!-- ===== 页脚 ===== -->
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <a class="brand" href="#top">
+          <span class="mark"><i></i><i></i></span>
+          <span>Flowly</span>
+        </a>
+        <p class="fdesc">把一天的乱，理成一条线。任务、日历、笔记与团队进度，一个窗口。</p>
+      </div>
+      <div>
+        <h5>产品</h5>
+        <ul>
+          <li><a href="#features">功能</a></li>
+          <li><a href="#showcase">界面</a></li>
+          <li><a href="#pricing">定价</a></li>
+          <li><a href="#top">更新日志</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>资源</h5>
+        <ul>
+          <li><a href="#top">使用指南</a></li>
+          <li><a href="#top">模板库</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">API 文档</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>公司</h5>
+        <ul>
+          <li><a href="#top">关于我们</a></li>
+          <li><a href="#top">加入我们</a></li>
+          <li><a href="#top">隐私政策</a></li>
+          <li><a href="#top">服务条款</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 Flowly. 保留所有权利。</span>
+      <span>本页面为演示用着陆页，文案与数据均为示例。</span>
+    </div>
+  </div>
+</footer>
+
+<script src="./script.js"></script>
+</body>
+</html>

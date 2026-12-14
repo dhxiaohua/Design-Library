@@ -1,0 +1,86 @@
+:root{
+  --bg:#120f0a;
+  --panel:#1d1810;
+  --panel-2:#262013;
+  --line:#5a4526;
+  --ink:#f6ecd8;
+  --ink-2:#b6a184;
+  --legend:#ffc63f;
+  --shadow:#090603;
+  --mono:ui-monospace,"Cascadia Code",Consolas,"PingFang SC","Microsoft YaHei",monospace;
+}
+*{box-sizing:border-box;border-radius:0}
+body{
+  margin:0;
+  min-height:100vh;
+  display:grid;
+  place-items:center;
+  padding:40px 16px;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--mono);
+  font-size:14px;
+  line-height:1.7;
+  letter-spacing:.04em;
+  -webkit-font-smoothing:none;
+}
+.stage{width:min(400px,100%)}
+.card{
+  padding:24px;
+  background:var(--panel);
+  border:4px solid var(--legend);
+  box-shadow:inset 0 0 0 2px var(--panel-2),6px 6px 0 var(--shadow);
+}
+.card__top{display:flex;align-items:center;gap:16px}
+.card__icon{
+  display:grid;
+  place-items:center;
+  width:64px;
+  height:64px;
+  flex:none;
+  color:var(--legend);
+  background:#0d0a06;
+  border:2px solid var(--line);
+  box-shadow:inset 0 0 0 2px #241d11;
+}
+.card__icon svg{width:40px;height:40px;fill:currentColor;shape-rendering:crispEdges}
+.card__id{display:flex;flex-direction:column;gap:8px;min-width:0}
+.card__name{margin:0;font-size:19px;font-weight:700;letter-spacing:.04em}
+.card__rarity{
+  align-self:flex-start;
+  padding:2px 10px;
+  font-size:11px;
+  letter-spacing:.16em;
+  color:#120f0a;
+  background:var(--legend);
+}
+.card__no{margin-left:auto;align-self:flex-start;font-size:11px;letter-spacing:.12em;color:var(--ink-2)}
+.card__desc{
+  margin:20px 0 0;
+  padding:16px 0;
+  border-top:2px solid var(--line);
+  border-bottom:2px solid var(--line);
+  font-size:13px;
+  color:var(--ink-2);
+}
+.card__stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0 0;padding:0;list-style:none}
+.card__stats li{display:flex;flex-direction:column;gap:4px;padding:8px 12px;background:var(--panel-2);border:2px solid var(--line)}
+.card__stats span{font-size:11px;letter-spacing:.1em;color:var(--ink-2)}
+.card__stats strong{font-size:16px;color:var(--legend)}
+.card__foot{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:20px}
+.card__where{font-size:12px;color:var(--ink-2)}
+.card__btn{
+  padding:9px 24px;
+  font-family:var(--mono);
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.16em;
+  color:#120f0a;
+  background:var(--legend);
+  border:2px solid var(--legend);
+  box-shadow:3px 3px 0 var(--shadow);
+  cursor:pointer;
+  transition:transform .06s steps(2,end),box-shadow .06s steps(2,end),background .12s steps(2,end);
+}
+.card__btn:active{transform:translate(3px,3px);box-shadow:0 0 0 var(--shadow)}
+.card__btn.is-on{color:var(--legend);background:transparent}

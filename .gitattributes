@@ -1,0 +1,2 @@
+# 运行期组件数据按字节原样入库，避免 Windows 下 CRLF 转换破坏 meta.json 与代码正文的逐字一致校验
+server/data/** -text

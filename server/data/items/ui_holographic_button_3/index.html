@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>色相控制器 · Holographic</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body class="is-flow">
+<main class="stage">
+  <header class="stage__head">
+    <h1>色相控制器</h1>
+    <p>拖动滑块旋转整套渐变，开关与分段器控制动效。</p>
+  </header>
+
+  <section class="panel">
+    <div class="panel__label">色相 HUE</div>
+    <div class="hue" id="hue" role="slider" tabindex="0" aria-label="色相" aria-valuemin="0" aria-valuemax="360" aria-valuenow="190">
+      <span class="hue__fill" id="hueFill"></span>
+      <span class="hue__knob" id="hueKnob"></span>
+    </div>
+    <div class="hue__meta">
+      <span id="hueText">190°</span>
+      <span>拖动或使用左右方向键</span>
+    </div>
+
+    <div class="panel__label">渐变流动 FLOW</div>
+    <div class="switch" id="switch" role="switch" aria-checked="true" tabindex="0">
+      <span class="switch__track"><span class="switch__knob"></span></span>
+      <span class="switch__text" id="switchText">流动：开</span>
+    </div>
+
+    <div class="panel__label">动效 MODE</div>
+    <div class="seg" id="seg">
+      <span class="seg__thumb" id="thumb" aria-hidden="true"></span>
+      <button class="seg__item is-on" type="button" data-mode="flow">流动</button>
+      <button class="seg__item" type="button" data-mode="pulse">脉冲</button>
+      <button class="seg__item" type="button" data-mode="still">静止</button>
+    </div>
+
+    <div class="sample" aria-hidden="true">
+      <span class="sample__block"></span>
+      <span class="sample__block sample__block--2"></span>
+      <span class="sample__block sample__block--3"></span>
+    </div>
+
+    <p class="tip" id="tip">色相 190° · 动效：流动</p>
+  </section>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

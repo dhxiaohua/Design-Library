@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>电台目录 · Signal</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="bar">
+  <span class="bar__brand">DIRECTORY</span>
+  <span class="bar__unit">已收录 128 座电台</span>
+  <span class="bar__right"><span class="bar__tag">CAT-06</span></span>
+</header>
+
+<main class="wrap">
+  <section class="ruler">
+    <div class="ruler__head">
+      <span class="ruler__label">频率刻度</span>
+      <span class="ruler__value">下限 <strong id="minFreq">88.0</strong> MHz</span>
+    </div>
+    <div class="ruler__track" id="track">
+      <span class="ruler__mark" id="mark" style="left:0%"></span>
+    </div>
+    <div class="ruler__scale">
+      <span>88</span><span>100</span><span>112</span><span>124</span><span>136</span><span>148</span><span>160</span>
+    </div>
+  </section>
+
+  <nav class="filters" id="filters" aria-label="类型筛选">
+    <span class="filters__label">类型</span>
+    <button class="filter is-on" type="button" data-kind="all">全部</button>
+    <button class="filter" type="button" data-kind="news">新闻</button>
+    <button class="filter" type="button" data-kind="music">音乐</button>
+    <button class="filter" type="button" data-kind="talk">谈话</button>
+    <button class="filter" type="button" data-kind="weather">气象</button>
+    <span class="filters__count" id="count">显示 8 / 8 座</span>
+  </nav>
+
+  <ul class="grid" id="grid">
+    <li class="station" data-kind="news" data-freq="98.6">
+      <header class="station__head"><span class="station__freq">98.6</span><span class="station__band">FM</span></header>
+      <h2 class="station__name">城市晨间新闻</h2>
+      <div class="station__bars"><i style="--h:82%"></i><i style="--h:64%"></i><i style="--h:90%"></i><i style="--h:46%"></i><i style="--h:70%"></i></div>
+      <footer class="station__foot"><span>24 小时播音</span><i class="lamp lamp--green"></i></footer>
+    </li>
+    <li class="station" data-kind="music" data-freq="101.9">
+      <header class="station__head"><span class="station__freq">101.9</span><span class="station__band">FM</span></header>
+      <h2 class="station__name">海岸人民广播</h2>
+      <div class="station__bars"><i style="--h:56%"></i><i style="--h:78%"></i><i style="--h:62%"></i><i style="--h:88%"></i><i style="--h:52%"></i></div>
+      <footer class="station__foot"><span>立体声播音</span><i class="lamp lamp--green"></i></footer>
+    </li>
+    <li class="station" data-kind="talk" data-freq="104.3">
+      <header class="station__head"><span class="station__freq">104.3</span><span class="station__band">FM</span></header>
+      <h2 class="station__name">深夜谈话室</h2>
+      <div class="station__bars"><i style="--h:34%"></i><i style="--h:48%"></i><i style="--h:30%"></i><i style="--h:56%"></i><i style="--h:40%"></i></div>
+      <footer class="station__foot"><span>23:00 — 04:00</span><i class="lamp lamp--amber"></i></footer>
+    </li>
+    <li class="station" data-kind="weather" data-freq="112.5">
+      <header class="station__head"><span class="station__freq">112.5</span><span class="station__band">AM</span></header>
+      <h2 class="station__name">沿海气象台</h2>
+      <div class="station__bars"><i style="--h:94%"></i><i style="--h:88%"></i><i style="--h:96%"></i><i style="--h:84%"></i><i style="--h:92%"></i></div>
+      <footer class="station__foot"><span>每三小时一次</span><i class="lamp lamp--green"></i></footer>
+    </li>
+    <li class="station" data-kind="news" data-freq="118.7">
+      <header class="station__head"><span class="station__freq">118.7</span><span class="station__band">VHF</span></header>
+      <h2 class="station__name">塔台调度频段</h2>
+      <div class="station__bars"><i style="--h:72%"></i><i style="--h:66%"></i><i style="--h:80%"></i><i style="--h:58%"></i><i style="--h:74%"></i></div>
+      <footer class="station__foot"><span>航空移动业务</span><i class="lamp lamp--green"></i></footer>
+    </li>
+    <li class="station" data-kind="music" data-freq="126.4">
+      <header class="station__head"><span class="station__freq">126.4</span><span class="station__band">FM</span></header>
+      <h2 class="station__name">山谷轻音乐</h2>
+      <div class="station__bars"><i style="--h:44%"></i><i style="--h:52%"></i><i style="--h:38%"></i><i style="--h:60%"></i><i style="--h:46%"></i></div>
+      <footer class="station__foot"><span>低发射功率</span><i class="lamp lamp--amber"></i></footer>
+    </li>
+    <li class="station" data-kind="talk" data-freq="139.2">
+      <header class="station__head"><span class="station__freq">139.2</span><span class="station__band">FM</span></header>
+      <h2 class="station__name">城郊班车电台</h2>
+      <div class="station__bars"><i style="--h:68%"></i><i style="--h:54%"></i><i style="--h:72%"></i><i style="--h:50%"></i><i style="--h:64%"></i></div>
+      <footer class="station__foot"><span>路况播报</span><i class="lamp lamp--green"></i></footer>
+    </li>
+    <li class="station" data-kind="weather" data-freq="151.8">
+      <header class="station__head"><span class="station__freq">151.8</span><span class="station__band">AM</span></header>
+      <h2 class="station__name">山区预警频段</h2>
+      <div class="station__bars"><i style="--h:86%"></i><i style="--h:74%"></i><i style="--h:92%"></i><i style="--h:68%"></i><i style="--h:80%"></i></div>
+      <footer class="station__foot"><span>应急优先</span><i class="lamp lamp--red"></i></footer>
+    </li>
+  </ul>
+
+  <p class="empty" id="empty" hidden>当前条件下没有匹配的电台</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

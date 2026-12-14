@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NEONGRID — 赛博朋克 UI 组件库</title>
+<meta name="description" content="NEONGRID 是为深色未来主义界面打造的开源 UI 组件库：420+ 可组合组件、12 套霓虹皮肤、完整动效与数据可视化规范。" />
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Orbitron:wght@600;700;900&family=Rajdhani:wght@500;600;700&family=Noto+Sans+SC:wght@300;400;500;700;900&family=JetBrains+Mono:wght@400;700&display=swap" />
+<link rel="stylesheet" href="./style.css">
+</head>
+<body id="top">
+
+<div class="fx" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<nav class="nav" id="nav">
+  <a class="logo" href="#top">
+    <span class="logo-mark">◈</span>
+    <span class="logo-text">NEON<b>GRID</b></span>
+    <span class="logo-tag">v3.0</span>
+  </a>
+  <div class="nav-links">
+    <a href="#features">组件</a>
+    <a href="#lab">实验室</a>
+    <a href="#flow">接入</a>
+    <a href="#cta">定价</a>
+  </div>
+  <div class="nav-actions">
+    <a class="nav-gh" href="#cta">GITHUB ↗</a>
+    <a class="btn btn-sm" href="#cta"><span>进入控制台</span></a>
+  </div>
+</nav>
+
+<main class="site">
+
+  <!-- ===== 首屏 ===== -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow"><i></i><span>SYSTEM ONLINE · SCI-FI UI LIBRARY</span></span>
+          <h1>
+            <span class="line glitch" data-text="构建下一代">构建下一代</span>
+            <span class="line grad">赛博界面</span>
+          </h1>
+          <p class="hero-sub">
+            NEONGRID 是为<strong>深色未来主义界面</strong>打造的开源组件库。420+ 可组合组件、12 套霓虹皮肤，
+            以及一整套运动与数据可视化规范——复制、粘贴、上线。
+          </p>
+          <div class="hero-cta">
+            <a class="btn" href="#lab"><span>打开组件实验室</span></a>
+            <a class="btn btn-ghost" href="#features"><span>浏览全部模块 →</span></a>
+          </div>
+          <div class="hero-meta">
+            <div><b>420<i>+</i></b><span>组件</span></div>
+            <div><b>12</b><span>霓虹主题</span></div>
+            <div><b>0<i>kb</i></b><span>运行时依赖</span></div>
+            <div><b>MIT</b><span>开源协议</span></div>
+          </div>
+        </div>
+
+        <div class="console-wrap">
+          <div class="console">
+            <div class="console-bar">
+              <span>NEURAL // MONITOR</span>
+              <div class="dots"><i></i><i></i><i></i></div>
+            </div>
+            <div class="console-grid">
+              <div class="radar">
+                <svg viewBox="0 0 200 200" role="img" aria-label="系统雷达扫描示意图">
+                  <defs>
+                    <linearGradient id="sweepGrad" x1="0" y1="1" x2="1" y2="0">
+                      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0" />
+                      <stop offset="100%" stop-color="#00f0ff" stop-opacity=".45" />
+                    </linearGradient>
+                  </defs>
+                  <circle cx="100" cy="100" r="88" fill="none" stroke="rgba(0,240,255,.22)" />
+                  <circle cx="100" cy="100" r="62" fill="none" stroke="rgba(0,240,255,.14)" />
+                  <circle cx="100" cy="100" r="36" fill="none" stroke="rgba(0,240,255,.12)" />
+                  <line x1="12" y1="100" x2="188" y2="100" stroke="rgba(0,240,255,.12)" />
+                  <line x1="100" y1="12" x2="100" y2="188" stroke="rgba(0,240,255,.12)" />
+                  <g class="sweep">
+                    <path d="M100 100 L100 12 A88 88 0 0 1 163 42 Z" fill="url(#sweepGrad)" />
+                  </g>
+                  <circle cx="142" cy="72" r="3" fill="#ff2d78" />
+                  <circle cx="72" cy="132" r="2.5" fill="#00f0ff" />
+                  <circle cx="128" cy="140" r="2" fill="#8a5cff" />
+                </svg>
+                <div class="radar-read"><b>98.6</b><span>SYNC RATE</span></div>
+              </div>
+              <div class="bars">
+                <div class="bar"><i style="--h:58%;--d:0s"></i><span>UI</span></div>
+                <div class="bar"><i style="--h:86%;--d:.25s"></i><span>FX</span></div>
+                <div class="bar"><i style="--h:44%;--d:.5s"></i><span>VIZ</span></div>
+                <div class="bar"><i style="--h:74%;--d:.75s"></i><span>AX</span></div>
+              </div>
+              <div class="console-foot">
+                <div class="cf-left">
+                  <button class="switch is-on" id="hudSwitch" type="button" aria-pressed="true" aria-label="切换扫描模式"><i></i></button>
+                  <span>SCAN MODE</span>
+                </div>
+                <div class="cf-right">
+                  <span>RENDER</span>
+                  <div class="meter"><i></i></div>
+                  <span>87%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 跑马灯 ===== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <div>
+        <span>玻璃面板</span><b>✦</b><span>NEON GLOW</span><b>✦</b><span>数据可视化</span><b>✦</b>
+        <span>GLITCH FX</span><b>✦</b><span>HUD 布局</span><b>✦</b><span>DARK FIRST</span><b>✦</b>
+        <span>零依赖</span><b>✦</b><span>SVG CHARTS</span><b>✦</b>
+      </div>
+      <div>
+        <span>玻璃面板</span><b>✦</b><span>NEON GLOW</span><b>✦</b><span>数据可视化</span><b>✦</b>
+        <span>GLITCH FX</span><b>✦</b><span>HUD 布局</span><b>✦</b><span>DARK FIRST</span><b>✦</b>
+        <span>零依赖</span><b>✦</b><span>SVG CHARTS</span><b>✦</b>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== 核心模块 ===== -->
+  <section class="sec-pad" id="features">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-idx">/ 01 — MODULES</span>
+        <h2>六个模块，一套<em>暗色语言</em></h2>
+        <p>每个组件都从同一组设计令牌出发：间距、发光半径、网格对齐。拼起来自成一体的系统，拆开来各自可用。</p>
+      </div>
+
+      <div class="feat-grid">
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+          </div>
+          <h3>原子级组件</h3>
+          <p>420+ 可组合单元，覆盖表单、导航、弹层、图表与布局容器，全部按 4px 网格对齐。</p>
+          <span class="card-tag">CORE / 420</span>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l7 4"/></svg>
+          </div>
+          <h3>一键换肤</h3>
+          <p>12 套霓虹主题全部基于 CSS 变量，改三个色值就能让整站从青蓝切到品红。</p>
+          <span class="card-tag">THEME / 12</span>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></svg>
+          </div>
+          <h3>运动系统</h3>
+          <p>32 组预设动效：扫描线推进、故障抖动、数据流、能量充能，节奏统一在 240ms 基频。</p>
+          <span class="card-tag">MOTION / 32</span>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 20V10M9 20V4M15 20v-7M21 20V7"/></svg>
+          </div>
+          <h3>图表矩阵</h3>
+          <p>雷达、波形、热力图、能量条，全部纯 SVG 手绘，无图表库，首屏体积几乎不变。</p>
+          <span class="card-tag">VIZ / SVG</span>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="20" height="16" rx="1"/><path d="m6 9 3 3-3 3M12 15h6"/></svg>
+          </div>
+          <h3>代码即文档</h3>
+          <p>每个示例都可直接复制，标注了状态、变体与键盘行为，粘进项目就能跑。</p>
+          <span class="card-tag">DX / COPY</span>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2 4 6v6c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6l-8-4Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+          </div>
+          <h3>无障碍 &amp; 响应式</h3>
+          <p>键盘全通路、对比度达 AA、屏幕阅读器友好；移动端网格自动从四栏坍缩为单栏。</p>
+          <span class="card-tag">A11Y / AA</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 组件实验室 ===== -->
+  <section class="sec-pad" id="lab" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-idx">/ 02 — LIVE COMPONENTS</span>
+        <h2>直接上手，<em>不用先读文档</em></h2>
+        <p>下面全部是可交互的真实组件——切标签、拨开关、拖滑块，感受一下发光阈值和触感。</p>
+      </div>
+
+      <div class="lab reveal">
+        <div class="lab-tabs" role="tablist" aria-label="组件分类">
+          <button class="tab is-active" type="button" role="tab" data-tab="btn" aria-selected="true"><i>01</i>按钮</button>
+          <button class="tab" type="button" role="tab" data-tab="ctrl" aria-selected="false"><i>02</i>控件</button>
+          <button class="tab" type="button" role="tab" data-tab="viz" aria-selected="false"><i>03</i>图表</button>
+          <button class="tab" type="button" role="tab" data-tab="panel" aria-selected="false"><i>04</i>面板</button>
+        </div>
+        <div class="lab-body">
+
+          <!-- 按钮 -->
+          <div class="panel is-active" data-panel="btn">
+            <p class="lab-note">// BUTTON · 3 VARIANTS · HOVER TO CHARGE</p>
+            <div class="row">
+              <button class="btn" type="button"><span>初始化协议</span></button>
+              <button class="btn btn-ghost" type="button"><span>查看源码</span></button>
+              <button class="icon-btn" type="button" aria-label="电源">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v9"/><path d="M6.5 7a8 8 0 1 0 11 0"/></svg>
+              </button>
+              <button class="icon-btn" type="button" aria-label="设置">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3.2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg>
+              </button>
+            </div>
+            <div class="row">
+              <span class="chip"><i></i>STABLE</span>
+              <span class="chip"><i></i>48PX TOUCH</span>
+              <span class="chip hot"><i></i>BETA · 4 变体</span>
+            </div>
+          </div>
+
+          <!-- 控件 -->
+          <div class="panel" data-panel="ctrl">
+            <p class="lab-note">// CONTROLS · SWITCH · SLIDER · CHECK</p>
+            <div class="row">
+              <button class="switch is-on" type="button" aria-pressed="true" data-switch aria-label="切换霓虹描边"><i></i></button>
+              <span class="chip">霓虹描边</span>
+              <button class="switch" type="button" aria-pressed="false" data-switch aria-label="切换扫描线"><i></i></button>
+              <span class="chip">扫描线叠加</span>
+            </div>
+            <div class="row">
+              <label class="ctrl">
+                <span>GLOW</span>
+                <input type="range" min="0" max="100" value="72" id="glowRange" />
+                <span class="val" id="glowVal">72</span>
+              </label>
+              <label class="ctrl">
+                <span>GRID</span>
+                <input type="range" min="8" max="96" value="28" id="gridRange" />
+                <span class="val" id="gridVal">28</span>
+              </label>
+            </div>
+            <div class="row">
+              <span class="chip"><i></i>README · 状态完整</span>
+              <span class="chip"><i></i>键盘可达</span>
+            </div>
+          </div>
+
+          <!-- 图表 -->
+          <div class="panel" data-panel="viz">
+            <p class="lab-note">// DATA VIZ · PURE SVG · NO LIBRARY</p>
+            <div class="lab-cols">
+              <div class="chartbox">
+                <div class="cap"><b>THROUGHPUT / 7D</b><span>+38.4%</span></div>
+                <svg viewBox="0 0 320 120" role="img" aria-label="七日吞吐量柱状图">
+                  <g stroke="rgba(0,240,255,.12)">
+                    <line x1="0" y1="100" x2="320" y2="100" />
+                    <line x1="0" y1="66" x2="320" y2="66" />
+                    <line x1="0" y1="32" x2="320" y2="32" />
+                  </g>
+                  <g fill="rgba(0,240,255,.75)">
+                    <rect x="14" y="62" width="22" height="38" />
+                    <rect x="58" y="44" width="22" height="56" />
+                    <rect x="102" y="70" width="22" height="30" />
+                    <rect x="146" y="30" width="22" height="70" />
+                    <rect x="190" y="48" width="22" height="52" />
+                    <rect x="234" y="20" width="22" height="80" fill="#ff2d78" />
+                    <rect x="278" y="36" width="22" height="64" />
+                  </g>
+                </svg>
+              </div>
+              <div class="chartbox">
+                <div class="cap"><b>LOAD</b><span>64%</span></div>
+                <svg viewBox="0 0 120 120" role="img" aria-label="负载环形图">
+                  <circle cx="60" cy="60" r="44" fill="none" stroke="rgba(0,240,255,.14)" stroke-width="10" />
+                  <circle cx="60" cy="60" r="44" fill="none" stroke="#00f0ff" stroke-width="10"
+                          stroke-dasharray="177 277" stroke-linecap="butt" transform="rotate(-90 60 60)" />
+                  <text x="60" y="58" text-anchor="middle" fill="#eafcff" font-family="Orbitron,sans-serif" font-size="18">64</text>
+                  <text x="60" y="74" text-anchor="middle" fill="#5d7a93" font-family="JetBrains Mono,monospace" font-size="8">PERCENT</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- 面板 -->
+          <div class="panel" data-panel="panel">
+            <p class="lab-note">// HUD PANEL · CORNER BRACKETS · STATUS ROWS</p>
+            <div class="hud-card">
+              <div class="hud-head"><b>NODE // SHANGHAI-07</b><span>● LIVE</span></div>
+              <div class="hud-line"><span>UPTIME</span><b>412d 07h</b></div>
+              <div class="hud-line"><span>COMPONENTS</span><b>420 / 420</b></div>
+              <div class="hud-line"><span>LATENCY</span><b>11.4 ms</b></div>
+              <div class="alert"><span>⚠</span><span>检测到 2 个组件使用了已弃用的令牌命名</span></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 数据带 ===== -->
+  <section class="band">
+    <div class="wrap" style="padding-left:0;padding-right:0">
+      <div class="band-grid">
+        <div class="band-item"><b data-count="420">0</b><span>组件</span></div>
+        <div class="band-item"><b data-count="12">0</b><span>霓虹主题</span></div>
+        <div class="band-item"><b data-count="26">0</b><span>千次下载</span></div>
+        <div class="band-item"><b data-count="99">0</b><span>Lighthouse</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 接入流程 ===== -->
+  <section class="sec-pad" id="flow">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-idx">/ 03 — GET STARTED</span>
+        <h2>三步，从空白到<em>上线</em></h2>
+        <p>不锁框架、不接管你的样式表。NEONGRID 只提供令牌与组件，剩下的是你的设计判断。</p>
+      </div>
+
+      <div class="flow">
+        <article class="step reveal">
+          <div class="step-n">01</div>
+          <h3>安装</h3>
+          <p>一条命令拉取全部组件与设计令牌，也可以只挑单个组件按需引入。</p>
+          <div class="code"><b>$</b> npm i @neongrid/ui</div>
+        </article>
+        <article class="step reveal">
+          <div class="step-n">02</div>
+          <h3>拼装</h3>
+          <p>改写三个主题变量，把默认的青色系统换成你的品牌色，网格与发光自动跟随。</p>
+          <div class="code"><span class="cm">/* theme.css */</span><br /><b>--ng-accent:</b> #00f0ff;</div>
+        </article>
+        <article class="step reveal">
+          <div class="step-n">03</div>
+          <h3>上线</h3>
+          <p>产物是纯 CSS 与原生标记，构建后体积不增加，直接推到你的静态托管。</p>
+          <div class="code"><b>$</b> npm run build <span class="cm">→ 0 kb runtime</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="sec-pad" id="cta" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta reveal">
+        <div class="cta-inner">
+          <div>
+            <span class="sec-idx">/ 04 — ACCESS</span>
+            <h2>把你的下一个界面<br />交给<em>夜间模式</em></h2>
+            <p>核心组件永久免费（MIT）。专业版解锁 Figma 组件库、12 套主题源文件与优先支持。</p>
+            <div class="row">
+              <a class="btn" href="#top"><span>免费开始</span></a>
+              <a class="btn btn-ghost" href="#features"><span>查看许可 →</span></a>
+            </div>
+          </div>
+          <div class="term" aria-hidden="true">
+            <div class="t-bar"><i></i><i></i><i></i></div>
+            <div class="tl"><span class="cmd">$ npx neongrid init</span></div>
+            <div class="tl"><span class="ok">✓</span> 设计令牌已连接</div>
+            <div class="tl"><span class="ok">✓</span> 420 个组件就绪</div>
+            <div class="tl"><span class="ok">✓</span> 主题：CYAN_CORE</div>
+            <div class="tl"><span class="cmd">&gt; 等待你的第一个界面</span> <span class="cur"></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 页脚 ===== -->
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <a class="logo" href="#top">
+            <span class="logo-mark">◈</span>
+            <span class="logo-text">NEON<b>GRID</b></span>
+          </a>
+          <p>为深色未来主义界面打造的开源 UI 组件库。由一群界面原教旨主义者维护。</p>
+        </div>
+        <div class="foot-col">
+          <h4>产品</h4>
+          <a href="#features">组件库</a>
+          <a href="#lab">实验室</a>
+          <a href="#cta">主题商店</a>
+          <a href="#flow">更新日志</a>
+        </div>
+        <div class="foot-col">
+          <h4>资源</h4>
+          <a href="#features">文档</a>
+          <a href="#lab">示例</a>
+          <a href="#cta">Figma 文件</a>
+          <a href="#cta">许可条款</a>
+        </div>
+        <div class="foot-col">
+          <h4>社区</h4>
+          <a href="#cta">GitHub</a>
+          <a href="#cta">Discord</a>
+          <a href="#cta">设计周报</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© 2026 NEONGRID — ALL SYSTEMS NOMINAL</span>
+        <span>BUILT IN THE DARK · UTC+8</span>
+      </div>
+    </div>
+  </footer>
+
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

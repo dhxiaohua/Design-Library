@@ -1,0 +1,21 @@
+{
+  "id": "ui_quiet_button_1",
+  "name": "安静 · 四态按钮",
+  "description": "主按钮组：纯文字、细描边、浅底与禁用四态并排，圆角几乎归零，点击后只换一行小字反馈。",
+  "category": "button",
+  "subCategoryId": "sc_b_primary",
+  "tags": [
+    "quiet",
+    "button",
+    "primary",
+    "states"
+  ],
+  "files": {
+    "html": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n<title>四态按钮 · 安静</title>\n<link rel=\"stylesheet\" href=\"./style.css\" />\n</head>\n<body>\n<main class=\"stage\">\n  <div class=\"row\">\n    <button class=\"btn btn--text\" type=\"button\" data-name=\"继续\">继续</button>\n    <button class=\"btn btn--line\" type=\"button\" data-name=\"重新开始\">重新开始</button>\n    <button class=\"btn btn--soft\" type=\"button\" data-name=\"保存\">保存</button>\n    <button class=\"btn btn--line\" type=\"button\" data-name=\"暂不可用\" disabled>暂不可用</button>\n  </div>\n  <p class=\"hint\" id=\"hint\">点击任一按钮查看状态</p>\n</main>\n\n<script src=\"./script.js\"></script>\n</body>\n</html>",
+    "css": ":root{\n  --paper:#faf9f6;\n  --soft:#f1efe9;\n  --line:#eceae4;\n  --ink:#33312e;\n  --ink-2:#6d6a63;\n  --ink-3:#9b978e;\n  --accent:#8ba6ae;\n  --sans:-apple-system,\"Segoe UI\",\"PingFang SC\",\"Microsoft YaHei\",sans-serif;\n  --mono:ui-monospace,\"Cascadia Code\",Consolas,monospace;\n}\n*{box-sizing:border-box}\nbody{\n  margin:0;\n  min-height:100vh;\n  display:grid;\n  place-items:center;\n  padding:48px 24px;\n  background:var(--paper);\n  color:var(--ink);\n  font-family:var(--sans);\n  -webkit-font-smoothing:antialiased;\n}\n.stage{width:min(560px,100%)}\n.row{\n  display:flex;\n  flex-wrap:wrap;\n  align-items:center;\n  gap:14px 18px;\n  padding-bottom:34px;\n  border-bottom:1px solid var(--line);\n}\n.btn{\n  padding:11px 22px;\n  font-family:inherit;\n  font-size:14px;\n  letter-spacing:.08em;\n  color:var(--ink);\n  background:transparent;\n  border:1px solid transparent;\n  border-radius:1px;\n  cursor:pointer;\n  transition:color .35s ease,background .35s ease,border-color .35s ease;\n}\n.btn--text{\n  padding:11px 2px;\n  color:var(--ink-2);\n  border-bottom:1px solid var(--line);\n}\n.btn--text:hover{color:var(--ink);border-bottom-color:var(--accent)}\n.btn--line{color:var(--ink-2);border-color:var(--line)}\n.btn--line:hover{color:var(--ink);border-color:var(--ink-3);background:var(--soft)}\n.btn--soft{color:var(--ink);background:var(--soft);border-color:var(--soft)}\n.btn--soft:hover{background:#eae7df}\n.btn:disabled{color:var(--ink-3);background:transparent;border-color:var(--line);cursor:not-allowed}\n.hint{\n  margin:26px 0 0;\n  font-size:12px;\n  letter-spacing:.12em;\n  color:var(--ink-3);\n  transition:color .35s ease;\n}\n.hint.is-on{color:var(--accent)}\n@media (max-width:520px){\n  .btn{width:100%}\n  .btn--text{width:auto}\n}",
+    "js": "/* 点击后给出一行轻反馈 */\n(function () {\n  var hint = document.getElementById('hint');\n  var timer = null;\n\n  document.querySelectorAll('.btn').forEach(function (btn) {\n    if (btn.disabled) { return; }\n    btn.addEventListener('click', function () {\n      hint.textContent = '已触发：' + btn.dataset.name;\n      hint.classList.add('is-on');\n      if (timer) { clearTimeout(timer); }\n      timer = setTimeout(function () {\n        hint.classList.remove('is-on');\n      }, 1800);\n    });\n  });\n})();"
+  },
+  "size": 3004,
+  "createdAt": "2026-12-12T07:43:22.539Z",
+  "updatedAt": "2026-12-12T07:43:22.539Z"
+}

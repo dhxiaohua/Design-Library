@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>跨页双栏 · 拾页</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="runhead">
+  <span class="runhead__brand">拾页 · FOLIO</span>
+  <span class="runhead__section">跨页 · SPREAD 18 — 19</span>
+  <span class="runhead__folio">P. 18</span>
+</header>
+
+<main class="spread is-a" id="spread">
+  <section class="cell cell--left">
+    <p class="cell__kicker">手艺 · CRAFT</p>
+    <h1 class="cell__title">两种手艺</h1>
+    <p class="cell__text">
+      一位做旧钟表的师傅和一位修复古籍的修复师，工作的共同点是：都不允许自己成为最后一道工序。
+      他们把时间拆成可以被检查的步骤，再把判断交给下一个人。
+    </p>
+    <p class="cell__text">
+      我们在同一条街上拜访了他们。街道很窄，两个铺面只隔一堵墙，却像是两种完全相反的时间观。
+    </p>
+  </section>
+
+  <section class="cell cell--right">
+    <p class="cell__text">
+      钟表师傅的桌上摆着十七种起子，每一种都有名字。他修完一只表，会把它翻过来，
+      听三秒钟，再交给下一个师傅复检。修复师的动作更安静：纸、浆糊、镊子、一盏斜射的灯。
+    </p>
+    <p class="cell__text">
+      两种手艺都在做同一件事——把「看起来没问题」翻译成「确实没问题」。区别只在于，
+      一种用耳朵，一种用手指。
+    </p>
+  </section>
+
+  <figure class="plate" id="plate">
+    <svg class="plate__art" viewBox="0 0 640 250" aria-label="图版：城南街区的走访底图">
+      <rect class="plate__field" x="0" y="0" width="640" height="250" />
+      <g class="plate__lines">
+        <path d="M0 62h640M0 125h640M0 188h640" />
+        <path d="M128 0v250M266 0v250M404 0v250M542 0v250" />
+      </g>
+      <g class="plate__blocks">
+        <rect x="14" y="14" width="96" height="30" />
+        <rect x="146" y="78" width="104" height="30" />
+        <rect x="288" y="14" width="98" height="30" />
+        <rect x="420" y="142" width="108" height="30" />
+      </g>
+      <circle class="plate__sun" cx="566" cy="62" r="27" />
+      <path class="plate__route" d="M0 212 C120 190 200 232 320 210 S520 168 640 190" />
+    </svg>
+    <figcaption class="plate__cap">
+      <span class="plate__cap-no">图 01</span>
+      城南街区的走访底图：两间铺面之间隔着一堵墙，步行一百二十步。
+    </figcaption>
+  </figure>
+
+  <aside class="quote">
+    <p class="quote__text">「我不允许自己是最后一道工序。判断要交给别人，这样错的地方才找得出来。」</p>
+    <p class="quote__from">—— 陈守时，五十七岁，钟表修复师</p>
+  </aside>
+</main>
+
+<div class="tools">
+  <button class="tools__btn" id="toggle" type="button">版式：A 型</button>
+  <button class="tools__btn" id="bare" type="button">图版：带图注</button>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>

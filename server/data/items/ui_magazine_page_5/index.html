@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>人物访谈 · 拾页</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="head">
+  <span class="head__kicker">人物 · INTERVIEW</span>
+  <h1 class="head__title">把一条街画成地图的人</h1>
+  <span class="head__issue">对话 / 周砚 · 2026 冬季号</span>
+</header>
+
+<main class="interview">
+  <figure class="portrait">
+    <svg class="portrait__art" viewBox="0 0 300 380" aria-label="受访者肖像速写">
+      <rect class="portrait__bg" x="0" y="0" width="300" height="380" />
+      <g class="portrait__lines">
+        <path d="M0 44h300M0 88h300M0 132h300M0 176h300M0 220h300M0 264h300M0 308h300M0 352h300" />
+      </g>
+      <circle class="portrait__head" cx="150" cy="140" r="60" />
+      <path class="portrait__body" d="M38 380c0-70 50-116 112-116s112 46 112 116z" />
+    </svg>
+    <figcaption class="portrait__cap">受访者 · 沈默，街头速写作者</figcaption>
+  </figure>
+
+  <div class="qa" id="qa">
+    <article class="qa__item">
+      <button class="qa__q" type="button"><span class="qa__mark">问</span>你是怎么开始画这条街的？</button>
+      <div class="qa__a">
+        <p>
+          起初只是因为画不下整条街。一条街从这头走到那头要三十分钟，画完天就黑了，
+          于是我开始只画路口、门牌和早上七点的影子。画了两年，反而比从前更清楚整条街的样子。
+        </p>
+      </div>
+    </article>
+
+    <article class="qa__item">
+      <button class="qa__q" type="button"><span class="qa__mark">问</span>速写和照片的区别在哪里？</button>
+      <div class="qa__a">
+        <p>
+          照片替你记住，速写替你判断。拍照的时候我在选构图，画的时候我在选意义——
+          哪一扇门是开着的，哪棵树被自行车挡住了。画完的那张纸上，有一半是我当时没看见的东西。
+        </p>
+      </div>
+    </article>
+
+    <article class="qa__item">
+      <button class="qa__q" type="button"><span class="qa__mark">问</span>这些画最后会用在哪里？</button>
+      <div class="qa__a">
+        <p>
+          一部分进了市政厅的展廊，大部分留在我自己的本子里。本子比画多得多，
+          我把每天路过的时间写在页脚，某天回头翻，才知道哪几周我走得特别慢。
+        </p>
+      </div>
+    </article>
+
+    <button class="qa__all" id="all" type="button">展开全部问答</button>
+  </div>
+
+  <aside class="bio">
+    <h2 class="bio__title">关于作者</h2>
+    <p class="bio__text">
+      沈默，本刊特约作者，长期记录城市边缘的日常。已出版《路口笔记》，
+      现为「慢地图」项目发起人。
+    </p>
+    <dl class="bio__list">
+      <div><dt>常驻</dt><dd>城南</dd></div>
+      <div><dt>本刊期号</dt><dd>第 14 / 24 期</dd></div>
+      <div><dt>联系方式</dt><dd>letters@folio.test</dd></div>
+    </dl>
+  </aside>
+
+  <blockquote class="pull">
+    「我画的从来不是这条街，是我在这条街上度过的那些分钟。」
+  </blockquote>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

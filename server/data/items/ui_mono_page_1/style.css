@@ -1,0 +1,141 @@
+:root{
+  --paper:#f7f8fb;
+  --surface:#ffffff;
+  --line:#e4e7ee;
+  --line-strong:#cbd0db;
+  --ink:#16181f;
+  --ink-2:#4b515f;
+  --ink-3:#8a91a0;
+  --accent:#3b47c9;
+  --accent-soft:#eceefa;
+  --sans:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  --mono:ui-monospace,"Cascadia Code",Consolas,monospace;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:15px;
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+.bar{
+  position:sticky;
+  top:0;
+  z-index:10;
+  display:flex;
+  align-items:center;
+  gap:28px;
+  height:58px;
+  padding:0 32px;
+  background:rgba(247,248,251,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.bar__brand{font-weight:700;letter-spacing:.2em;font-size:14px}
+.bar__nav{display:flex;gap:22px;font-size:14px;color:var(--ink-2)}
+.bar__nav a{color:inherit;text-decoration:none}
+.bar__nav a:hover{color:var(--ink)}
+.bar__search{
+  margin-left:auto;
+  padding:7px 16px;
+  font-family:inherit;
+  font-size:13px;
+  color:var(--ink-2);
+  background:transparent;
+  border:1px solid var(--line-strong);
+  border-radius:3px;
+  cursor:pointer;
+}
+.bar__search:hover{border-color:var(--ink-3);color:var(--ink)}
+.layout{
+  display:grid;
+  grid-template-columns:180px minmax(0,1fr) 150px;
+  gap:48px;
+  max-width:1120px;
+  margin:0 auto;
+  padding:56px 32px 96px;
+}
+.toc{position:sticky;top:90px;align-self:start}
+.toc__label{
+  display:block;
+  margin-bottom:14px;
+  font-size:11px;
+  letter-spacing:.16em;
+  color:var(--ink-3);
+  text-transform:uppercase;
+}
+.toc__list{margin:0;padding:0;list-style:none;counter-reset:toc}
+.toc__list li{counter-increment:toc}
+.toc__list a{
+  display:block;
+  padding:7px 0 7px 26px;
+  font-size:13px;
+  line-height:1.5;
+  color:var(--ink-3);
+  text-decoration:none;
+  border-left:1px solid var(--line);
+  transition:color .15s ease,border-color .15s ease;
+}
+.toc__list a::before{content:"0" counter(toc);margin-right:8px;font-family:var(--mono);font-size:11px;color:var(--line-strong)}
+.toc__list a:hover{color:var(--ink)}
+.toc__list a.is-on{color:var(--accent);border-left:2px solid var(--accent);font-weight:600}
+.toc__list a.is-on::before{color:var(--accent)}
+.doc{min-width:0}
+.doc__head{padding-bottom:36px;border-bottom:1px solid var(--line)}
+.doc__eyebrow{font-size:12px;letter-spacing:.1em;color:var(--ink-3)}
+.doc__title{margin:14px 0 18px;font-size:38px;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+.doc__lead{margin:0;font-size:17px;line-height:1.75;color:var(--ink-2)}
+.doc__meta{
+  display:flex;
+  flex-wrap:wrap;
+  gap:20px;
+  margin-top:26px;
+  font-size:12px;
+  color:var(--ink-3);
+}
+.doc__section{padding-top:44px}
+.doc__section h2{margin:0 0 16px;font-size:22px;font-weight:700;letter-spacing:-.01em}
+.doc__section p{margin:0;color:var(--ink-2)}
+.quote{
+  margin:28px 0 0;
+  padding:4px 0 4px 22px;
+  border-left:2px solid var(--accent);
+  font-size:17px;
+  font-weight:600;
+  color:var(--ink);
+}
+.scale{display:flex;margin-top:26px;border:1px solid var(--line);background:var(--surface)}
+.scale__item{
+  flex:1;
+  height:62px;
+  display:grid;
+  place-items:center;
+  font-family:var(--mono);
+  font-size:11px;
+  color:rgba(0,0,0,.45);
+  background:var(--v);
+}
+.meta{position:sticky;top:90px;align-self:start;display:flex;flex-direction:column;gap:22px}
+.meta__block{display:flex;flex-direction:column;gap:4px}
+.meta__label{font-size:11px;letter-spacing:.12em;color:var(--ink-3)}
+.meta__value{font-family:var(--mono);font-size:19px;font-weight:600}
+.meta__action{
+  padding:9px 0;
+  font-family:inherit;
+  font-size:13px;
+  color:var(--ink-2);
+  background:transparent;
+  border:1px solid var(--line-strong);
+  border-radius:3px;
+  cursor:pointer;
+}
+.meta__action:hover{border-color:var(--ink);color:var(--ink)}
+@media (max-width:980px){
+  .layout{grid-template-columns:minmax(0,1fr);gap:32px;padding:36px 20px 64px}
+  .toc,.meta{position:static}
+  .meta{flex-direction:row;gap:32px;flex-wrap:wrap}
+  .doc__title{font-size:30px}
+}

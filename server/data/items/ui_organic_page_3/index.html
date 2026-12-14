@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>生长记录 · 有机</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav">
+  <span class="nav__brand">生长记录</span>
+  <span class="nav__date">12 月 12 日 · 星期六</span>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="hero__ring">
+      <svg class="ring" viewBox="0 0 160 160" aria-label="目标完成度环形图">
+        <circle class="ring__track" cx="80" cy="80" r="66" />
+        <circle class="ring__bar" id="ringBar" cx="80" cy="80" r="66" />
+      </svg>
+      <div class="hero__center">
+        <strong class="hero__percent" id="percent">78<em>%</em></strong>
+        <span class="hero__caption" id="caption">今日目标完成 78%</span>
+      </div>
+    </div>
+
+    <div class="hero__side">
+      <h1 class="hero__title">今天也慢慢走</h1>
+      <p class="hero__text">
+        不追求一次走完一万步。把今天拆成几段，每段之间坐下来喝口水，
+        这就是这套记录法想说的全部。
+      </p>
+      <div class="seg" id="seg">
+        <span class="seg__thumb" id="thumb" aria-hidden="true"></span>
+        <button class="seg__item is-on" type="button" data-key="day">日</button>
+        <button class="seg__item" type="button" data-key="week">周</button>
+        <button class="seg__item" type="button" data-key="month">月</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="metrics">
+    <article class="metric">
+      <span class="metric__label">步行</span>
+      <strong class="metric__value" id="mSteps">6,820 步</strong>
+      <span class="metric__hint">约 4.9 公里</span>
+    </article>
+    <article class="metric">
+      <span class="metric__label">睡眠</span>
+      <strong class="metric__value" id="mSleep">7 小时 12 分</strong>
+      <span class="metric__hint">深睡 1 小时 40 分</span>
+    </article>
+    <article class="metric">
+      <span class="metric__label">饮水</span>
+      <strong class="metric__value" id="mWater">1.6 L</strong>
+      <span class="metric__hint">建议 2.0 L</span>
+    </article>
+  </section>
+
+  <section class="log">
+    <header class="log__head">
+      <h2 class="log__title">今日记录</h2>
+      <span class="log__hint" id="logHint">共 3 条</span>
+    </header>
+    <ul class="log__list" id="logList">
+      <li class="entry">
+        <span class="entry__time">07:20</span>
+        <span class="entry__what">沿溪谷慢走</span>
+        <span class="entry__tag">步行</span>
+      </li>
+      <li class="entry">
+        <span class="entry__time">12:40</span>
+        <span class="entry__what">午间小睡</span>
+        <span class="entry__tag">睡眠</span>
+      </li>
+      <li class="entry">
+        <span class="entry__time">18:05</span>
+        <span class="entry__what">田埂散步</span>
+        <span class="entry__tag">步行</span>
+      </li>
+    </ul>
+    <p class="log__empty" id="logEmpty" hidden>这个区间还没有记录，去走两步吧</p>
+  </section>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

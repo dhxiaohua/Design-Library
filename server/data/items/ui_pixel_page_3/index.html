@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>道具商店 · Pixel</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="bar">
+  <span class="bar__brand"><i class="bar__mark" aria-hidden="true"></i>ITEM SHOP</span>
+  <span class="bar__gold" id="gold">持有 240 G</span>
+</header>
+
+<main class="wrap">
+  <div class="filters" id="filters">
+    <button class="filter is-on" type="button" data-kind="all">全部</button>
+    <button class="filter" type="button" data-kind="common">普通</button>
+    <button class="filter" type="button" data-kind="rare">稀有</button>
+    <button class="filter" type="button" data-kind="epic">史诗</button>
+    <button class="filter" type="button" data-kind="legend">传说</button>
+    <button class="filter" type="button" data-kind="weapon">武器</button>
+    <button class="filter" type="button" data-kind="potion">消耗品</button>
+  </div>
+
+  <ul class="grid" id="grid">
+    <li class="item item--common" data-kind="common" data-type="weapon" data-price="120" data-name="铁剑" data-desc="一把用旧的铁剑，勉强能砍开史莱姆。">
+      <span class="item__icon">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="7" y="0" width="2" height="2" /><rect x="6" y="2" width="4" height="8" /><rect x="4" y="10" width="8" height="2" /><rect x="7" y="12" width="2" height="4" /></svg>
+      </span>
+      <span class="item__name">铁剑</span>
+      <span class="item__kind">武器</span>
+      <span class="item__price">120 G</span>
+      <button class="item__buy" type="button">购买</button>
+    </li>
+
+    <li class="item item--common" data-kind="common" data-type="potion" data-price="40" data-name="治疗药水" data-desc="苦味的草药水，恢复 20 点生命。">
+      <span class="item__icon">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="7" y="0" width="2" height="2" /><rect x="6" y="2" width="4" height="2" /><rect x="4" y="4" width="8" height="2" /><rect x="3" y="6" width="10" height="8" /><rect x="5" y="14" width="6" height="2" /></svg>
+      </span>
+      <span class="item__name">治疗药水</span>
+      <span class="item__kind">消耗品</span>
+      <span class="item__price">40 G</span>
+      <button class="item__buy" type="button">购买</button>
+    </li>
+
+    <li class="item item--rare" data-kind="rare" data-type="weapon" data-price="880" data-name="秘银盾" data-desc="会发热的银色盾牌，防御 +14。">
+      <span class="item__icon">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="1" width="10" height="2" /><rect x="1" y="3" width="14" height="2" /><rect x="1" y="5" width="14" height="2" /><rect x="2" y="7" width="12" height="2" /><rect x="3" y="9" width="10" height="2" /><rect x="5" y="11" width="6" height="2" /><rect x="7" y="13" width="2" height="2" /></svg>
+      </span>
+      <span class="item__name">秘银盾</span>
+      <span class="item__kind">防具</span>
+      <span class="item__price">880 G</span>
+      <button class="item__buy" type="button">购买</button>
+    </li>
+
+    <li class="item item--rare" data-kind="rare" data-type="potion" data-price="260" data-name="魔力药剂" data-desc="冰蓝色的液体，恢复 30 点魔力。">
+      <span class="item__icon">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="7" y="0" width="2" height="2" /><rect x="6" y="2" width="4" height="2" /><rect x="4" y="4" width="8" height="2" /><rect x="3" y="6" width="10" height="8" /><rect x="5" y="14" width="6" height="2" /></svg>
+      </span>
+      <span class="item__name">魔力药剂</span>
+      <span class="item__kind">消耗品</span>
+      <span class="item__price">260 G</span>
+      <button class="item__buy" type="button">购买</button>
+    </li>
+
+    <li class="item item--epic" data-kind="epic" data-type="weapon" data-price="2400" data-name="黄铜钥" data-desc="锈迹斑斑却从未折断，藏着什么。">
+      <span class="item__icon">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1" y="5" width="8" height="2" /><rect x="1" y="9" width="8" height="2" /><rect x="1" y="5" width="2" height="6" /><rect x="7" y="5" width="2" height="6" /><rect x="9" y="7" width="6" height="2" /><rect x="10" y="9" width="2" height="4" /><rect x="13" y="9" width="2" height="2" /></svg>
+      </span>
+      <span class="item__name">黄铜钥</span>
+      <span class="item__kind">任务道具</span>
+      <span class="item__price">2400 G</span>
+      <button class="item__buy" type="button">购买</button>
+    </li>
+
+    <li class="item item--epic" data-kind="epic" data-type="potion" data-price="3100" data-name="星辉结晶" data-desc="碎裂的星光凝成的一角，永远在发烫。">
+      <span class="item__icon">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="6" y="1" width="4" height="2" /><rect x="4" y="3" width="8" height="2" /><rect x="2" y="5" width="12" height="2" /><rect x="3" y="7" width="10" height="4" /><rect x="5" y="11" width="6" height="4" /></svg>
+      </span>
+      <span class="item__name">星辉结晶</span>
+      <span class="item__kind">素材</span>
+      <span class="item__price">3100 G</span>
+      <button class="item__buy" type="button">购买</button>
+    </li>
+
+    <li class="item item--legend" data-kind="legend" data-type="weapon" data-price="9600" data-name="王之残刃" data-desc="断成两截的传说之剑，锋刃仍然割手。">
+      <span class="item__icon">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="7" y="0" width="2" height="2" /><rect x="6" y="2" width="4" height="8" /><rect x="4" y="10" width="8" height="2" /><rect x="7" y="12" width="2" height="4" /></svg>
+      </span>
+      <span class="item__name">王之残刃</span>
+      <span class="item__kind">传说武器</span>
+      <span class="item__price">9600 G</span>
+      <button class="item__buy" type="button">购买</button>
+    </li>
+
+    <li class="item item--legend" data-kind="legend" data-type="potion" data-price="12800" data-name="古卷残页" data-desc="写满看不懂的符文的羊皮纸。">
+      <span class="item__icon">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="1" width="12" height="2" /><rect x="4" y="3" width="8" height="10" /><rect x="2" y="13" width="12" height="2" /><rect class="cut" x="6" y="6" width="4" height="1" /><rect class="cut" x="6" y="9" width="4" height="1" /></svg>
+      </span>
+      <span class="item__name">古卷残页</span>
+      <span class="item__kind">遗物</span>
+      <span class="item__price">12800 G</span>
+      <button class="item__buy" type="button">购买</button>
+    </li>
+  </ul>
+
+  <p class="empty" id="empty" hidden>该筛选条件下没有可售道具</p>
+</main>
+
+<section class="checkout">
+  <span class="checkout__label">已选 <b id="count">0</b> 件</span>
+  <span class="checkout__sum" id="sum">合计 0 G</span>
+  <button class="checkout__btn" type="button" id="pay">结算</button>
+</section>
+
+<script src="./script.js"></script>
+</body>
+</html>

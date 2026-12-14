@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>会员登记 · Vaporwave</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="nebula" aria-hidden="true">
+  <span class="nebula__blob nebula__blob--a"></span>
+  <span class="nebula__blob nebula__blob--b"></span>
+  <span class="nebula__blob nebula__blob--c"></span>
+  <span class="nebula__star nebula__star--a"></span>
+  <span class="nebula__star nebula__star--b"></span>
+  <span class="nebula__star nebula__star--c"></span>
+</div>
+<div class="scanline" aria-hidden="true"></div>
+
+<main class="stage">
+  <section class="form-card">
+    <header class="form-card__head">
+      <span class="form-card__jp">会員登録</span>
+      <h1 class="form-card__title">加入我们的频道</h1>
+      <p class="form-card__lead">填写以下资料，即可获取完整曲库与每周精选磁带档案。</p>
+    </header>
+
+    <form class="form" id="form" novalidate>
+      <label class="field">
+        <span class="field__label">用户名 <em>NICKNAME</em></span>
+        <input class="field__input" type="text" name="nick" placeholder="night_rider" autocomplete="off" />
+      </label>
+
+      <label class="field">
+        <span class="field__label">电子邮箱 <em>MAIL</em></span>
+        <input class="field__input" type="email" name="mail" placeholder="you@example.com" autocomplete="off" />
+      </label>
+
+      <label class="field">
+        <span class="field__label">密码 <em>PASSWORD</em></span>
+        <input class="field__input" type="password" name="pass" placeholder="至少 8 位" autocomplete="off" />
+      </label>
+
+      <div class="field">
+        <span class="field__label">订阅套餐 <em>PLAN</em></span>
+        <div class="plans" id="plans">
+          <label class="plan"><input type="radio" name="plan" value="磁带邮寄" checked /><span>磁带邮寄</span></label>
+          <label class="plan"><input type="radio" name="plan" value="数字流媒体" /><span>数字流媒体</span></label>
+        </div>
+      </div>
+
+      <p class="error" id="error" hidden>请完整填写用户名与邮箱</p>
+      <p class="ok" id="ok" hidden></p>
+
+      <button class="submit" type="submit">加入频道</button>
+
+      <p class="form__note">提交即表示同意《会员条款》与《隐私说明》。数据仅保存在本地演示中。</p>
+    </form>
+  </section>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

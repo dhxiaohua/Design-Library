@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>雷达监控 · Retro Futurism</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="grid-bg" aria-hidden="true"></div>
+
+<header class="head">
+  <h1 class="head__title">RADAR&nbsp;<span>近距离监视</span></h1>
+  <div class="head__right">
+    <span class="pill pill--live"><i></i>扫描中</span>
+    <span class="pill">RANGE 240 km</span>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="scope" aria-label="雷达扫描范围">
+    <div class="scope__dial">
+      <div class="scope__sweep"></div>
+      <div class="scope__ring scope__ring--1"></div>
+      <div class="scope__ring scope__ring--2"></div>
+      <div class="scope__ring scope__ring--3"></div>
+      <div class="scope__cross scope__cross--v"></div>
+      <div class="scope__cross scope__cross--h"></div>
+      <div class="scope__blip scope__blip--a" data-label="A-17"></div>
+      <div class="scope__blip scope__blip--b" data-label="K-04"></div>
+      <div class="scope__blip scope__blip--c" data-label="M-92"></div>
+      <div class="scope__center"></div>
+    </div>
+    <div class="scope__legend">
+      <span><i class="dot dot--cyan"></i>已识别</span>
+      <span><i class="dot dot--amber"></i>待确认</span>
+      <span><i class="dot dot--violet"></i>友方</span>
+    </div>
+  </section>
+
+  <section class="contacts">
+    <div class="contacts__head">
+      <h2>接触目标</h2>
+      <span class="contacts__count">03</span>
+    </div>
+    <ul class="contacts__list" id="contacts">
+      <li class="contact">
+        <span class="contact__id">A-17</span>
+        <span class="contact__meta">方位 042° · 距离 88 km</span>
+        <span class="level level--warn">待确认</span>
+      </li>
+      <li class="contact">
+        <span class="contact__id">K-04</span>
+        <span class="contact__meta">方位 217° · 距离 143 km</span>
+        <span class="level level--ok">已识别</span>
+      </li>
+      <li class="contact">
+        <span class="contact__id">M-92</span>
+        <span class="contact__meta">方位 311° · 距离 26 km</span>
+        <span class="level level--friend">友方</span>
+      </li>
+    </ul>
+    <div class="contacts__foot">
+      <span>累计接触 1,284</span>
+      <span>本周期 03</span>
+    </div>
+  </section>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>器材目录 · 极简拟物</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="top">
+  <span class="top__brand">纸间器材</span>
+  <span class="top__count" id="count">共 6 件</span>
+</header>
+
+<div class="wrap">
+  <aside class="drawer">
+    <div class="drawer__group">
+      <span class="drawer__label">价格上限</span>
+      <div class="slider">
+        <input class="slider__range" type="range" id="price" min="0" max="100" value="100" />
+        <span class="slider__value" id="priceValue">¥3,000 以内</span>
+      </div>
+    </div>
+
+    <div class="drawer__group">
+      <span class="drawer__label">类型</span>
+      <label class="toggle">
+        <input type="checkbox" data-kind="键盘" checked />
+        <span class="toggle__track"><span class="toggle__cap"></span></span>
+        <span>键盘</span>
+      </label>
+      <label class="toggle">
+        <input type="checkbox" data-kind="鼠标" checked />
+        <span class="toggle__track"><span class="toggle__cap"></span></span>
+        <span>鼠标</span>
+      </label>
+      <label class="toggle">
+        <input type="checkbox" data-kind="音频" checked />
+        <span class="toggle__track"><span class="toggle__cap"></span></span>
+        <span>音频</span>
+      </label>
+    </div>
+
+    <div class="drawer__group">
+      <span class="drawer__label">仅看现货</span>
+      <label class="toggle">
+        <input type="checkbox" id="stock" />
+        <span class="toggle__track"><span class="toggle__cap"></span></span>
+        <span>现货优先</span>
+      </label>
+    </div>
+
+    <button class="drawer__reset" type="button" id="reset">重置筛选</button>
+  </aside>
+
+  <main class="grid" id="grid">
+    <article class="item" data-kind="键盘" data-price="42">
+      <span class="item__kind">键盘</span>
+      <h2 class="item__name">云墨 68 键</h2>
+      <p class="item__desc">静音红轴，铝合金外壳，配重下沉不打滑。</p>
+      <div class="item__foot">
+        <span class="item__price">¥1,280</span>
+        <button class="mini" type="button" data-name="云墨 68 键">加入清单</button>
+      </div>
+    </article>
+
+    <article class="item" data-kind="键盘" data-price="88">
+      <span class="item__kind">键盘</span>
+      <h2 class="item__name">云墨 87 键</h2>
+      <p class="item__desc">带旋钮的客制化版本，喷砂喷漆两种表面可选。</p>
+      <div class="item__foot">
+        <span class="item__price">¥2,080</span>
+        <button class="mini" type="button" data-name="云墨 87 键">加入清单</button>
+      </div>
+    </article>
+
+    <article class="item" data-kind="鼠标" data-price="24">
+      <span class="item__kind">鼠标</span>
+      <h2 class="item__name">素履 轻量版</h2>
+      <p class="item__desc">58 克镁合金外壳，四脚贴地走直线不飘。</p>
+      <div class="item__foot">
+        <span class="item__price">¥720</span>
+        <button class="mini" type="button" data-name="素履 轻量版">加入清单</button>
+      </div>
+    </article>
+
+    <article class="item" data-kind="鼠标" data-price="58">
+      <span class="item__kind">鼠标</span>
+      <h2 class="item__name">素履 无线版</h2>
+      <p class="item__desc">2.4G 与蓝牙双模，续航 90 天，底盖可磁吸拆卸。</p>
+      <div class="item__foot">
+        <span class="item__price">¥1,740</span>
+        <button class="mini" type="button" data-name="素履 无线版">加入清单</button>
+      </div>
+    </article>
+
+    <article class="item" data-kind="音频" data-price="76">
+      <span class="item__kind">音频</span>
+      <h2 class="item__name">回声 便携音箱</h2>
+      <p class="item__desc">被动辐射器设计，户外可用，防水等级 IPX5。</p>
+      <div class="item__foot">
+        <span class="item__price">¥2,280</span>
+        <button class="mini" type="button" data-name="回声 便携音箱">加入清单</button>
+      </div>
+    </article>
+
+    <article class="item" data-kind="音频" data-price="35">
+      <span class="item__kind">音频</span>
+      <h2 class="item__name">回声 桌面支架</h2>
+      <p class="item__desc">实木底座，可仰角 12 度，配合近场摆放更稳。</p>
+      <div class="item__foot">
+        <span class="item__price">¥1,050</span>
+        <button class="mini" type="button" data-name="回声 桌面支架">加入清单</button>
+      </div>
+    </article>
+  </main>
+</div>
+
+<p class="empty" id="empty" hidden>这个条件下暂时没有合适的器材</p>
+
+<script src="./script.js"></script>
+</body>
+</html>

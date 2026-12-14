@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>会员订阅 · 软甜梦幻</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="wash" aria-hidden="true">
+  <span class="wash__blob wash__blob--a"></span>
+  <span class="wash__blob wash__blob--b"></span>
+  <span class="wash__blob wash__blob--c"></span>
+</div>
+
+<main class="wrap">
+  <header class="hero">
+    <span class="hero__eyebrow">慢慢记 · 会员</span>
+    <h1 class="hero__title">给心情留一处更柔软的地方</h1>
+    <p class="hero__text">会员解锁全部声音、无限次回顾与专属的深夜来信。任何一档都可以随时停下来，不勉强，不催促。</p>
+    <div class="cycle" id="cycle">
+      <span class="cycle__thumb" id="thumb" aria-hidden="true"></span>
+      <button class="cycle__btn is-on" type="button" data-cycle="month">按月</button>
+      <button class="cycle__btn" type="button" data-cycle="year">按年</button>
+    </div>
+  </header>
+
+  <div class="pricing">
+    <span class="promo" id="promo">连续 3 个月赠 1 个月</span>
+
+    <article class="plan">
+      <header class="plan__head">
+        <span class="plan__name">初见</span>
+        <span class="plan__price" data-month="18" data-year="168"><b>¥18</b><em>/月</em></span>
+        <p class="plan__desc">刚开始记录，先把习惯养起来。</p>
+      </header>
+      <ul class="plan__list">
+        <li>30 段助眠引导</li>
+        <li>每日心情回顾</li>
+        <li>基础睡眠报告</li>
+      </ul>
+      <button class="btn btn--line" type="button">选择初见</button>
+    </article>
+
+    <article class="plan plan--star">
+      <span class="plan__flag">最受偏爱</span>
+      <header class="plan__head">
+        <span class="plan__name">微光</span>
+        <span class="plan__price" data-month="36" data-year="336"><b>¥36</b><em>/月</em></span>
+        <p class="plan__desc">完整声音库与每周一次回顾信。</p>
+      </header>
+      <ul class="plan__list">
+        <li>全部 240 段声音</li>
+        <li>每周专属回顾信</li>
+        <li>离线下载与多设备同步</li>
+        <li>家人共享 3 个座位</li>
+      </ul>
+      <button class="btn btn--primary" type="button">选择微光</button>
+    </article>
+
+    <article class="plan">
+      <header class="plan__head">
+        <span class="plan__name">长夜</span>
+        <span class="plan__price" data-month="68" data-year="648"><b>¥68</b><em>/月</em></span>
+        <p class="plan__desc">给睡得少、想被好好照顾的你。</p>
+      </header>
+      <ul class="plan__list">
+        <li>微光全部权益</li>
+        <li>一对一助眠咨询</li>
+        <li>定制化呼吸引导</li>
+      </ul>
+      <button class="btn btn--line" type="button">选择长夜</button>
+    </article>
+  </div>
+
+  <p class="picked" id="picked">尚未选择方案</p>
+
+  <ul class="notes">
+    <li>随时可取消，不设自动续费陷阱</li>
+    <li>学生与照护者认证可再减 30%</li>
+    <li>所有价格均含税</li>
+  </ul>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

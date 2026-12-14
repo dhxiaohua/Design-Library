@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>电源键 · Retro Futurism</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="grid-bg" aria-hidden="true"></div>
+
+<section class="board">
+  <header class="board__head">
+    <h1>电源键</h1>
+    <span>图标按钮 · 状态指示</span>
+  </header>
+
+  <div class="keys">
+    <button class="key key--on is-active" type="button" aria-label="电源开关" data-label="电源">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v9" /><path d="M6.5 6.5a8 8 0 1 0 11 0" /></svg>
+      <span class="key__lamp" aria-hidden="true"></span>
+    </button>
+
+    <button class="key" type="button" aria-label="重启" data-label="重启">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6" /><path d="M20 4v5h-5" /></svg>
+      <span class="key__lamp" aria-hidden="true"></span>
+    </button>
+
+    <button class="key" type="button" aria-label="警报" data-label="警报">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 3 19h18L12 4z" /><path d="M12 10v4" /><path d="M12 16.5h.01" /></svg>
+      <span class="key__lamp" aria-hidden="true"></span>
+    </button>
+
+    <button class="key" type="button" aria-label="定位" data-label="定位">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3" /><path d="M12 2v3M12 19v3M2 12h3M19 12h3" /></svg>
+      <span class="key__lamp" aria-hidden="true"></span>
+    </button>
+  </div>
+
+  <p class="hint" id="hint">当前状态：待机</p>
+</section>
+
+<script src="./script.js"></script>
+</body>
+</html>

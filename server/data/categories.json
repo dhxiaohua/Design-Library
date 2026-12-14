@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "sc_p_landing",
+      "category": "page",
+      "name": "落地页",
+      "createdAt": "2026-12-12T06:13:46.471Z"
+    },
+    {
+      "id": "sc_p_content",
+      "category": "page",
+      "name": "内容页",
+      "createdAt": "2026-12-12T06:13:46.473Z"
+    },
+    {
+      "id": "sc_p_app",
+      "category": "page",
+      "name": "应用界面",
+      "createdAt": "2026-12-12T06:13:46.473Z"
+    },
+    {
+      "id": "sc_p_form",
+      "category": "page",
+      "name": "表单页",
+      "createdAt": "2026-12-12T06:13:46.473Z"
+    },
+    {
+      "id": "sc_p_catalog",
+      "category": "page",
+      "name": "目录页",
+      "createdAt": "2026-12-12T06:13:46.473Z"
+    },
+    {
+      "id": "sc_p_showcase",
+      "category": "page",
+      "name": "展示页",
+      "createdAt": "2026-12-12T06:13:46.473Z"
+    },
+    {
+      "id": "sc_p_pricing",
+      "category": "page",
+      "name": "定价页",
+      "createdAt": "2026-12-12T06:13:46.473Z"
+    },
+    {
+      "id": "sc_c_display",
+      "category": "card",
+      "name": "展示卡",
+      "createdAt": "2026-12-12T06:13:46.473Z"
+    },
+    {
+      "id": "sc_c_data",
+      "category": "card",
+      "name": "数据卡",
+      "createdAt": "2026-12-12T06:13:46.473Z"
+    },
+    {
+      "id": "sc_c_action",
+      "category": "card",
+      "name": "操作卡",
+      "createdAt": "2026-12-12T06:13:46.473Z"
+    },
+    {
+      "id": "sc_c_member",
+      "category": "card",
+      "name": "会员卡",
+      "createdAt": "2026-12-12T06:13:46.473Z"
+    },
+    {
+      "id": "sc_b_primary",
+      "category": "button",
+      "name": "主按钮组",
+      "createdAt": "2026-12-12T06:13:46.473Z"
+    },
+    {
+      "id": "sc_b_icon",
+      "category": "button",
+      "name": "图标按钮",
+      "createdAt": "2026-12-12T06:13:46.473Z"
+    },
+    {
+      "id": "sc_b_control",
+      "category": "button",
+      "name": "控制器件",
+      "createdAt": "2026-12-12T06:13:46.473Z"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>睡前放松 · 软甜梦幻</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="sky" aria-hidden="true">
+  <span class="blob blob--a"></span>
+  <span class="blob blob--b"></span>
+  <span class="blob blob--c"></span>
+  <span class="blob blob--d"></span>
+  <span class="dust dust--1"></span>
+  <span class="dust dust--2"></span>
+  <span class="dust dust--3"></span>
+</div>
+
+<nav class="nav">
+  <span class="nav__brand"><span class="nav__moon" aria-hidden="true"></span>月眠</span>
+  <div class="nav__links">
+    <a class="nav__link is-on" href="#">今晚</a>
+    <a class="nav__link" href="#">声景</a>
+    <a class="nav__link" href="#">睡眠报告</a>
+  </div>
+  <button class="nav__avatar" type="button" aria-label="个人中心">眠</button>
+</nav>
+
+<main class="hero">
+  <div class="hero__copy">
+    <span class="hero__eyebrow">12 月 12 日 · 21:40</span>
+    <h1 class="hero__title">把今天慢慢放下，<br />交给一场好眠</h1>
+    <p class="hero__text">跟着圆环的节奏呼吸，把灯光调暗，把还没说完的话交给云。12 分钟的睡前引导，让身体先于大脑安静下来。</p>
+    <div class="hero__actions">
+      <button class="btn btn--primary" id="start" type="button">开始放松</button>
+      <button class="btn btn--ghost" id="sound" type="button">试听雨声</button>
+    </div>
+    <ul class="hero__meta">
+      <li><strong>12 分钟</strong><span>引导时长</span></li>
+      <li><strong>4-7-8</strong><span>呼吸节奏</span></li>
+      <li><strong>3,284</strong><span>今夜一起入睡</span></li>
+    </ul>
+  </div>
+
+  <div class="stage">
+    <div class="orb" aria-hidden="true">
+      <span class="orb__core"></span>
+      <span class="orb__ring orb__ring--1"></span>
+      <span class="orb__ring orb__ring--2"></span>
+      <span class="orb__ring orb__ring--3"></span>
+    </div>
+    <p class="stage__hint" id="hint">点一下「开始放松」，跟随圆环的节奏呼吸</p>
+    <div class="stage__chips">
+      <span class="chip chip--time"><span id="clock">12:00</span> 剩余</span>
+      <span class="chip">场景：<span id="sceneName">雨落屋檐</span></span>
+    </div>
+  </div>
+</main>
+
+<section class="scenes">
+  <h2 class="scenes__title">今晚挑一个场景</h2>
+  <div class="scenes__grid" id="scenes">
+    <button class="scene is-on" type="button" data-scene="雨落屋檐">
+      <span class="scene__dot scene__dot--rain"></span>
+      <span class="scene__name">雨落屋檐</span>
+      <span class="scene__note">细雨敲窗，适合浅眠</span>
+    </button>
+    <button class="scene" type="button" data-scene="暖炉木柴">
+      <span class="scene__dot scene__dot--fire"></span>
+      <span class="scene__name">暖炉木柴</span>
+      <span class="scene__note">噼啪声与松木香</span>
+    </button>
+    <button class="scene" type="button" data-scene="潮汐退去">
+      <span class="scene__dot scene__dot--sea"></span>
+      <span class="scene__name">潮汐退去</span>
+      <span class="scene__note">远处浪声缓慢呼吸</span>
+    </button>
+    <button class="scene" type="button" data-scene="雪落无声">
+      <span class="scene__dot scene__dot--snow"></span>
+      <span class="scene__name">雪落无声</span>
+      <span class="scene__note">几乎只剩心跳</span>
+    </button>
+  </div>
+</section>
+
+<script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>状态面板 · Pixel</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="hud">
+  <i class="hud__mark" aria-hidden="true"></i>
+  <span class="hud__title">RPG PANEL</span>
+  <span class="hud__zone">ZONE 03 · 地下墓穴</span>
+  <span class="hud__time" id="clock">00:00</span>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="portrait">
+      <span class="portrait__frame"></span>
+      <span class="portrait__face"></span>
+      <span class="portrait__lv">LV.12</span>
+    </div>
+
+    <div class="stats">
+      <div class="stats__row">
+        <strong class="stats__name">铁剑士 · 雷恩</strong>
+        <span class="stats__meta">EXP 340 / 900</span>
+      </div>
+
+      <div class="bar bar--hp">
+        <span class="bar__label">HP</span>
+        <span class="bar__track"><i class="bar__fill" id="hpFill" style="width:72%"></i></span>
+        <span class="bar__num" id="hpNum">72 / 100</span>
+      </div>
+
+      <div class="bar bar--mp">
+        <span class="bar__label">MP</span>
+        <span class="bar__track"><i class="bar__fill" id="mpFill" style="width:48%"></i></span>
+        <span class="bar__num" id="mpNum">24 / 50</span>
+      </div>
+
+      <div class="bar bar--exp">
+        <span class="bar__label">EXP</span>
+        <span class="bar__track"><i class="bar__fill" id="expFill" style="width:38%"></i></span>
+        <span class="bar__num" id="expNum">340 / 900</span>
+      </div>
+
+      <div class="acts">
+        <button class="btn btn--solid" type="button" id="hit">攻击</button>
+        <button class="btn" type="button" id="potion">喝药</button>
+        <button class="btn" type="button" id="rest">休息</button>
+        <span class="gold" id="gold">金币 128</span>
+      </div>
+    </div>
+
+    <div class="enemy">
+      <span class="enemy__label">史莱姆王</span>
+      <span class="enemy__track"><i class="enemy__fill" id="enemyFill" style="width:100%"></i></span>
+      <span class="enemy__num" id="enemyNum">HP 120 / 120</span>
+    </div>
+  </section>
+
+  <section class="panel">
+    <header class="panel__head">
+      <h2>物品栏</h2>
+      <span class="panel__hint" id="bagHint">已用 4 / 24 格</span>
+    </header>
+    <div class="slots" id="slots">
+      <button class="slot is-on" type="button" data-name="铁剑" data-kind="武器" data-desc="攻击力 +8 · 耐久 42/60">
+        <span class="slot__art"><i class="px px--sword"></i></span>
+        <span class="slot__n">1</span>
+      </button>
+      <button class="slot" type="button" data-name="治疗药水" data-kind="消耗品" data-desc="恢复 20 点生命 · 冷却 1 回合">
+        <span class="slot__art"><i class="px px--potion"></i></span>
+        <span class="slot__n">3</span>
+      </button>
+      <button class="slot" type="button" data-name="铁盾" data-kind="防具" data-desc="防御力 +5 · 重量 6">
+        <span class="slot__art"><i class="px px--shield"></i></span>
+        <span class="slot__n">1</span>
+      </button>
+      <button class="slot" type="button" data-name="金币袋" data-kind="货币" data-desc="持有 128 枚金币">
+        <span class="slot__art"><i class="px px--coin"></i></span>
+        <span class="slot__n">128</span>
+      </button>
+      <button class="slot slot--empty" type="button" data-name="空格子" data-kind="空" data-desc="什么都没有放">
+        <span class="slot__art"></span>
+      </button>
+      <button class="slot slot--empty" type="button" data-name="空格子" data-kind="空" data-desc="什么都没有放">
+        <span class="slot__art"></span>
+      </button>
+      <button class="slot slot--empty" type="button" data-name="空格子" data-kind="空" data-desc="什么都没有放">
+        <span class="slot__art"></span>
+      </button>
+      <button class="slot slot--empty" type="button" data-name="空格子" data-kind="空" data-desc="什么都没有放">
+        <span class="slot__art"></span>
+      </button>
+    </div>
+  </section>
+
+  <section class="panel">
+    <header class="panel__head">
+      <h2>详情</h2>
+      <span class="panel__hint">点击格子查看</span>
+    </header>
+    <div class="detail">
+      <span class="detail__name" id="dName">铁剑</span>
+      <span class="detail__kind" id="dKind">武器</span>
+      <p class="detail__desc" id="dDesc">攻击力 +8 · 耐久 42/60</p>
+      <div class="detail__acts">
+        <button class="btn btn--solid" type="button" id="use">使用</button>
+        <button class="btn" type="button" id="drop">丢弃</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

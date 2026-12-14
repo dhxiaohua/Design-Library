@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>加入会员 · 极简拟物</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="desk">
+  <section class="sheet">
+    <header class="sheet__head">
+      <span class="sheet__brand">纸间</span>
+      <h1 class="sheet__title">加入纸间会员</h1>
+      <p class="sheet__text">每月一张纸，把日子记下来。注册后可同步所有纸册。</p>
+    </header>
+
+    <form class="form" id="form" novalidate>
+      <label class="field">
+        <span class="field__label">称呼</span>
+        <input class="field__input" type="text" name="nick" placeholder="怎么称呼你" autocomplete="nickname" />
+      </label>
+
+      <label class="field">
+        <span class="field__label">邮箱</span>
+        <input class="field__input" type="email" name="mail" placeholder="name@example.com" autocomplete="email" />
+        <span class="field__hint" id="mailHint">用于接收每月寄送提醒</span>
+      </label>
+
+      <label class="field">
+        <span class="field__label">设置密码</span>
+        <input class="field__input" type="password" name="pwd" placeholder="至少 8 位" autocomplete="new-password" />
+        <span class="field__meter"><i id="pwdBar"></i></span>
+      </label>
+
+      <label class="check">
+        <input type="checkbox" name="paper" />
+        <span class="check__box" aria-hidden="true"></span>
+        <span>寄送纸质月刊（每年 12 期）</span>
+      </label>
+
+      <p class="error" id="error" hidden>请填写称呼、邮箱与密码</p>
+
+      <button class="submit" type="submit">注册并寄出第一本</button>
+    </form>
+
+    <footer class="sheet__foot">
+      <span>已有账号？</span>
+      <a href="#">直接登录</a>
+    </footer>
+  </section>
+
+  <aside class="aside">
+    <div class="aside__card">
+      <span class="aside__num">01</span>
+      <p>选一张纸色，收到时按你的偏好印。</p>
+    </div>
+    <div class="aside__card">
+      <span class="aside__num">02</span>
+      <p>写满一本寄回来，我们帮你装订留档。</p>
+    </div>
+  </aside>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

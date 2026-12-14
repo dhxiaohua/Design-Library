@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>数据仪表 · High Contrast</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="bar">
+  <span class="bar__brand">OPS</span>
+  <div class="bar__range" id="range" role="group" aria-label="统计周期">
+    <button class="range__btn is-on" type="button" data-range="day">日</button>
+    <button class="range__btn" type="button" data-range="week">周</button>
+    <button class="range__btn" type="button" data-range="month">月</button>
+  </div>
+  <button class="bar__toggle" type="button" id="mode" aria-pressed="false">高亮模式</button>
+</header>
+
+<main class="wrap">
+  <section class="stats" aria-label="核心指标">
+    <article class="stat">
+      <span class="stat__label">请求总量</span>
+      <strong class="stat__value" id="v0">48,210</strong>
+      <span class="stat__note" id="n0">峰值 3,120 / 秒</span>
+    </article>
+    <article class="stat">
+      <span class="stat__label">服务可用性</span>
+      <strong class="stat__value" id="v1">99.31%</strong>
+      <span class="stat__note" id="n1">SLA 99.9%</span>
+    </article>
+    <article class="stat">
+      <span class="stat__label">P95 延迟</span>
+      <strong class="stat__value" id="v2">186 ms</strong>
+      <span class="stat__note" id="n2">目标 200 ms</span>
+    </article>
+    <article class="stat">
+      <span class="stat__label">未结告警</span>
+      <strong class="stat__value" id="v3">1</strong>
+      <span class="stat__note" id="n3">billing-core</span>
+    </article>
+  </section>
+
+  <section class="block">
+    <header class="block__head">
+      <h2>流量分布</h2>
+      <span class="block__hint" id="hint">近 8 小时</span>
+    </header>
+    <div class="chart-wrap">
+      <svg class="chart" id="chart" viewBox="0 0 640 220" role="img" aria-label="流量柱状图"></svg>
+    </div>
+  </section>
+
+  <section class="block">
+    <header class="block__head">
+      <h2>服务明细</h2>
+      <span class="block__hint">共 6 行</span>
+    </header>
+    <table class="table">
+      <thead>
+        <tr>
+          <th scope="col">服务</th>
+          <th scope="col">请求</th>
+          <th scope="col">错误率</th>
+          <th scope="col">P95</th>
+          <th scope="col">状态</th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </section>
+
+  <section class="block">
+    <header class="block__head">
+      <h2>请求量趋势</h2>
+      <span class="block__hint">近 12 个采样点</span>
+    </header>
+    <svg class="spark" viewBox="0 0 640 160" preserveAspectRatio="none" role="img" aria-label="请求量趋势折线">
+      <polyline id="sparkLine" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" stroke-linejoin="miter" points="" />
+    </svg>
+  </section>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

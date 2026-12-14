@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>报名表单 · High Contrast</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="bar">
+  <span class="bar__brand">报名</span>
+  <button class="bar__toggle" type="button" id="mode" aria-pressed="false">高亮模式</button>
+</header>
+
+<main class="wrap">
+  <section class="panel">
+    <header class="panel__head">
+      <h1 class="panel__title">无障碍设计工作坊</h1>
+      <p class="panel__lead">填完以下三项即可报名，提交后我们会用邮件回复确认席位。</p>
+    </header>
+
+    <form class="form" id="form" novalidate>
+      <label class="field">
+        <span class="field__label">姓名 <em class="field__req">必填</em></span>
+        <input class="field__input" type="text" name="name" placeholder="你的称呼" autocomplete="name" />
+        <span class="field__hint">用于制作现场胸牌</span>
+      </label>
+
+      <label class="field">
+        <span class="field__label">电子邮箱 <em class="field__req">必填</em></span>
+        <input class="field__input" type="email" name="mail" placeholder="name@example.com" autocomplete="email" />
+        <span class="field__hint">确认信会发到这个地址</span>
+      </label>
+
+      <label class="field">
+        <span class="field__label">工作年限</span>
+        <input class="field__input" type="number" name="years" placeholder="0" min="0" max="40" />
+        <span class="field__hint">用于安排分组难度</span>
+      </label>
+
+      <fieldset class="field">
+        <legend class="field__label">参加场次 <em class="field__req">必填</em></legend>
+        <div class="choices" id="sessions">
+          <label class="choice"><input type="radio" name="session" value="上海场" /><span>上海场 · 3 月 14 日</span></label>
+          <label class="choice"><input type="radio" name="session" value="北京场" /><span>北京场 · 3 月 21 日</span></label>
+          <label class="choice"><input type="radio" name="session" value="线上场" /><span>线上场 · 3 月 28 日</span></label>
+        </div>
+      </fieldset>
+
+      <p class="error" id="error" hidden role="alert"></p>
+      <p class="ok" id="ok" hidden role="status"></p>
+
+      <button class="submit" type="submit">提交报名</button>
+      <p class="form__note">提交即表示同意《报名须知》。演示数据仅保存在本地页面中。</p>
+    </form>
+  </section>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

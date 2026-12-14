@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>胶囊按钮 · 有机</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <header class="stage__head">
+    <h1>胶囊按钮组</h1>
+    <p>四种状态：填充、描边、幽灵、禁用。圆角 999px，按下去微微下沉。</p>
+  </header>
+
+  <div class="row">
+    <button class="btn btn--fill" type="button" data-state="填充">订一箱蔬菜</button>
+    <button class="btn btn--line" type="button" data-state="描边">看看农场</button>
+    <button class="btn btn--ghost" type="button" data-state="幽灵">了解更多</button>
+    <button class="btn btn--fill" type="button" disabled data-state="填充">已售罄</button>
+  </div>
+
+  <div class="row">
+    <button class="btn btn--line btn--wide" id="wide" type="button">订阅每周时令提醒</button>
+  </div>
+
+  <p class="tip" id="tip">等待操作</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

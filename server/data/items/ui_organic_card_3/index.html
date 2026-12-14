@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>苔野会员 · 有机</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <article class="member">
+    <span class="member__leaf" aria-hidden="true"></span>
+    <header class="member__head">
+      <span class="member__brand">苔野农场</span>
+      <span class="member__tier">年轮会员</span>
+    </header>
+
+    <div class="member__price">
+      <strong class="member__amount" id="amount">¥ 596</strong>
+      <span class="member__cycle" id="cycle">/ 年</span>
+    </div>
+    <p class="member__text" id="desc">每周一箱时令蔬菜，含两枚Recipe 手写卡片。</p>
+
+    <ul class="member__list">
+      <li class="perk">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 12.2A6 6 0 0 0 11.7 3.7L4.8 10.6v8.6h8.6z" /><path d="M15.6 7.4 3.4 19.6" /><path d="M17 15H9.4" /></svg>
+        <span>每周一箱当季蔬菜</span>
+      </li>
+      <li class="perk">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 12.2A6 6 0 0 0 11.7 3.7L4.8 10.6v8.6h8.6z" /><path d="M15.6 7.4 3.4 19.6" /><path d="M17 15H9.4" /></svg>
+        <span>每月一次农场半日参观</span>
+      </li>
+      <li class="perk">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 12.2A6 6 0 0 0 11.7 3.7L4.8 10.6v8.6h8.6z" /><path d="M15.6 7.4 3.4 19.6" /><path d="M17 15H9.4" /></svg>
+        <span>优先获得新品种试吃</span>
+      </li>
+      <li class="perk">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 12.2A6 6 0 0 0 11.7 3.7L4.8 10.6v8.6h8.6z" /><path d="M15.6 7.4 3.4 19.6" /><path d="M17 15H9.4" /></svg>
+        <span>全年土壤报告寄送</span>
+      </li>
+    </ul>
+
+    <div class="member__switch" id="switch" role="switch" aria-checked="true" tabindex="0">
+      <span class="member__track"><span class="member__knob"></span></span>
+      <span class="member__switchText" id="switchText">年付 · 省两个月</span>
+    </div>
+
+    <button class="member__cta" id="cta" type="button">成为年轮会员</button>
+    <p class="member__state" id="state">随时可以停，不需要说明理由。</p>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

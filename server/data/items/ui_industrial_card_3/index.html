@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>作业卡 · Industrial</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <article class="task">
+    <header class="task__head">
+      <div>
+        <span class="task__no">OP-2074</span>
+        <h1 class="task__title">机架焊接</h1>
+      </div>
+      <span class="task__state" id="state">进行中</span>
+    </header>
+
+    <div class="task__meta">
+      <span>责任人 <strong id="owner">刘建国</strong></span>
+      <span>工位 <strong>W-12</strong></span>
+      <span>批次 <strong>B-2612</strong></span>
+    </div>
+
+    <ol class="steps" id="steps">
+      <li class="step is-done">
+        <span class="step__no">01</span>
+        <span class="step__name">备料与校平</span>
+        <span class="step__who">刘建国</span>
+        <span class="step__h">25 min</span>
+      </li>
+      <li class="step is-done">
+        <span class="step__no">02</span>
+        <span class="step__name">点焊定位</span>
+        <span class="step__who">刘建国</span>
+        <span class="step__h">40 min</span>
+      </li>
+      <li class="step is-now">
+        <span class="step__no">03</span>
+        <span class="step__name">满焊主梁</span>
+        <span class="step__who">赵海涛</span>
+        <span class="step__h">60 min</span>
+      </li>
+      <li class="step">
+        <span class="step__no">04</span>
+        <span class="step__name">焊缝打磨</span>
+        <span class="step__who">赵海涛</span>
+        <span class="step__h">35 min</span>
+      </li>
+      <li class="step">
+        <span class="step__no">05</span>
+        <span class="step__name">探伤检验</span>
+        <span class="step__who">质检组</span>
+        <span class="step__h">20 min</span>
+      </li>
+    </ol>
+
+    <div class="task__progress">
+      <div class="task__bar"><span class="task__fill" id="fill"></span></div>
+      <div class="task__scale">
+        <span>已用工时 <strong id="spent">65</strong> min</span>
+        <span>标准工时 <strong>180</strong> min</span>
+        <span id="pct">36%</span>
+      </div>
+    </div>
+
+    <footer class="task__foot">
+      <button class="btn btn--solid" type="button" id="sign">签核本工序</button>
+      <span class="task__hint" id="hint">当前工序：满焊主梁</span>
+    </footer>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

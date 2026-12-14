@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>光晕图标键 · Holographic</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <header class="stage__head">
+    <h1>ICON ORBIT</h1>
+    <p>56 × 56 圆形按钮，描边款与填充款各一组，图标均为内联 SVG。</p>
+  </header>
+
+  <div class="orbit">
+    <button class="ico ico--line is-on" type="button" aria-label="开始" data-label="开始">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5 19 12 8 19z" /></svg>
+    </button>
+    <button class="ico ico--line" type="button" aria-label="暂停" data-label="暂停">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5h3v14H8zM13 5h3v14h-3z" /></svg>
+    </button>
+    <button class="ico ico--fill" type="button" aria-label="收藏" data-label="收藏" id="fav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.6-7 9-7 9z" /></svg>
+    </button>
+    <button class="ico ico--fill" type="button" aria-label="分享" data-label="分享">
+      <svg class="ico__stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4" /><path d="m8 8 4-4 4 4" /><path d="M5 14v5h14v-5" /></svg>
+    </button>
+    <button class="ico ico--line" type="button" aria-label="刷新" data-label="刷新">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6" /><path d="M20 4v5h-5" /></svg>
+    </button>
+    <button class="ico ico--line" type="button" aria-label="设置" data-label="设置">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3" /><path d="M12 2v3M12 19v3M2 12h3M19 12h3" /></svg>
+    </button>
+    <button class="ico ico--line" type="button" aria-label="锁定" data-label="锁定" disabled>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2" /><path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg>
+    </button>
+  </div>
+
+  <p class="tip" id="tip">当前状态：开始</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

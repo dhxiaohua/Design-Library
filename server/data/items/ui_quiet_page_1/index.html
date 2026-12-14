@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>纸页阅读 · 安静</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i class="progress__bar" id="progress"></i></div>
+
+<header class="top">
+  <span class="top__label">纸上阅读</span>
+  <div class="top__size">
+    <button class="size" type="button" id="smaller" aria-label="缩小字号">−</button>
+    <span class="size__value" id="sizeValue">16</span>
+    <button class="size" type="button" id="bigger" aria-label="放大字号">+</button>
+  </div>
+</header>
+
+<main class="column">
+  <article class="text">
+    <h1 class="text__title">留白不是空的</h1>
+    <p class="text__meta">2026 年 12 月 12 日</p>
+    <p class="text__lead">把界面里多余的东西拿走，剩下的那部分，往往就是内容本身。</p>
+    <p>
+      安静的界面不靠对比说话。它把边界让给空白，把分隔交给一根淡到几乎看不见的线，
+      把强调压到最低，于是视线不需要被引导，只会自然地落在该落的地方。
+    </p>
+    <p>
+      这意味着每一个元素都要先回答一个问题：拿掉它，页面会不会变得难懂？
+      如果不会，那它多半只是装饰；装饰在安静的语境里是负担，而不是礼貌。
+    </p>
+    <p>
+      于是排版只剩下两件事：合适的位置，和恰当的停顿。字号少上几档，
+      行距留住呼吸，颜色不超过两三种，剩下的都交给时间。
+    </p>
+    <p>
+      最后留下的，是一份读完之后的安静。它不需要被记住，只需要刚好不被打扰。
+    </p>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

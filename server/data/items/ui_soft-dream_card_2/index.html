@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>会员卡 · 软甜梦幻</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="wash" aria-hidden="true">
+  <span class="wash__blob wash__blob--a"></span>
+  <span class="wash__blob wash__blob--b"></span>
+</div>
+
+<main class="stage">
+  <article class="vip">
+    <span class="vip__glow" aria-hidden="true"></span>
+    <header class="vip__head">
+      <span class="vip__brand">慢慢记</span>
+      <span class="vip__level" id="level">雾银会员</span>
+    </header>
+
+    <div class="vip__body">
+      <span class="vip__avatar" aria-hidden="true">林</span>
+      <div class="vip__id">
+        <span class="vip__name">林知夏</span>
+        <span class="vip__since">加入于 2024 年 3 月</span>
+      </div>
+    </div>
+
+    <dl class="vip__stats">
+      <div><dt>积分</dt><dd id="points">2,480</dd></div>
+      <div><dt>连续记录</dt><dd>128 天</dd></div>
+      <div><dt>距下一级</dt><dd id="gap">520</dd></div>
+    </dl>
+
+    <div class="vip__progress"><i id="fill" style="width:72%"></i></div>
+    <p class="vip__hint" id="hint">再攒 520 积分，即可升级为晨曦会员</p>
+
+    <footer class="vip__foot">
+      <span class="vip__note">会员有效期至 2027 年 3 月</span>
+      <button class="btn btn--primary" id="renew" type="button">续费一年</button>
+    </footer>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

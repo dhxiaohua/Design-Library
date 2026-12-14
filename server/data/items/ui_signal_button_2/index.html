@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>图标按钮组 · Signal</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <header class="stage__head">
+    <h1>ICON BAR</h1>
+    <p>52 × 52 硬边方形按钮，图标均为内联 SVG。</p>
+  </header>
+
+  <div class="bar" id="bar">
+    <button class="ico" type="button" aria-label="天线" data-label="天线">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 21V10" />
+        <path d="M7.5 12.5a6.5 6.5 0 0 1 9 0" />
+        <path d="M4.5 9a11 11 0 0 1 15 0" />
+        <path d="M8.5 21h7" />
+      </svg>
+    </button>
+
+    <button class="ico" type="button" aria-label="发射" data-label="发射">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="2.5" />
+        <path d="M7.5 7.5a6.4 6.4 0 0 0 0 9" />
+        <path d="M16.5 7.5a6.4 6.4 0 0 1 0 9" />
+        <path d="M4.5 4.5a10.6 10.6 0 0 0 0 15" />
+        <path d="M19.5 4.5a10.6 10.6 0 0 1 0 15" />
+      </svg>
+    </button>
+
+    <button class="ico" type="button" aria-label="放大" data-label="放大">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="10.5" cy="10.5" r="6.5" />
+        <path d="M15.5 15.5 20 20" />
+        <path d="M8 10.5h5M10.5 8v5" />
+      </svg>
+    </button>
+
+    <button class="ico" type="button" aria-label="锁定" data-label="锁定">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="5" y="10" width="14" height="10" />
+        <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+      </svg>
+    </button>
+
+    <button class="ico" type="button" aria-label="增益" data-label="增益">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 19v-3" />
+        <path d="M9 19v-6" />
+        <path d="M14 19v-10" />
+        <path d="M19 19V5" />
+      </svg>
+    </button>
+
+    <button class="ico" type="button" aria-label="静音" data-label="静音">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 9h3l5-4v14l-5-4H4z" />
+        <path d="M16 9l5 6M21 9l-5 6" />
+      </svg>
+    </button>
+
+    <button class="ico" type="button" aria-label="锁定频率" data-label="锁定频率" disabled>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 8h16v9H4z" />
+        <path d="M8 17v3M16 17v3" />
+      </svg>
+    </button>
+  </div>
+
+  <p class="tip" id="tip">当前状态：待机</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

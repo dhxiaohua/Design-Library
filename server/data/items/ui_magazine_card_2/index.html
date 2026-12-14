@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>期刊数据卡 · 拾页</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <article class="card">
+    <header class="card__head">
+      <div>
+        <span class="card__label" id="label">订阅数</span>
+        <strong class="card__value" id="value">48,260</strong>
+      </div>
+      <span class="card__delta" id="delta">▲ 12.4%</span>
+    </header>
+
+    <div class="tabs" id="tabs">
+      <button class="tabs__btn is-on" type="button" data-key="sub">订阅</button>
+      <button class="tabs__btn" type="button" data-key="print">发行</button>
+      <button class="tabs__btn" type="button" data-key="read">阅读</button>
+    </div>
+
+    <svg class="chart" viewBox="0 0 320 112" preserveAspectRatio="none" aria-label="近六期统计">
+      <g class="chart__grid">
+        <line x1="0" y1="14" x2="320" y2="14" />
+        <line x1="0" y1="44" x2="320" y2="44" />
+        <line x1="0" y1="74" x2="320" y2="74" />
+        <line x1="0" y1="104" x2="320" y2="104" />
+      </g>
+      <g class="chart__bars">
+        <rect id="bar-0" x="8" y="58" width="30" height="46" />
+        <rect id="bar-1" x="60" y="50" width="30" height="54" />
+        <rect id="bar-2" x="112" y="45" width="30" height="59" />
+        <rect id="bar-3" x="164" y="38" width="30" height="66" />
+        <rect id="bar-4" x="216" y="31" width="30" height="73" />
+        <rect id="bar-5" x="268" y="22" width="30" height="82" />
+      </g>
+      <path class="chart__line" id="line" d="M23 58 L75 50 L127 45 L179 38 L231 31 L283 22" />
+      <g class="chart__dots">
+        <circle id="dot-0" cx="23" cy="58" r="3" />
+        <circle id="dot-1" cx="75" cy="50" r="3" />
+        <circle id="dot-2" cx="127" cy="45" r="3" />
+        <circle id="dot-3" cx="179" cy="38" r="3" />
+        <circle id="dot-4" cx="231" cy="31" r="3" />
+        <circle id="dot-5" cx="283" cy="22" r="3" />
+      </g>
+      <g class="chart__labels">
+        <text x="23" y="112" text-anchor="middle">19</text>
+        <text x="75" y="112" text-anchor="middle">20</text>
+        <text x="127" y="112" text-anchor="middle">21</text>
+        <text x="179" y="112" text-anchor="middle">22</text>
+        <text x="231" y="112" text-anchor="middle">23</text>
+        <text x="283" y="112" text-anchor="middle">24</text>
+      </g>
+    </svg>
+
+    <ul class="stats">
+      <li><span>本期新增</span><strong id="s0">3,180</strong></li>
+      <li><span>续订率</span><strong id="s1">86%</strong></li>
+      <li><span>最长订阅</span><strong id="s2">6 年</strong></li>
+    </ul>
+
+    <footer class="card__foot">
+      <span>统计口径 · 近六期</span>
+      <span>NO.19 — NO.24</span>
+    </footer>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

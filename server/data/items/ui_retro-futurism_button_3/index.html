@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>方向控制盘 · Retro Futurism</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="grid-bg" aria-hidden="true"></div>
+
+<section class="board">
+  <header class="board__head">
+    <h1>方向控制盘</h1>
+    <span>支持方向键操作</span>
+  </header>
+
+  <div class="pad">
+    <button class="pad__key pad__key--up" type="button" data-dir="上" aria-label="向上">▲</button>
+    <button class="pad__key pad__key--left" type="button" data-dir="左" aria-label="向左">◀</button>
+    <button class="pad__key pad__key--center" type="button" data-dir="确认" aria-label="确认">●</button>
+    <button class="pad__key pad__key--right" type="button" data-dir="右" aria-label="向右">▶</button>
+    <button class="pad__key pad__key--down" type="button" data-dir="下" aria-label="向下">▼</button>
+  </div>
+
+  <div class="side">
+    <button class="side__key" type="button" data-label="旋转">旋转</button>
+    <button class="side__key" type="button" data-label="缩放">缩放</button>
+    <button class="side__key side__key--warn" type="button" data-label="归位">归位</button>
+  </div>
+
+  <p class="hint" id="hint">未选择方向</p>
+</section>
+
+<script src="./script.js"></script>
+</body>
+</html>

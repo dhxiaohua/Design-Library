@@ -1,0 +1,21 @@
+{
+  "id": "ui_mono_button_1",
+  "name": "单色 · 明度阶按钮组",
+  "description": "按明度阶排列的按钮组，展示单色界面的层级表达",
+  "category": "button",
+  "subCategoryId": "sc_b_primary",
+  "tags": [
+    "mono",
+    "button",
+    "primary",
+    "scale"
+  ],
+  "files": {
+    "html": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n<title>明度阶按钮组 · Monochromatic</title>\n<link rel=\"stylesheet\" href=\"./style.css\" />\n</head>\n<body>\n<main class=\"stage\">\n  <header class=\"stage__head\">\n    <h1>明度阶按钮</h1>\n    <p>同一色相下，只改变明度即可表达层级。</p>\n  </header>\n\n  <div class=\"group\">\n    <button class=\"btn btn--s1\" type=\"button\">明度 10</button>\n    <button class=\"btn btn--s2\" type=\"button\">明度 30</button>\n    <button class=\"btn btn--s3\" type=\"button\">明度 50</button>\n    <button class=\"btn btn--s4\" type=\"button\">明度 70</button>\n    <button class=\"btn btn--s5\" type=\"button\">明度 90</button>\n  </div>\n\n  <div class=\"group\">\n    <button class=\"btn btn--ghost\" type=\"button\">幽灵按钮</button>\n    <button class=\"btn btn--link\" type=\"button\">文字按钮</button>\n    <button class=\"btn btn--s5\" type=\"button\" disabled>禁用</button>\n  </div>\n\n  <p class=\"tip\">点击任意按钮查看反馈状态</p>\n</main>\n\n<script src=\"./script.js\"></script>\n</body>\n</html>",
+    "css": ":root{\n  --paper:#f7f8fb;\n  --surface:#ffffff;\n  --line:#e4e7ee;\n  --line-strong:#cbd0db;\n  --ink:#16181f;\n  --ink-2:#4b515f;\n  --ink-3:#8a91a0;\n  --accent:#3b47c9;\n  --sans:-apple-system,\"Segoe UI\",\"PingFang SC\",\"Microsoft YaHei\",sans-serif;\n  --mono:ui-monospace,\"Cascadia Code\",Consolas,monospace;\n}\n*{box-sizing:border-box}\nbody{\n  margin:0;\n  min-height:100vh;\n  display:grid;\n  place-items:center;\n  padding:48px 16px;\n  background:var(--paper);\n  color:var(--ink);\n  font-family:var(--sans);\n  -webkit-font-smoothing:antialiased;\n}\n.stage{width:min(620px,100%)}\n.stage__head{text-align:center;margin-bottom:34px}\n.stage__head h1{margin:0 0 10px;font-size:26px;font-weight:700;letter-spacing:-.01em}\n.stage__head p{margin:0;font-size:14px;color:var(--ink-3)}\n.group{\n  display:flex;\n  flex-wrap:wrap;\n  gap:12px;\n  justify-content:center;\n  margin-bottom:20px;\n}\n.btn{\n  padding:11px 22px;\n  font-family:inherit;\n  font-size:14px;\n  font-weight:600;\n  border:1px solid transparent;\n  border-radius:4px;\n  cursor:pointer;\n  transition:transform .1s ease,filter .15s ease;\n}\n.btn:active:not(:disabled){transform:translateY(1px)}\n.btn--s1{color:#f4f5f8;background:#14161d;border-color:#14161d}\n.btn--s2{color:#f4f5f8;background:#272b36;border-color:#272b36}\n.btn--s3{color:#f4f5f8;background:#4d5364;border-color:#4d5364}\n.btn--s4{color:#14161d;background:#a9afbe;border-color:#a9afbe}\n.btn--s5{color:#14161d;background:#e6e8ee;border-color:#cfd3dd}\n.btn--s1:hover:not(:disabled){filter:brightness(1.3)}\n.btn--s2:hover:not(:disabled){filter:brightness(1.3)}\n.btn--s3:hover:not(:disabled){filter:brightness(1.25)}\n.btn--s4:hover:not(:disabled){filter:brightness(1.06)}\n.btn--s5:hover:not(:disabled){filter:brightness(.97)}\n.btn--ghost{\n  color:var(--ink);\n  background:transparent;\n  border-color:var(--line-strong);\n}\n.btn--ghost:hover:not(:disabled){background:var(--surface);border-color:var(--ink)}\n.btn--link{\n  padding-inline:8px;\n  color:var(--ink-2);\n  background:transparent;\n  border-bottom:1px solid var(--line-strong);\n  border-radius:0;\n}\n.btn--link:hover:not(:disabled){color:var(--accent);border-bottom-color:var(--accent)}\n.btn:disabled{opacity:.42;cursor:not-allowed}\n.tip{\n  margin:30px 0 0;\n  text-align:center;\n  font-size:12px;\n  color:var(--ink-3);\n}",
+    "js": "/* 点击反馈：短暂反色 */\n(function () {\n  document.querySelectorAll('.btn').forEach(function (btn) {\n    if (btn.disabled) { return; }\n    btn.addEventListener('click', function () {\n      var original = btn.style.filter;\n      btn.style.filter = 'invert(.88)';\n      setTimeout(function () { btn.style.filter = original; }, 160);\n    });\n  });\n})();"
+  },
+  "size": 3764,
+  "createdAt": "2026-12-12T06:13:46.481Z",
+  "updatedAt": "2026-12-12T06:13:46.481Z"
+}

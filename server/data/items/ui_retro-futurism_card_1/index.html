@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>任务舱卡 · Retro Futurism</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="grid-bg" aria-hidden="true"></div>
+
+<div class="stage">
+  <article class="card">
+    <header class="card__head">
+      <span class="card__code">TSK-0421</span>
+      <span class="card__flag">优先级 高</span>
+    </header>
+    <h2 class="card__title">校准姿态喷嘴</h2>
+    <p class="card__text">调整四号喷嘴的推力矢量偏角，偏差需控制在 0.05° 以内。</p>
+
+    <div class="progress">
+      <div class="progress__bar"><i id="bar" style="width:38%"></i></div>
+      <span class="progress__value" id="pct">38%</span>
+    </div>
+
+    <ul class="meta">
+      <li><span>执行单元</span><strong>机械臂 B-2</strong></li>
+      <li><span>预计耗时</span><strong>12 min</strong></li>
+      <li><span>创建于</span><strong>09:22</strong></li>
+    </ul>
+
+    <footer class="card__foot">
+      <button class="btn btn--primary" id="run" type="button">开始执行</button>
+      <button class="btn" id="hold" type="button">挂起</button>
+      <span class="card__state" id="state">待启动</span>
+    </footer>
+  </article>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "id": "ui_mono_button_2",
+  "name": "单色 · 方形图标按钮",
+  "description": "统一尺寸的方形线性图标按钮，含选中与禁用状态",
+  "category": "button",
+  "subCategoryId": "sc_b_icon",
+  "tags": [
+    "mono",
+    "button",
+    "icon",
+    "toolbar"
+  ],
+  "files": {
+    "html": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n<title>方形图标按钮 · Monochromatic</title>\n<link rel=\"stylesheet\" href=\"./style.css\" />\n</head>\n<body>\n<main class=\"stage\">\n  <header class=\"stage__head\">\n    <h1>工具栏</h1>\n    <p>44 × 44 的方形图标按钮，选中态以底色区分。</p>\n  </header>\n\n  <div class=\"toolbar\">\n    <button class=\"icon is-on\" type=\"button\" aria-label=\"选择\">\n      <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 3 19 12l-6 1.5L10 19z\" /></svg>\n    </button>\n    <button class=\"icon\" type=\"button\" aria-label=\"移动\">\n      <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3v18M3 12h18\" /><path d=\"m9 6 3-3 3 3M9 18l3 3 3-3M6 9l-3 3 3 3M18 9l3 3-3 3\" /></svg>\n    </button>\n    <button class=\"icon\" type=\"button\" aria-label=\"缩放\">\n      <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\" /><path d=\"m15.5 15.5 4.5 4.5M8 10.5h5M10.5 8v5\" /></svg>\n    </button>\n    <span class=\"toolbar__sep\" aria-hidden=\"true\"></span>\n    <button class=\"icon\" type=\"button\" aria-label=\"撤销\">\n      <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 7 4 12l5 5\" /><path d=\"M4 12h9a6 6 0 0 1 0 12h-1\" /></svg>\n    </button>\n    <button class=\"icon\" type=\"button\" aria-label=\"删除\">\n      <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M9 7V5h6v2M6 7l1 13h10l1-13\" /></svg>\n    </button>\n    <button class=\"icon\" type=\"button\" aria-label=\"锁定\" disabled>\n      <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"5\" y=\"10\" width=\"14\" height=\"10\" rx=\"2\" /><path d=\"M8 10V7a4 4 0 0 1 8 0v3\" /></svg>\n    </button>\n  </div>\n</main>\n\n<script src=\"./script.js\"></script>\n</body>\n</html>",
+    "css": ":root{\n  --paper:#f7f8fb;\n  --surface:#ffffff;\n  --line:#e4e7ee;\n  --line-strong:#cbd0db;\n  --ink:#16181f;\n  --ink-2:#4b515f;\n  --ink-3:#8a91a0;\n  --accent:#3b47c9;\n  --accent-soft:#eceefa;\n  --sans:-apple-system,\"Segoe UI\",\"PingFang SC\",\"Microsoft YaHei\",sans-serif;\n  --mono:ui-monospace,\"Cascadia Code\",Consolas,monospace;\n}\n*{box-sizing:border-box}\nbody{\n  margin:0;\n  min-height:100vh;\n  display:grid;\n  place-items:center;\n  padding:48px 16px;\n  background:var(--paper);\n  color:var(--ink);\n  font-family:var(--sans);\n  -webkit-font-smoothing:antialiased;\n}\n.stage{width:min(520px,100%)}\n.stage__head{text-align:center;margin-bottom:30px}\n.stage__head h1{margin:0 0 10px;font-size:24px;font-weight:700}\n.stage__head p{margin:0;font-size:14px;color:var(--ink-3)}\n.toolbar{\n  display:inline-flex;\n  align-items:center;\n  gap:6px;\n  padding:8px;\n  background:var(--surface);\n  border:1px solid var(--line);\n  border-radius:6px;\n}\n.toolbar__sep{width:1px;height:24px;margin:0 6px;background:var(--line)}\n.icon{\n  width:44px;\n  height:44px;\n  display:grid;\n  place-items:center;\n  color:var(--ink-2);\n  background:transparent;\n  border:1px solid transparent;\n  border-radius:4px;\n  cursor:pointer;\n  transition:background .15s ease,color .15s ease,border-color .15s ease;\n}\n.icon svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}\n.icon:hover:not(:disabled){background:var(--paper);color:var(--ink)}\n.icon.is-on{\n  color:var(--accent);\n  background:var(--accent-soft);\n  border-color:#d9ddf6;\n}\n.icon:disabled{color:#c2c7d2;cursor:not-allowed}",
+    "js": "/* 单选式图标按钮 */\n(function () {\n  var buttons = document.querySelectorAll('.icon');\n  buttons.forEach(function (btn) {\n    if (btn.disabled) { return; }\n    btn.addEventListener('click', function () {\n      buttons.forEach(function (b) { b.classList.remove('is-on'); });\n      btn.classList.add('is-on');\n    });\n  });\n})();"
+  },
+  "size": 3725,
+  "createdAt": "2026-12-12T06:13:46.481Z",
+  "updatedAt": "2026-12-12T06:13:46.481Z"
+}

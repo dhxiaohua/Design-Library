@@ -1,0 +1,83 @@
+:root{
+  --paper:#faf9f6;
+  --line:#eceae4;
+  --ink:#33312e;
+  --ink-2:#6d6a63;
+  --ink-3:#9b978e;
+  --accent:#8ba6ae;
+  --accent-soft:#e8eef0;
+  --sans:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  --mono:ui-monospace,"Cascadia Code",Consolas,monospace;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  min-height:100vh;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--sans);
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{width:min(560px,100%);margin:0 auto;padding:64px 24px 120px}
+.wrap__title{margin:0 0 44px;font-size:26px;font-weight:600;letter-spacing:-.01em}
+.group{margin-bottom:44px}
+.group__title{
+  margin:0 0 14px;
+  font-size:11px;
+  font-weight:600;
+  letter-spacing:.18em;
+  color:var(--ink-3);
+}
+.group__rows{background:transparent}
+.row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+  padding:18px 0;
+  border-bottom:1px solid var(--line);
+}
+.row:first-child{border-top:1px solid var(--line)}
+.row__label{font-size:15px;color:var(--ink)}
+.row__value{font-family:var(--mono);font-size:13px;color:var(--ink-3)}
+.row__option{
+  font-family:inherit;
+  font-size:13px;
+  color:var(--ink-2);
+  background:transparent;
+  border:0;
+  padding:4px 0;
+  cursor:pointer;
+  border-bottom:1px solid var(--line);
+  transition:color .35s ease,border-color .35s ease;
+}
+.row__option:hover{color:var(--ink);border-bottom-color:var(--ink-3)}
+.switch{
+  position:relative;
+  width:44px;
+  height:24px;
+  flex:0 0 auto;
+  padding:0;
+  background:transparent;
+  border:1px solid var(--line);
+  border-radius:12px;
+  cursor:pointer;
+  transition:border-color .4s ease,background .4s ease;
+}
+.switch__knob{
+  position:absolute;
+  top:50%;
+  left:3px;
+  width:16px;
+  height:16px;
+  margin-top:-8px;
+  border-radius:50%;
+  background:var(--ink-3);
+  transition:transform .4s ease,background .4s ease;
+}
+.switch.is-on{background:var(--accent-soft);border-color:var(--accent)}
+.switch.is-on .switch__knob{transform:translateX(20px);background:var(--accent)}
+@media (max-width:560px){
+  .wrap{padding:40px 20px 88px}
+  .row{padding:16px 0}
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>用户卡 · Monochromatic</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <article class="card">
+    <div class="card__avatar" aria-hidden="true">周</div>
+    <div class="card__id">
+      <span class="card__name">周砚</span>
+      <span class="card__role">设计工程师 · 上海</span>
+    </div>
+    <span class="card__badge">在线</span>
+
+    <dl class="card__stats">
+      <div><dt>项目</dt><dd>24</dd></div>
+      <div><dt>关注</dt><dd>138</dd></div>
+      <div><dt>收藏</dt><dd>76</dd></div>
+    </dl>
+
+    <div class="card__actions">
+      <button class="btn btn--solid" type="button">关注</button>
+      <button class="btn" type="button" id="more">更多</button>
+    </div>
+
+    <ul class="card__menu" id="menu" hidden>
+      <li><button type="button">发送消息</button></li>
+      <li><button type="button">设为负责人</button></li>
+      <li><button type="button">屏蔽动态</button></li>
+    </ul>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

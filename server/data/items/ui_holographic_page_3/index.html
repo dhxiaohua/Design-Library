@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>频谱控制台 · Holographic</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="shell">
+  <aside class="side">
+    <span class="side__brand">SPECTRA</span>
+    <nav class="side__nav" id="nav">
+      <button class="side__item is-on" type="button" data-view="overview">总览</button>
+      <button class="side__item" type="button" data-view="queue">任务队列</button>
+      <button class="side__item" type="button" data-view="team">成员负载</button>
+    </nav>
+    <div class="side__foot">
+      <span class="side__dot"></span>
+      <span>集群在线</span>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="main__head">
+      <div>
+        <h1 class="main__title" id="viewTitle">总览</h1>
+        <span class="main__hint" id="viewHint">最近 24 小时的推理吞吐</span>
+      </div>
+      <span class="main__badge" id="viewBadge">实时</span>
+    </header>
+
+    <section class="panel is-on" data-view="overview">
+      <div class="tiles">
+        <article class="tile">
+          <span class="tile__label">今日调用</span>
+          <strong class="tile__value">128<em>万</em></strong>
+          <span class="tile__delta">▲ 18.2%</span>
+        </article>
+        <article class="tile">
+          <span class="tile__label">平均耗时</span>
+          <strong class="tile__value">42<em>ms</em></strong>
+          <span class="tile__delta">▼ 3.4%</span>
+        </article>
+        <article class="tile">
+          <span class="tile__label">错误率</span>
+          <strong class="tile__value">0.16<em>%</em></strong>
+          <span class="tile__delta">▲ 0.02%</span>
+        </article>
+        <article class="tile">
+          <span class="tile__label">并发峰值</span>
+          <strong class="tile__value">9.4<em>k</em></strong>
+          <span class="tile__delta">▲ 6.1%</span>
+        </article>
+      </div>
+
+      <div class="chart">
+        <header class="chart__head">
+          <span class="chart__title">吞吐趋势</span>
+          <span class="chart__legend">单位：千次 / 分钟</span>
+        </header>
+        <svg class="spark" viewBox="0 0 640 180" preserveAspectRatio="none" aria-label="吞吐趋势">
+          <defs>
+            <linearGradient id="areaFill" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#4be3ff" stop-opacity=".45" />
+              <stop offset="55%" stop-color="#a86bff" stop-opacity=".18" />
+              <stop offset="100%" stop-color="#ff5ec4" stop-opacity="0" />
+            </linearGradient>
+            <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#4be3ff" />
+              <stop offset="50%" stop-color="#a86bff" />
+              <stop offset="100%" stop-color="#ff5ec4" />
+            </linearGradient>
+          </defs>
+          <path class="spark__area" d="M0 138 L64 120 L128 128 L192 96 L256 104 L320 72 L384 84 L448 52 L512 64 L576 34 L640 44 L640 180 L0 180 Z" />
+          <path class="spark__line" d="M0 138 L64 120 L128 128 L192 96 L256 104 L320 72 L384 84 L448 52 L512 64 L576 34 L640 44" />
+          <circle class="spark__dot" cx="640" cy="44" r="5" />
+        </svg>
+      </div>
+    </section>
+
+    <section class="panel" data-view="queue">
+      <header class="chart__head">
+        <span class="chart__title">任务队列</span>
+        <span class="chart__legend" id="queueCount">4 项待处理</span>
+      </header>
+      <ul class="rows" id="queueList">
+        <li class="row"><span class="row__name">向量重建</span><span class="row__bar"><i style="--w:72%"></i></span><span class="row__num">72%</span></li>
+        <li class="row"><span class="row__name">图文对齐</span><span class="row__bar"><i style="--w:54%"></i></span><span class="row__num">54%</span></li>
+        <li class="row"><span class="row__name">长文摘要</span><span class="row__bar"><i style="--w:88%"></i></span><span class="row__num">88%</span></li>
+        <li class="row"><span class="row__name">实时字幕</span><span class="row__bar"><i style="--w:31%"></i></span><span class="row__num">31%</span></li>
+      </ul>
+    </section>
+
+    <section class="panel" data-view="team">
+      <header class="chart__head">
+        <span class="chart__title">成员负载</span>
+        <span class="chart__legend">共 6 人在线</span>
+      </header>
+      <ul class="rows" id="teamList">
+        <li class="row"><span class="row__name">周砚</span><span class="row__bar"><i style="--w:64%"></i></span><span class="row__num">64%</span></li>
+        <li class="row"><span class="row__name">林可</span><span class="row__bar"><i style="--w:91%"></i></span><span class="row__num">91%</span></li>
+        <li class="row"><span class="row__name">沈牧</span><span class="row__bar"><i style="--w:47%"></i></span><span class="row__num">47%</span></li>
+        <li class="row"><span class="row__name">苏迟</span><span class="row__bar"><i style="--w:76%"></i></span><span class="row__num">76%</span></li>
+      </ul>
+    </section>
+  </main>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>

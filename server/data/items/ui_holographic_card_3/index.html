@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>虹彩会员证 · Holographic</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <article class="vip" id="vip">
+    <span class="vip__sheen" aria-hidden="true"></span>
+    <span class="vip__holo" aria-hidden="true"></span>
+
+    <header class="vip__head">
+      <span class="vip__brand">PRISM CLUB</span>
+      <span class="vip__tier" id="tier">铂金</span>
+    </header>
+
+    <div class="vip__chip" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+    </div>
+
+    <strong class="vip__number" id="number">5318 4470 9926 1183</strong>
+
+    <footer class="vip__foot">
+      <span class="vip__holder">周砚 / ZHOU YAN</span>
+      <span class="vip__exp">VALID 2026.12 — 2027.12</span>
+    </footer>
+
+    <span class="vip__seal" aria-hidden="true">
+      <svg viewBox="0 0 64 64">
+        <circle cx="32" cy="32" r="27" />
+        <circle class="vip__seal-inner" cx="32" cy="32" r="19" />
+        <path class="vip__seal-mark" d="M21 33l7 7 15-16" />
+      </svg>
+    </span>
+  </article>
+
+  <div class="ops">
+    <button class="ops__btn" type="button" id="toggle">隐藏卡号</button>
+    <button class="ops__btn" type="button" id="cycle">切换等级</button>
+  </div>
+
+  <p class="tip" id="tip">点击卡号可直接切换显示状态</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

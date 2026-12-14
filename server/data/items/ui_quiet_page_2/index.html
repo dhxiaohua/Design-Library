@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>一屏一件 · 安静</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<nav class="nav" aria-label="作品导航">
+  <span class="nav__index" id="index">01</span>
+  <ul class="nav__dots" id="dots">
+    <li class="nav__dot is-on"><button type="button" data-index="0" aria-label="第一件"></button></li>
+    <li class="nav__dot"><button type="button" data-index="1" aria-label="第二件"></button></li>
+    <li class="nav__dot"><button type="button" data-index="2" aria-label="第三件"></button></li>
+    <li class="nav__dot"><button type="button" data-index="3" aria-label="第四件"></button></li>
+  </ul>
+</nav>
+
+<main class="wall" id="wall">
+  <section class="piece" data-no="01">
+    <span class="piece__mark piece__mark--circle" aria-hidden="true"></span>
+    <span class="piece__no">01</span>
+  </section>
+  <section class="piece" data-no="02">
+    <span class="piece__mark piece__mark--square" aria-hidden="true"></span>
+    <span class="piece__no">02</span>
+  </section>
+  <section class="piece" data-no="03">
+    <span class="piece__mark piece__mark--arc" aria-hidden="true"></span>
+    <span class="piece__no">03</span>
+  </section>
+  <section class="piece" data-no="04">
+    <span class="piece__mark piece__mark--dashed" aria-hidden="true"></span>
+    <span class="piece__no">04</span>
+  </section>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

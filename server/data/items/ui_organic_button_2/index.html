@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>图标按钮 · 有机</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <header class="stage__head">
+    <h1>自然图标栏</h1>
+    <p>56 × 56 圆形按钮，图标为内联 SVG 线条，单选互斥。</p>
+  </header>
+
+  <div class="bar" id="bar">
+    <button class="ico is-on" type="button" aria-label="叶片" data-label="叶片">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 12.2A6 6 0 0 0 11.7 3.7L4.8 10.6v8.6h8.6z" /><path d="M15.6 7.4 3.4 19.6" /><path d="M17 15H9.4" /></svg>
+    </button>
+    <button class="ico" type="button" aria-label="日头" data-label="日头">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" /><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.2 5.2l1.7 1.7M17.1 17.1l1.7 1.7M18.8 5.2l-1.7 1.7M6.9 17.1l-1.7 1.7" /></svg>
+    </button>
+    <button class="ico" type="button" aria-label="水滴" data-label="水滴">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c3.6 4.2 5.6 7.2 5.6 9.8a5.6 5.6 0 0 1-11.2 0c0-2.6 2-5.6 5.6-9.8z" /><path d="M9.6 14.4a2.6 2.6 0 0 0 2.4 2.6" /></svg>
+    </button>
+    <button class="ico" type="button" aria-label="山峦" data-label="山峦">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19l6-9 4 5.4L15.6 12 21 19z" /><path d="M6.4 14.6a2.4 2.4 0 0 1 3.6-2.4" /></svg>
+    </button>
+    <button class="ico" type="button" aria-label="种子" data-label="种子">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-7" /><path d="M12 14c0-3.4 2.6-5.8 6-5.8 0 3.4-2.6 5.8-6 5.8z" /><path d="M12 16.5c0-2.9-2.2-5-5-5 0 2.9 2.2 5 5 5z" /></svg>
+    </button>
+    <button class="ico" type="button" aria-label="篓筐" data-label="篓筐">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.2 10.5h17.6l-1.6 9H4.8z" /><path d="M7.6 10.5c0-4.4 2-7 4.4-7s4.4 2.6 4.4 7" /><path d="M8.6 14v3.4M12 14v3.4M15.4 14v3.4" /></svg>
+    </button>
+    <button class="ico" type="button" aria-label="雨伞" data-label="雨伞" disabled>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12a8.5 8.5 0 0 1 17 0z" /><path d="M12 12v6.5a2.2 2.2 0 0 0 4.3 0" /></svg>
+    </button>
+  </div>
+
+  <p class="tip" id="tip">当前选中：叶片</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>主按钮组 · Pixel</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <header class="stage__head">
+    <h1>主按钮组</h1>
+    <p>按下时按钮整体下移 2px，硬阴影同时消失。</p>
+  </header>
+
+  <div class="row">
+    <button class="btn btn--solid" type="button">开始游戏</button>
+    <button class="btn" type="button">读取存档</button>
+    <button class="btn btn--ghost" type="button">返回标题</button>
+    <button class="btn" type="button" disabled>需要钥匙</button>
+  </div>
+
+  <div class="row row--stack">
+    <button class="btn btn--gold" type="button" id="press">按住查看按下态</button>
+    <span class="state" id="state">STATE: IDLE</span>
+  </div>
+
+  <p class="tip" id="tip">点击任意按钮查看触发结果</p>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

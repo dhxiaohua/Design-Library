@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>轨道控制台 · Retro Futurism</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="grid-bg" aria-hidden="true"></div>
+<div class="scanline" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="topbar__brand">
+    <span class="pulse" aria-hidden="true"></span>
+    ORBITAL-7
+    <small>轨道中继站</small>
+  </div>
+  <nav class="topbar__nav" id="tabs" aria-label="控制台面板">
+    <button class="tab is-on" type="button" data-panel="console">控制台</button>
+    <button class="tab" type="button" data-panel="orbit">轨道图</button>
+    <button class="tab" type="button" data-panel="comms">通讯</button>
+  </nav>
+  <div class="topbar__clock"><span id="clock">--:--:--</span><em>UTC+8</em></div>
+</header>
+
+<main class="shell">
+  <section class="panel" data-panel="console">
+    <div class="panel__head">
+      <h2>舱段遥测</h2>
+      <span class="badge badge--ok">全部在线</span>
+    </div>
+    <div class="readouts">
+      <article class="readout">
+        <span class="readout__label">舱内气压</span>
+        <strong class="readout__value">101.3<em>kPa</em></strong>
+        <span class="readout__delta up">+0.4</span>
+      </article>
+      <article class="readout">
+        <span class="readout__label">核心温度</span>
+        <strong class="readout__value">21.8<em>°C</em></strong>
+        <span class="readout__delta down">-1.2</span>
+      </article>
+      <article class="readout">
+        <span class="readout__label">功率负载</span>
+        <strong class="readout__value">64<em>%</em></strong>
+        <span class="readout__delta up">+8</span>
+      </article>
+      <article class="readout">
+        <span class="readout__label">信号强度</span>
+        <strong class="readout__value">-82<em>dBm</em></strong>
+        <span class="readout__delta flat">±0</span>
+      </article>
+    </div>
+
+    <div class="panel__head">
+      <h2>任务队列</h2>
+      <span class="badge">3 项待处理</span>
+    </div>
+    <ul class="queue">
+      <li class="queue__row">
+        <span class="queue__id">TSK-0421</span>
+        <span class="queue__name">校准姿态喷嘴</span>
+        <span class="chip chip--run">执行中</span>
+      </li>
+      <li class="queue__row">
+        <span class="queue__id">TSK-0422</span>
+        <span class="queue__name">同步地面测控数据</span>
+        <span class="chip chip--wait">排队</span>
+      </li>
+      <li class="queue__row">
+        <span class="queue__id">TSK-0423</span>
+        <span class="queue__name">更换二号电池组</span>
+        <span class="chip chip--wait">排队</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="panel is-hidden" data-panel="orbit">
+    <div class="panel__head">
+      <h2>近地轨道</h2>
+      <span class="badge">LEO · 412 km</span>
+    </div>
+    <div class="orbit">
+      <div class="orbit__ring orbit__ring--outer"></div>
+      <div class="orbit__ring orbit__ring--inner"></div>
+      <div class="orbit__planet"></div>
+      <div class="orbit__sat"></div>
+      <div class="orbit__caption">
+        <span>倾角 51.6°</span>
+        <span>周期 92.9 min</span>
+        <span>速度 7.66 km/s</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel is-hidden" data-panel="comms">
+    <div class="panel__head">
+      <h2>通讯日志</h2>
+      <span class="badge badge--ok">链路正常</span>
+    </div>
+    <ul class="logs">
+      <li class="logs__row"><span class="logs__time">09:41:02</span><span class="logs__text">地面站 A 呼入，已建立双向链路</span></li>
+      <li class="logs__row"><span class="logs__time">09:38:55</span><span class="logs__text">姿态数据包已回传 12.4 KB</span></li>
+      <li class="logs__row"><span class="logs__time">09:12:30</span><span class="logs__text">轨道机动完成，偏差 0.02 m/s</span></li>
+      <li class="logs__row"><span class="logs__time">08:47:11</span><span class="logs__text">进入可见性窗口，预计 11 分钟</span></li>
+    </ul>
+  </section>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

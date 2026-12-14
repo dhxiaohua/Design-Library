@@ -1,0 +1,21 @@
+{
+  "id": "ui_quiet_button_2",
+  "name": "安静 · 悬停才现",
+  "description": "图标按钮组：一组 1px 线性描边的极简图标，平时隐去，悬停或聚焦时才浮现，选中项保持可见。",
+  "category": "button",
+  "subCategoryId": "sc_b_icon",
+  "tags": [
+    "quiet",
+    "button",
+    "icon",
+    "hover"
+  ],
+  "files": {
+    "html": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n<title>悬停才现 · 安静</title>\n<link rel=\"stylesheet\" href=\"./style.css\" />\n</head>\n<body>\n<main class=\"stage\">\n  <div class=\"tools\" id=\"tools\">\n    <button class=\"tool\" type=\"button\" data-name=\"放大\" aria-label=\"放大\">\n      <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n        <circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\" />\n        <path d=\"m15.5 15.5 4.5 4.5M8 10.5h5M10.5 8v5\" />\n      </svg>\n    </button>\n    <button class=\"tool\" type=\"button\" data-name=\"对齐\" aria-label=\"对齐\">\n      <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n        <path d=\"M4 6h16M4 12h10M4 18h16\" />\n      </svg>\n    </button>\n    <button class=\"tool\" type=\"button\" data-name=\"裁切\" aria-label=\"裁切\">\n      <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n        <path d=\"M6 2v16h16M2 6h16v16\" />\n      </svg>\n    </button>\n    <button class=\"tool\" type=\"button\" data-name=\"撤销\" aria-label=\"撤销\">\n      <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n        <path d=\"M9 7 4 12l5 5\" />\n        <path d=\"M4 12h9a6 6 0 0 1 0 12h-1\" />\n      </svg>\n    </button>\n    <button class=\"tool\" type=\"button\" data-name=\"删除\" aria-label=\"删除\">\n      <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n        <path d=\"M4 7h16M9 7V5h6v2M6 7l1 13h10l1-13\" />\n      </svg>\n    </button>\n  </div>\n  <p class=\"hint\" id=\"hint\">悬停查看图标</p>\n</main>\n\n<script src=\"./script.js\"></script>\n</body>\n</html>",
+    "css": ":root{\n  --paper:#faf9f6;\n  --line:#eceae4;\n  --ink:#33312e;\n  --ink-2:#6d6a63;\n  --ink-3:#9b978e;\n  --accent:#8ba6ae;\n  --sans:-apple-system,\"Segoe UI\",\"PingFang SC\",\"Microsoft YaHei\",sans-serif;\n  --mono:ui-monospace,\"Cascadia Code\",Consolas,monospace;\n}\n*{box-sizing:border-box}\nbody{\n  margin:0;\n  min-height:100vh;\n  display:grid;\n  place-items:center;\n  padding:48px 24px;\n  background:var(--paper);\n  color:var(--ink);\n  font-family:var(--sans);\n  -webkit-font-smoothing:antialiased;\n}\n.stage{width:min(420px,100%)}\n.tools{\n  display:flex;\n  align-items:center;\n  justify-content:center;\n  gap:6px;\n  padding-bottom:34px;\n  border-bottom:1px solid var(--line);\n}\n.tool{\n  width:44px;\n  height:44px;\n  display:grid;\n  place-items:center;\n  padding:0;\n  background:transparent;\n  border:1px solid transparent;\n  border-radius:2px;\n  cursor:pointer;\n  transition:border-color .4s ease;\n}\n.tool svg{\n  width:20px;\n  height:20px;\n  fill:none;\n  stroke:var(--ink);\n  stroke-width:1;\n  stroke-linecap:round;\n  stroke-linejoin:round;\n  opacity:0;\n  transform:translateY(2px);\n  transition:opacity .4s ease,transform .4s ease;\n}\n.tool:hover svg,.tool:focus-visible svg{opacity:.85;transform:translateY(0)}\n.tool.is-on svg{opacity:1;transform:translateY(0)}\n.tool.is-on{border-color:var(--line)}\n.tool:focus-visible{outline:none;border-color:var(--accent)}\n.hint{\n  margin:26px 0 0;\n  text-align:center;\n  font-size:12px;\n  letter-spacing:.12em;\n  color:var(--ink-3);\n  transition:color .35s ease;\n}\n.hint.is-on{color:var(--accent)}\n@media (max-width:480px){\n  .tools{flex-wrap:wrap}\n}",
+    "js": "/* 单选图标与名称提示 */\n(function () {\n  var tools = Array.prototype.slice.call(document.querySelectorAll('.tool'));\n  var hint = document.getElementById('hint');\n\n  tools.forEach(function (tool) {\n    tool.addEventListener('click', function () {\n      var on = tool.classList.contains('is-on');\n      tools.forEach(function (item) { item.classList.remove('is-on'); });\n      if (!on) {\n        tool.classList.add('is-on');\n        hint.textContent = '当前：' + tool.dataset.name;\n        hint.classList.add('is-on');\n      } else {\n        hint.textContent = '悬停查看图标';\n        hint.classList.remove('is-on');\n      }\n    });\n  });\n})();"
+  },
+  "size": 3772,
+  "createdAt": "2026-12-12T07:43:22.539Z",
+  "updatedAt": "2026-12-12T07:43:22.539Z"
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>战绩数据卡 · Pixel</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<main class="stage">
+  <article class="card">
+    <header class="card__head">
+      <div>
+        <span class="card__label">近 12 场通关得分</span>
+        <strong class="card__value" id="total">8,940</strong>
+      </div>
+      <span class="card__delta" id="delta">▲ 12.4%</span>
+    </header>
+
+    <div class="chart">
+      <svg viewBox="0 0 288 96" preserveAspectRatio="none" aria-label="通关得分柱状图">
+        <g id="bars">
+          <rect id="b0" x="0" y="64" width="16" height="32" />
+          <rect id="b1" x="24" y="48" width="16" height="48" />
+          <rect id="b2" x="48" y="72" width="16" height="24" />
+          <rect id="b3" x="72" y="32" width="16" height="64" />
+          <rect id="b4" x="96" y="56" width="16" height="40" />
+          <rect id="b5" x="120" y="24" width="16" height="72" />
+          <rect id="b6" x="144" y="40" width="16" height="56" />
+          <rect id="b7" x="168" y="8" width="16" height="88" />
+          <rect id="b8" x="192" y="52" width="16" height="44" />
+          <rect id="b9" x="216" y="36" width="16" height="60" />
+          <rect id="b10" x="240" y="16" width="16" height="80" />
+          <rect id="b11" x="264" y="44" width="16" height="52" />
+        </g>
+        <path class="chart__best" id="best" d="M0 8 H288" />
+      </svg>
+      <span class="chart__axis" id="axis">峰值 120</span>
+    </div>
+
+    <div class="tabs" id="tabs">
+      <button class="tab is-on" type="button" data-range="week">本周</button>
+      <button class="tab" type="button" data-range="month">本月</button>
+      <button class="tab" type="button" data-range="all">全部</button>
+    </div>
+
+    <ul class="card__list">
+      <li><span>最高纪录</span><strong id="bestScore">3,200</strong></li>
+      <li><span>通关次数</span><strong id="runs">12</strong></li>
+      <li><span>平均用时</span><strong id="avg">24:18</strong></li>
+    </ul>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

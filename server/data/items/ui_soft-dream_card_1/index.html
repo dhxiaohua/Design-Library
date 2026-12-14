@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>冥想引导卡 · 软甜梦幻</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="wash" aria-hidden="true">
+  <span class="wash__blob wash__blob--a"></span>
+  <span class="wash__blob wash__blob--b"></span>
+</div>
+
+<main class="stage">
+  <article class="course">
+    <div class="course__cover">
+      <svg class="cover" viewBox="0 0 320 168" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="sdCover" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#cdbbf5" />
+            <stop offset="52%" stop-color="#f5bed8" />
+            <stop offset="100%" stop-color="#abd9f4" />
+          </linearGradient>
+        </defs>
+        <rect width="320" height="168" fill="url(#sdCover)" />
+        <circle cx="236" cy="56" r="27" fill="#fff7fb" fill-opacity=".95" />
+        <circle cx="248" cy="49" r="22" fill="url(#sdCover)" />
+        <circle cx="62" cy="42" r="3" fill="#fff" fill-opacity=".9" />
+        <circle cx="128" cy="28" r="2.4" fill="#fff" fill-opacity=".75" />
+        <circle cx="182" cy="60" r="2" fill="#fff" fill-opacity=".65" />
+        <circle cx="98" cy="88" r="2.2" fill="#fff" fill-opacity=".55" />
+        <path d="M0 140 Q70 116 148 134 T320 122 L320 168 L0 168Z" fill="#ffffff" fill-opacity=".28" />
+        <path d="M0 152 Q86 132 170 148 T320 140 L320 168 L0 168Z" fill="#ffffff" fill-opacity=".22" />
+      </svg>
+      <span class="course__badge">助眠</span>
+      <button class="play" id="play" type="button" aria-label="播放引导">
+        <svg class="play__icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path class="play__tri" d="M9 7.2v9.6L17.4 12z" />
+          <path class="play__pause" d="M8 6h3.4v12H8zM13 6h3.4v12H13z" />
+        </svg>
+      </button>
+      <div class="course__progress"><i id="bar"></i></div>
+    </div>
+
+    <div class="course__body">
+      <h2 class="course__title">月光落在海面上</h2>
+      <p class="course__text">跟着潮汐的节奏呼吸，海浪会在每次呼气时退远一点。适合刚躺下、还没真正入睡的那段时间。</p>
+      <div class="course__tags">
+        <span class="tag tag--level">入门</span>
+        <span class="tag">12 分钟</span>
+        <span class="tag">海浪白噪音</span>
+      </div>
+      <div class="course__foot">
+        <span class="course__state" id="state">准备好后按下播放</span>
+        <button class="btn btn--soft" id="save" type="button">收藏</button>
+      </div>
+    </div>
+  </article>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>
